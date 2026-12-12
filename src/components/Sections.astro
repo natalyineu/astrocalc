@@ -1,0 +1,5 @@
+---
+interface Props { items?: { h: string; p: string }[] }
+const { items } = Astro.props;
+---
+{items && items.map((s) => (<><h2>{s.h}</h2><p>{s.p}</p></>))}

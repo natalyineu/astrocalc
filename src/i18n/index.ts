@@ -14,6 +14,13 @@ function merge(base: any, over: any): any {
   return typeof over === typeof base && over !== '' ? over : base;
 }
 
+// Long-form editorial content (extra sections per page). Unlike getT it never falls back to English:
+// a locale without its own content/<code>.json simply shows the page without these sections.
+const longFiles = import.meta.glob('./content/*.json', { eager: true, import: 'default' }) as Record<string, any>;
+const rawLong: Record<string, any> = {};
+for (const [p, mod] of Object.entries(longFiles)) rawLong[p.match(/\/([^/]+)\.json$/)![1]] = mod;
+export const getLong = (locale: string): any | null => rawLong[locale] ?? null;
+
 const cache = new Map<string, any>();
 /** Full translation tree for a locale, with English filling any gaps. */
 export function getT(locale: string) {

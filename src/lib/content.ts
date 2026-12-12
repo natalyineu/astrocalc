@@ -1,4 +1,4 @@
-import { getT, fmt, list, localeMeta } from '../i18n';
+import { getT, getLong, fmt, list, localeMeta } from '../i18n';
 import { SIGN_CORE, SIGN_IDS, type SignId } from '../data/core';
 import { pageUrl } from './routes';
 
@@ -38,4 +38,4 @@ export function signInfo(locale: string, id: SignId) {
 }
 
 export const allSigns = (locale: string) => SIGN_IDS.map((id) => signInfo(locale, id));
-export { fmt, list, getT };
+export { fmt, list, getT, getLong };

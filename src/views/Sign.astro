@@ -1,12 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
 import AdSlot from '../components/AdSlot.astro';
-import { getT, fmt, list, signInfo, allSigns } from '../lib/content';
+import { getT, getLong, fmt, list, signInfo, allSigns } from '../lib/content';
+import Sections from '../components/Sections.astro';
 import { pageUrl } from '../lib/routes';
 import { SIGN_IDS } from '../data/core';
 const { locale, page } = Astro.props;
 const t = getT(locale);
 const s = signInfo(locale, page.props.sign);
+const more = getLong(locale)?.signs?.[page.props.sign];
 const vars = { name: s.name, dates: s.dates, element: s.element, ruler: s.ruler };
 const tiles = SIGN_IDS.map((other) => {
   const i = SIGN_IDS.indexOf(s.id);
@@ -28,6 +30,7 @@ const tiles = SIGN_IDS.map((other) => {
   <AdSlot slot={import.meta.env.PUBLIC_AD_SLOT_CONTENT} />
   <h2>{fmt(t.signPage.inLove, vars)}</h2>
   <p>{s.love}</p>
+  <Sections items={more} />
   <h2>{fmt(t.signPage.compatHeading, vars)}</h2>
   <div class="grid">
     {tiles.map((x) => <a class="tile" href={x.url}><strong>{x.title}</strong><span>{x.sub}</span></a>)}

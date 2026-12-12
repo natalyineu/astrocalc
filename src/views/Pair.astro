@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import AdSlot from '../components/AdSlot.astro';
 import Faq from '../components/Faq.astro';
-import { getT, fmt, list, signInfo } from '../lib/content';
+import { getT, getLong, fmt, list, signInfo } from '../lib/content';
+import Sections from '../components/Sections.astro';
 import { compatibility } from '../lib/compat';
 import { pageUrl } from '../lib/routes';
 const { locale, page } = Astro.props;
@@ -22,6 +23,10 @@ const elementHeading = A.elementId === B.elementId ? fmt(t.compat.elementHeading
 const brings = (s: typeof A) => fmt(t.compat.bringsText, { name: s.name, keywords: list(locale, s.keywords), strengths: list(locale, s.strengths), love: s.love });
 const challenges = (s: typeof A) => fmt(t.compat.challengesLine, { name: s.name, list: list(locale, s.challenges) });
 const title = fmt(t.compat.pairTitle, v);
+const long = getLong(locale);
+const own = long?.pairs?.[`${aId}-${bId}`];
+const hd = long?.headings;
+const extra = own && hd ? (['love', 'friendship', 'tips'] as const).map((k) => ({ h: fmt(hd[same ? `${k}Same` : k], v), p: own[k] })) : undefined;
 ---
 <Base locale={locale} pageId={page.id} title={title} description={fmt(t.compat.pairDescription, v)}>
   <p class="crumbs">
@@ -50,6 +55,7 @@ const title = fmt(t.compat.pairTitle, v);
   {!same && <><h2>{fmt(t.compat.bringsHeading, { name: B.name })}</h2><p>{brings(B)}</p></>}
   <h2>{t.compat.challengesHeading}</h2>
   <p>{challenges(A)} {!same && challenges(B)}</p>
+  <Sections items={extra} />
   <Faq heading={t.ui.faq} items={faq} />
   <p><a href={pageUrl(locale, 'tool:compatibility')}>{t.ui.checkAnother}</a></p>
 </Base>

@@ -2,7 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import MatchApp from '../../components/MatchApp.astro';
-import { getT, allSigns, fmt } from '../../lib/content';
+import { getT, allSigns, fmt, getLong } from '../../lib/content';
+import Sections from '../../components/Sections.astro';
 import { pageUrl } from '../../lib/routes';
 import { SIGN_IDS } from '../../data/core';
 const { locale, page } = Astro.props;
@@ -31,5 +32,6 @@ const groups = signs.map((a) => ({
       <p>{g.links.map((l, i) => <><a href={l.url}>{l.text}</a>{i < g.links.length - 1 ? ' · ' : ''}</>)}</p>
     </details>
   ))}
+  <Sections items={getLong(locale)?.tools?.['compatibility']} />
 </Base>
 

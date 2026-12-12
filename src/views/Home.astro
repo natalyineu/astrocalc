@@ -2,12 +2,14 @@
 import Base from '../layouts/Base.astro';
 import AdSlot from '../components/AdSlot.astro';
 import MatchApp from '../components/MatchApp.astro';
-import { getT, allSigns } from '../lib/content';
+import { getT, getLong, allSigns } from '../lib/content';
+import Sections from '../components/Sections.astro';
 import { pageUrl } from '../lib/routes';
 import { TOOL_IDS } from '../data/core';
 const { locale } = Astro.props;
 const t = getT(locale);
 const signs = allSigns(locale);
+const more = getLong(locale)?.home;
 ---
 <Base locale={locale} pageId="home" title={t.home.title} description={t.home.description}>
   <MatchApp locale={locale} />
@@ -27,4 +29,5 @@ const signs = allSigns(locale);
       <a class="tile" href={s.url}><strong>{s.symbol} {s.name}</strong><span>{s.dates}</span></a>
     ))}
   </div>
+  <Sections items={more} />
 </Base>
