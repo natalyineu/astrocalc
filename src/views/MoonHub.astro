@@ -1,0 +1,65 @@
+---
+import Base from '../layouts/Base.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getT, fmt, localeMeta } from '../i18n';
+import { allSigns, monthNames } from '../lib/content';
+import { yearPhases } from '../lib/moonCal';
+import { pageUrl } from '../lib/routes';
+const { locale, page } = Astro.props;
+const { year } = page.props;
+const t = getT(locale);
+const mc = t.moonCal;
+const tag = localeMeta(locale).tag;
+const signs = allSigns(locale);
+const names = monthNames(locale);
+const dateF = new Intl.DateTimeFormat(tag, { month: 'long', day: 'numeric', timeZone: 'UTC' });
+const timeF = new Intl.DateTimeFormat(tag, { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'UTC' });
+const sName = (id: string) => signs.find((s) => s.id === id)!.name;
+const list = yearPhases(year);
+const vars = { year };
+const data = {
+  text: mc.hub.todayText,
+  phases: mc.phases,
+  signs: Object.fromEntries(signs.map((s) => [s.id, { name: s.name, symbol: s.symbol }])),
+};
+---
+<Base locale={locale} pageId={page.id} title={fmt(mc.hub.title, vars)} description={fmt(mc.hub.description, vars)}>
+  <p class="crumbs"><a href={pageUrl(locale, 'home')}>{t.ui.home}</a> › {mc.crumb}</p>
+  <h1>{fmt(mc.hub.h1, vars)}</h1>
+  <p class="lead">{fmt(mc.hub.lead, vars)}</p>
+  <div class="card">
+    <p class="muted">{mc.hub.todayLabel}</p>
+    <p id="today" class="big"></p>
+  </div>
+  <h2>{mc.hub.monthsHeading}</h2>
+  <ul class="months">
+    {names.map((n, i) => <li><a href={pageUrl(locale, `moon:${year}-${String(i + 1).padStart(2, '0')}`)}>{n} {year}</a></li>)}
+  </ul>
+  <AdSlot slot={import.meta.env.PUBLIC_AD_SLOT_CONTENT} />
+  <h2>{fmt(mc.hub.yearHeading, vars)}</h2>
+  <ul>
+    {list.map((p) => <li>{fmt(mc.hub.yearLine, { kind: mc.kinds[p.kind], date: dateF.format(p.at), time: timeF.format(p.at), sign: sName(p.sign) })}</li>)}
+  </ul>
+  <h2>{mc.hub.howHeading}</h2>
+  {mc.hub.how.map((x: string) => <p>{x}</p>)}
+  <script type="application/json" id="data" set:html={JSON.stringify(data)} />
+</Base>
+
+<script>
+  import * as Astronomy from 'astronomy-engine';
+  import { moonSign } from '../lib/astro';
+  const data = JSON.parse(document.getElementById('data')!.textContent!);
+  const now = new Date();
+  const angle = Astronomy.MoonPhase(now);
+  const ids = ['new', 'waxingCrescent', 'firstQuarter', 'waxingGibbous', 'full', 'waningGibbous', 'lastQuarter', 'waningCrescent'];
+  const phase = ids[Math.floor(((angle + 22.5) % 360) / 45)];
+  const lit = Math.round(((1 - Math.cos((angle * Math.PI) / 180)) / 2) * 100);
+  const s = data.signs[moonSign(now).id];
+  document.getElementById('today')!.textContent = (data.text as string)
+    .replace('{sign}', `${s.symbol} ${s.name}`).replace('{lit}', String(lit)).replace('{phase}', String(data.phases[phase]).toLowerCase());
+</script>
+
+<style>
+  .months { columns: 2; list-style: none; padding: 0; }
+  .months li { padding: 4px 0; }
+</style>

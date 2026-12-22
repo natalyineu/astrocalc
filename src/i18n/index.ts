@@ -39,3 +39,6 @@ export function fmt(tpl: string, vars: Record<string, string | number> = {}): st
 export function list(locale: string, items: string[]): string {
   return new Intl.ListFormat(localeMeta(locale).tag, { style: 'long', type: 'conjunction' }).format(items);
 }
+
+/** True when a locale file defines the key itself (no English fallback). Used to gate page families. */
+export const hasOwn = (locale: string, key: string): boolean => !!raw[locale]?.[key];

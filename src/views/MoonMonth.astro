@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getT, fmt, localeMeta } from '../i18n';
+import { allSigns, monthNames } from '../lib/content';
+import { moonMonth } from '../lib/moonCal';
+import { pageUrl } from '../lib/routes';
+const { locale, page } = Astro.props;
+const { year, month } = page.props;
+const t = getT(locale);
+const mc = t.moonCal;
+const tag = localeMeta(locale).tag;
+const monthName = monthNames(locale)[month - 1];
+const signs = Object.fromEntries(allSigns(locale).map((s) => [s.id, s]));
+const dateF = new Intl.DateTimeFormat(tag, { month: 'long', day: 'numeric', timeZone: 'UTC' });
+const timeF = new Intl.DateTimeFormat(tag, { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'UTC' });
+const dayF = new Intl.DateTimeFormat(tag, { weekday: 'short', day: 'numeric', timeZone: 'UTC' });
+const { days, ingresses, phases, startSign } = moonMonth(year, month);
+const vars = { month: monthName, year };
+const title = fmt(mc.month.title, vars);
+const desc = fmt(mc.month.description, vars);
+const sName = (id: string) => signs[id].name;
+// Stay periods of each sign during the month: [from, to]
+const stays: { sign: string; from: Date; to: Date }[] = [];
+let cur = { sign: startSign as string, from: new Date(Date.UTC(year, month - 1, 1)) };
+for (const g of ingresses) { stays.push({ sign: cur.sign, from: cur.from, to: g.at }); cur = { sign: g.sign, from: g.at }; }
+stays.push({ sign: cur.sign, from: cur.from, to: new Date(Date.UTC(year, month, 1)) });
+const seen = new Set<string>();
+const firstStays = stays.filter((s) => (seen.has(s.sign) ? false : (seen.add(s.sign), true)));
+const mm = (m: number) => String(m).padStart(2, '0');
+const prev = month === 1 ? null : { y: year, m: month - 1 };
+const next = month === 12 ? null : { y: year, m: month + 1 };
+const names = monthNames(locale);
+---
+<Base locale={locale} pageId={page.id} title={title} description={desc}>
+  <p class="crumbs"><a href={pageUrl(locale, 'home')}>{t.ui.home}</a> › <a href={pageUrl(locale, `moon:${year}`)}>{mc.crumb}</a> › {monthName} {year}</p>
+  <h1>{fmt(mc.month.h1, vars)}</h1>
+  <p class="lead">{fmt(mc.month.lead, vars)}</p>
+  <h2>{fmt(mc.month.introHeading, vars)}</h2>
+  <p>{fmt(mc.month.intro, { ...vars, startSign: sName(startSign), n: ingresses.length, firstDate: dateF.format(ingresses[0].at), phaseCount: phases.length })}</p>
+  <p>{mc.month.intro2}</p>
+
+  <h2>{fmt(mc.month.phasesHeading, vars)}</h2>
+  <ul>
+    {phases.map((p) => <li>{fmt(mc.month.phaseLine, { kind: mc.kinds[p.kind], date: dateF.format(p.at), time: timeF.format(p.at), sign: sName(p.sign) })}</li>)}
+  </ul>
+
+  <AdSlot slot={import.meta.env.PUBLIC_AD_SLOT_CONTENT} />
+
+  <h2>{fmt(mc.month.ingressHeading, vars)}</h2>
+  <ul>
+    {ingresses.map((g) => <li>{fmt(mc.month.ingressLine, { date: dateF.format(g.at), time: timeF.format(g.at), sign: sName(g.sign) })}</li>)}
+  </ul>
+
+  <h2>{mc.month.tableHeading}</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>{mc.month.cols.day}</th><th>{mc.month.cols.sign}</th><th>{mc.month.cols.phase}</th><th>{mc.month.cols.lit}</th></tr></thead>
+    <tbody>
+      {days.map((d) => <tr><td>{dayF.format(d.date)}</td><td><a href={pageUrl(locale, `sign:${d.sign}`)}>{signs[d.sign].symbol} {sName(d.sign)}</a></td><td>{mc.phases[d.phase]}</td><td>{d.lit}%</td></tr>)}
+    </tbody>
+  </table></div>
+
+  <h2>{mc.month.signsHeading}</h2>
+  <p>{fmt(mc.month.signsIntro, vars)}</p>
+  {firstStays.map((s) => (
+    <>
+      <h3>{fmt(mc.month.signLine, { sign: sName(s.sign), from: dateF.format(s.from), to: dateF.format(s.to) })}</h3>
+      <p>{mc.signs[s.sign]}</p>
+    </>
+  ))}
+
+  <p class="nav-months">
+    {prev && <a href={pageUrl(locale, `moon:${prev.y}-${mm(prev.m)}`)}>{fmt(mc.month.prev, { month: names[prev.m - 1], year: prev.y })}</a>}
+    {prev && next && ' · '}
+    {next && <a href={pageUrl(locale, `moon:${next.y}-${mm(next.m)}`)}>{fmt(mc.month.next, { month: names[next.m - 1], year: next.y })}</a>}
+    {' · '}<a href={pageUrl(locale, `moon:${year}`)}>{fmt(mc.month.allMonths, { year })}</a>
+  </p>
+</Base>
+
+<style>
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 6px 10px; text-align: left; border-bottom: 1px solid var(--line, #ffffff22); white-space: nowrap; }
+  .nav-months { margin-top: 28px; }
+</style>

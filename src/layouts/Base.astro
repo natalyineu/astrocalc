@@ -1,5 +1,6 @@
 ---
-import { getT, enabledLocales, localeMeta } from '../i18n';
+import { getT, enabledLocales, localeMeta, hasOwn } from '../i18n';
+import { MOON_YEARS } from '../lib/moonCal';
 import { alternates, pageUrl } from '../lib/routes';
 import { TOOL_IDS, SIGN_IDS, SIGN_CORE, STATIC_PAGE_IDS } from '../data/core';
 import { DEFAULT_LOCALE } from '../i18n/config';
@@ -11,6 +12,7 @@ interface Props { locale: string; pageId: string; title: string; description: st
 const { locale, pageId, title, description } = Astro.props;
 const t = getT(locale);
 const meta = localeMeta(locale);
+const moonOn = hasOwn(locale, 'moonCal');
 const site = Astro.site!;
 const abs = (p: string) => new URL(p, site).toString();
 const alts = alternates(pageId);
@@ -93,6 +95,7 @@ const themes = [
         <p>
           {STATIC_PAGE_IDS.map((p, i) => <><a href={pageUrl(locale, `page:${p}`)}>{t.pages[p].h1}</a>{i < STATIC_PAGE_IDS.length - 1 ? ' · ' : ''}</>)}
         </p>
+        {moonOn && <p><a href={pageUrl(locale, `moon:${MOON_YEARS[0]}`)}>{t.moonCal.hub.h1.replace('{year}', String(MOON_YEARS[0]))}</a></p>}
         <p class="langs">
           {alts.map((a) => <a href={a.path} hreflang={a.tag}>{a.native}</a>)}
         </p>

@@ -299,5 +299,83 @@
     "communityTitle": "Daily astrological insights",
     "communityDesc": "Get weekly transit breakdowns and personalized syncs in our community.",
     "communityBtn": "Join the community"
+  },
+  "moonCal": {
+    "slug": "moon-calendar",
+    "crumb": "Moon calendar",
+    "kinds": {
+      "new": "New Moon",
+      "firstQuarter": "First Quarter Moon",
+      "full": "Full Moon",
+      "lastQuarter": "Last Quarter Moon"
+    },
+    "phases": {
+      "new": "New Moon",
+      "waxingCrescent": "Waxing Crescent",
+      "firstQuarter": "First Quarter",
+      "waxingGibbous": "Waxing Gibbous",
+      "full": "Full Moon",
+      "waningGibbous": "Waning Gibbous",
+      "lastQuarter": "Last Quarter",
+      "waningCrescent": "Waning Crescent"
+    },
+    "hub": {
+      "title": "Moon Calendar {year}: Moon Signs, New and Full Moons by Month",
+      "description": "Moon calendar for {year} with the Moon's sign and phase for every day, plus exact dates of new and full moons. Calculated from astronomical data.",
+      "h1": "Moon Calendar {year}",
+      "lead": "Find the Moon's zodiac sign and phase for any day of {year}, with exact new and full moon dates calculated from astronomical data.",
+      "todayLabel": "The Moon right now",
+      "todayText": "Today the Moon is in {sign}, about {lit}% lit, in its {phase} phase.",
+      "monthsHeading": "Choose a month",
+      "yearHeading": "New Moons and Full Moons in {year}",
+      "yearLine": "{kind}: {date} at {time} UTC, in {sign}",
+      "howHeading": "How to use this calendar",
+      "how": [
+        "Each month page lists the Moon's sign for every day, the exact minute it moves from one sign to the next, and the date of each new, first quarter, full and last quarter Moon. The numbers come from the same open-source astronomy library that powers the moon sign calculator, so the sign changes match the real position of the Moon in the tropical zodiac, not a rounded table.",
+        "The Moon travels through all twelve signs in about 27 and a half days, which means it spends roughly two and a half days in each one. Astrologers read the sign as the emotional tone of the day: a Moon in Taurus tends to feel slow and sensory, a Moon in Gemini restless and talkative, a Moon in Scorpio intense and private. The phase tells you where you are in the cycle, from the quiet start at the New Moon to the peak at the Full Moon and the release that follows.",
+        "All times on these pages are in Coordinated Universal Time (UTC). If you live in New York in winter, subtract five hours; in Berlin add one; in Tokyo add nine. A sign change that happens late in the evening in UTC can fall on the next calendar day where you live, so check the offset before you plan around an exact moment.",
+        "Treat the calendar as a reflection tool, not a prediction. Many people use the lunar rhythm to time small rituals, such as setting intentions at the New Moon or reviewing the month at the Full Moon, and that is a perfectly reasonable use. Astrology is offered here for entertainment and self-reflection, and nothing on this site replaces medical, legal or financial advice."
+      ]
+    },
+    "month": {
+      "title": "Moon Calendar {month} {year}: Moon Signs, Phases and Dates",
+      "description": "Moon sign and phase for every day of {month} {year}, exact sign change times and the dates of the new, first quarter, full and last quarter Moon.",
+      "h1": "Moon Calendar for {month} {year}",
+      "lead": "The Moon's zodiac sign and phase for each day of {month} {year}, with exact sign changes and moon phase dates in UTC.",
+      "introHeading": "{month} {year} at a glance",
+      "intro": "{month} {year} opens with the Moon in {startSign}. During the month it changes sign {n} times and visits all twelve signs, with the first change on {firstDate}. There are {phaseCount} major phases in the month, listed below with their exact times. All times are in UTC.",
+      "intro2": "The day-by-day table shows the sign the Moon occupies at noon UTC, its phase and the share of the disc that is lit. Because the Moon moves about 13 degrees a day, the sign at noon is a fair summary of the day, but the sign change list below gives the exact minute if you need it.",
+      "phasesHeading": "Moon phases in {month} {year}",
+      "phaseLine": "{kind}: {date} at {time} UTC, with the Moon in {sign}.",
+      "ingressHeading": "When the Moon changes sign in {month}",
+      "ingressLine": "{date} at {time} UTC: the Moon enters {sign}.",
+      "tableHeading": "Day-by-day Moon sign and phase",
+      "cols": {
+        "day": "Day",
+        "sign": "Moon sign",
+        "phase": "Phase",
+        "lit": "Lit"
+      },
+      "signsHeading": "What each Moon sign brings",
+      "signsIntro": "The Moon visits every sign in {month}. Here is the traditional reading of each, which you can use to plan the days it is in.",
+      "signLine": "Moon in {sign}, from {from} to {to}.",
+      "prev": "← {month} {year}",
+      "next": "{month} {year} →",
+      "allMonths": "All months of {year}"
+    },
+    "signs": {
+      "aries": "Moon in Aries is quick, direct and impatient. Feelings arrive fast and leave fast, so it suits starting things, exercise and honest conversations, but it is not the day for long negotiations. Watch for sharp words said in a hurry.",
+      "taurus": "Moon in Taurus is calm, physical and attached to comfort. It favours good food, a walk, money tasks done slowly and anything that needs patience. People dig in their heels now, so avoid forcing a quick change of mind.",
+      "gemini": "Moon in Gemini is curious, talkative and scattered. It is a good time for messages, short trips, learning and meeting people, and a poor time for deep silence. Mood shifts easily, so write things down.",
+      "cancer": "Moon in Cancer is at home, which makes feelings stronger and memory sharper. It suits family, cooking, caring for others and time in a familiar place. Sensitivity runs high, so be gentle with criticism.",
+      "leo": "Moon in Leo is warm, proud and generous. It suits creative work, performing, play and anything done with heart and an audience in mind. Pride is easily hurt, so praise goes further than advice.",
+      "virgo": "Moon in Virgo is practical, tidy and analytical. It suits planning, cleaning, health routines and fixing small problems. The risk is overthinking and harsh self-judgement, so keep standards realistic.",
+      "libra": "Moon in Libra seeks balance, beauty and company. It suits partnerships, diplomacy, art and decisions that need weighing both sides. Indecision is the trap, so set a deadline for choosing.",
+      "scorpio": "Moon in Scorpio is intense, private and perceptive. It suits research, honest talks about hard things and finishing what you avoided. Jealousy and secrecy can surface, so name feelings rather than testing people.",
+      "sagittarius": "Moon in Sagittarius is restless, optimistic and hungry for meaning. It suits travel, study, sport and big-picture planning. Promises come easily, so check the details before you commit.",
+      "capricorn": "Moon in Capricorn is serious, disciplined and goal-minded. It suits work, structure, long-term plans and taking responsibility. Feelings are kept in check, so make a little room for rest and warmth.",
+      "aquarius": "Moon in Aquarius is detached, original and social. It suits groups, friends, technology and fresh ideas. Emotions can feel distant, so say plainly what you need instead of expecting to be read.",
+      "pisces": "Moon in Pisces is dreamy, empathic and porous. It suits rest, music, imagination and quiet reflection. Boundaries blur easily, so avoid big financial or legal decisions and protect your energy."
+    }
   }
 }

@@ -1,4 +1,5 @@
-import { enabledLocales, getT, localeMeta } from '../i18n';
+import { enabledLocales, getT, localeMeta, hasOwn } from '../i18n';
+import { MOON_YEARS } from './moonCal';
 import { SIGN_IDS, TOOL_IDS, STATIC_PAGE_IDS } from '../data/core';
 
 export interface Page {
@@ -29,6 +30,13 @@ export function allPages(): Page[] {
         const a = SIGN_IDS[i], b = SIGN_IDS[j];
         add(`pair:${a}:${b}`, 'pair',
           `${t.tools.compatibility.slug}/${t.signs[a].slug}-${t.compat.connector}-${t.signs[b].slug}`, { a, b });
+      }
+    }
+    if (hasOwn(code, 'moonCal')) {
+      const mc = t.moonCal;
+      for (const y of MOON_YEARS) {
+        add(`moon:${y}`, 'moonhub', `${mc.slug}/${y}`, { year: y });
+        for (let m = 1; m <= 12; m++) add(`moon:${y}-${String(m).padStart(2, '0')}`, 'moonmonth', `${mc.slug}/${y}-${String(m).padStart(2, '0')}`, { year: y, month: m });
       }
     }
     for (const p of STATIC_PAGE_IDS) add(`page:${p}`, 'static', t.pages[p].slug, { page: p });
