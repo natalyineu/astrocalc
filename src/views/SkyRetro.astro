@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getT, fmt, localeMeta } from '../i18n';
+import { allSigns } from '../lib/content';
+import { retrogradePeriods } from '../lib/sky';
+import { pageUrl } from '../lib/routes';
+const { locale, page } = Astro.props;
+const { year } = page.props;
+const t = getT(locale);
+const sk = t.sky.retro;
+const tag = localeMeta(locale).tag;
+const signs = Object.fromEntries(allSigns(locale).map((s) => [s.id, s.name]));
+const dateF = new Intl.DateTimeFormat(tag, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const planetName = (b: string) => t.planets[b.toLowerCase()];
+const periods = retrogradePeriods(year);
+const vars = { year };
+const line = (p: any) => fmt(p.beforeYear ? sk.lineBefore : p.afterYear ? sk.lineAfter : sk.line, {
+  planet: planetName(p.body), start: dateF.format(p.start), end: dateF.format(p.end), startSign: signs[p.startSign], endSign: signs[p.endSign],
+});
+---
+<Base locale={locale} pageId={page.id} title={fmt(sk.title, vars)} description={fmt(sk.description, vars)}>
+  <p class="crumbs"><a href={pageUrl(locale, 'home')}>{t.ui.home}</a> › {fmt(sk.crumb, vars)}</p>
+  <h1>{fmt(sk.h1, vars)}</h1>
+  <p class="lead">{fmt(sk.lead, vars)}</p>
+  <h2>{fmt(sk.tableHeading, vars)}</h2>
+  <ul>{periods.map((p) => <li>{line(p)}</li>)}</ul>
+  <AdSlot slot={import.meta.env.PUBLIC_AD_SLOT_CONTENT} />
+  <h2>{sk.whatHeading}</h2>
+  {sk.what.map((x: string) => <p>{x}</p>)}
+  <h2>{sk.planetsHeading}</h2>
+  {Object.keys(sk.planets).map((b) => <><h3>{planetName(b)}</h3><p>{sk.planets[b]}</p></>)}
+  <p><a href={pageUrl(locale, `sky:eclipse:${year}`)}>{fmt(t.sky.eclipse.crumb, vars)}</a></p>
+</Base>

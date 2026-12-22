@@ -1,5 +1,6 @@
 import { enabledLocales, getT, localeMeta, hasOwn } from '../i18n';
 import { MOON_YEARS } from './moonCal';
+import { SKY_YEARS } from './sky';
 import { SIGN_IDS, TOOL_IDS, STATIC_PAGE_IDS } from '../data/core';
 
 export interface Page {
@@ -37,6 +38,15 @@ export function allPages(): Page[] {
       for (const y of MOON_YEARS) {
         add(`moon:${y}`, 'moonhub', `${mc.slug}/${y}`, { year: y });
         for (let m = 1; m <= 12; m++) add(`moon:${y}-${String(m).padStart(2, '0')}`, 'moonmonth', `${mc.slug}/${y}-${String(m).padStart(2, '0')}`, { year: y, month: m });
+      }
+    }
+    if (hasOwn(code, 'planetSign')) {
+      for (const pl of ['venus', 'mars', 'mercury']) add(`planet:${pl}`, 'planetsign', t.planetSign.planets[pl].slug, { planet: pl });
+    }
+    if (hasOwn(code, 'sky')) {
+      for (const y of SKY_YEARS) {
+        add(`sky:retro:${y}`, 'skyretro', `${t.sky.slug}/${t.sky.retro.slug}-${y}`, { year: y });
+        add(`sky:eclipse:${y}`, 'skyeclipse', `${t.sky.slug}/${t.sky.eclipse.slug}-${y}`, { year: y });
       }
     }
     for (const p of STATIC_PAGE_IDS) add(`page:${p}`, 'static', t.pages[p].slug, { page: p });

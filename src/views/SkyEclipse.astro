@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getT, fmt, localeMeta } from '../i18n';
+import { allSigns } from '../lib/content';
+import { eclipses } from '../lib/sky';
+import { pageUrl } from '../lib/routes';
+const { locale, page } = Astro.props;
+const { year } = page.props;
+const t = getT(locale);
+const sk = t.sky.eclipse;
+const tag = localeMeta(locale).tag;
+const signs = Object.fromEntries(allSigns(locale).map((s) => [s.id, s.name]));
+const dateF = new Intl.DateTimeFormat(tag, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const timeF = new Intl.DateTimeFormat(tag, { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'UTC' });
+const list = eclipses(year);
+const vars = { year };
+const kindText = (e: any) => sk.names[e.kind][e.type];
+---
+<Base locale={locale} pageId={page.id} title={fmt(sk.title, vars)} description={fmt(sk.description, vars)}>
+  <p class="crumbs"><a href={pageUrl(locale, 'home')}>{t.ui.home}</a> › {fmt(sk.crumb, vars)}</p>
+  <h1>{fmt(sk.h1, vars)}</h1>
+  <p class="lead">{fmt(sk.lead, vars)}</p>
+  <h2>{fmt(sk.listHeading, vars)}</h2>
+  <ul>{list.map((e) => <li>{fmt(sk.line, { date: dateF.format(e.at), time: timeF.format(e.at), kind: kindText(e), sign: signs[e.sign] })}</li>)}</ul>
+  <AdSlot slot={import.meta.env.PUBLIC_AD_SLOT_CONTENT} />
+  <h2>{sk.whatHeading}</h2>
+  {sk.what.map((x: string) => <p>{x}</p>)}
+  <h2>{sk.typesHeading}</h2>
+  {Object.keys(sk.typeText).flatMap((k) => Object.keys(sk.typeText[k]).map((ty) => <p><strong>{sk.names[k][ty]}.</strong> {sk.typeText[k][ty]}</p>))}
+  <h2>{sk.tipsHeading}</h2>
+  {sk.tips.map((x: string) => <p>{x}</p>)}
+  <p><a href={pageUrl(locale, `sky:retro:${year}`)}>{fmt(t.sky.retro.crumb, vars)}</a></p>
+</Base>

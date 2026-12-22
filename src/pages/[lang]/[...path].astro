@@ -8,12 +8,16 @@ import ZodiacSign from '../../views/tools/ZodiacSign.astro';
 import MoonSign from '../../views/tools/MoonSign.astro';
 import Compatibility from '../../views/tools/Compatibility.astro';
 import LifePath from '../../views/tools/LifePath.astro';
+import PlanetSign from '../../views/PlanetSign.astro';
+import SkyRetro from '../../views/SkyRetro.astro';
+import SkyEclipse from '../../views/SkyEclipse.astro';
 import MoonHub from '../../views/MoonHub.astro';
 import MoonMonth from '../../views/MoonMonth.astro';
 import ChineseZodiac from '../../views/tools/ChineseZodiac.astro';
 
 // view id -> component. To add a page type, register it here.
 const VIEWS: Record<string, any> = {
+  planetsign: PlanetSign, skyretro: SkyRetro, skyeclipse: SkyEclipse,
   moonhub: MoonHub, moonmonth: MoonMonth,
   home: Home, sign: Sign, pair: Pair, static: Static,
   'tool:zodiac-sign': ZodiacSign,

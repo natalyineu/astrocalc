@@ -889,7 +889,7 @@
       "crumb": "Retrograde {year}",
       "tableHeading": "All retrogrades in {year}",
       "line": "{planet}: retrograde from {start} in {startSign} until {end} in {endSign}.",
-      "lineBefore": "{planet}: already retrograde at the start of {year}, until {end} in {endSign}. It began on {start} in {startSign}.",
+      "lineBefore": "{planet}: already retrograde at the start of the year, until {end} in {endSign}. It began on {start} in {startSign}.",
       "lineAfter": "{planet}: retrograde from {start} in {startSign}, continuing into the next year (it ends on {end} in {endSign}).",
       "whatHeading": "What retrograde means",
       "what": [
@@ -918,22 +918,43 @@
       "crumb": "Eclipses {year}",
       "listHeading": "Eclipse dates in {year}",
       "line": "{date} at {time} UTC: {kind} in {sign}.",
-      "kinds": {
-        "solar": "Solar eclipse",
-        "lunar": "Lunar eclipse"
-      },
-      "types": {
-        "Total": "total",
-        "Annular": "annular",
-        "Partial": "partial",
-        "Penumbral": "penumbral"
-      },
       "whatHeading": "How eclipses work",
       "what": [
         "A solar eclipse happens at a New Moon, when the Moon passes between the Sun and Earth and hides all or part of the Sun. It can be total, annular (a bright ring remains) or partial, and it is visible only along a narrow path on Earth. A lunar eclipse happens at a Full Moon, when Earth's shadow falls on the Moon. It can be total, partial or penumbral, and it is visible from the whole night side of the planet.",
         "Eclipses come in seasons about every six months, because the Moon's orbit is tilted and only crosses the Sun's path twice a year. Each season brings at least one solar and one lunar eclipse, and sometimes two solar ones. That is why the dates below cluster around February and August.",
         "In astrology, eclipses are read as stronger versions of the New and Full Moon: turning points that close one chapter and open another in the area of life ruled by the sign where they fall. This is symbolic and traditional, and it is offered for reflection, not prediction.",
         "The times are the moment of greatest eclipse in UTC, calculated with the astronomy-engine library. Penumbral lunar eclipses are subtle: the Moon only darkens slightly, and many people cannot see them without a camera."
+      ],
+      "names": {
+        "solar": {
+          "Total": "Total solar eclipse",
+          "Annular": "Annular solar eclipse",
+          "Partial": "Partial solar eclipse"
+        },
+        "lunar": {
+          "Total": "Total lunar eclipse",
+          "Partial": "Partial lunar eclipse",
+          "Penumbral": "Penumbral lunar eclipse"
+        }
+      },
+      "typesHeading": "Eclipse types explained",
+      "typeText": {
+        "solar": {
+          "Total": "A total solar eclipse happens when the Moon fully covers the Sun for a few minutes along a path a hundred or so kilometres wide. Day turns to twilight, the temperature drops and the Sun's corona becomes visible. It is the rarest and most dramatic kind, and a given spot on Earth sees one only about every 375 years on average.",
+          "Annular": "An annular solar eclipse happens when the Moon is too far from Earth to cover the Sun completely, leaving a bright ring of sunlight around its edge, often called the ring of fire. The sky stays fairly bright, and it is never safe to look at without proper solar filters.",
+          "Partial": "A partial solar eclipse happens when the Moon covers only part of the Sun. It is visible over a much wider area than a total eclipse, but the effect is subtle and needs solar eclipse glasses to watch safely."
+        },
+        "lunar": {
+          "Total": "A total lunar eclipse happens when the Moon passes fully through the darkest part of Earth's shadow. It turns a deep copper red, an effect called a blood moon, and can be watched with the naked eye from the whole night side of Earth.",
+          "Partial": "A partial lunar eclipse happens when only part of the Moon enters the darkest shadow. A dark bite appears to be taken out of the Moon while the rest stays bright.",
+          "Penumbral": "A penumbral lunar eclipse happens when the Moon passes only through the faint outer shadow of Earth. The dimming is slight, so many people cannot notice it without comparing photos. Astrologers still mark these dates as eclipse points."
+        }
+      },
+      "tipsHeading": "How to follow an eclipse safely",
+      "tips": [
+        "Never look at a solar eclipse with the naked eye, ordinary sunglasses or a phone camera, except during the brief moments of totality when the Sun is fully covered. Use certified eclipse glasses or a pinhole projector, and check the path of the eclipse for your location, because totality is visible only along a narrow track.",
+        "Lunar eclipses are safe to watch with the naked eye. Binoculars or a small telescope make the colours richer, and a camera on a tripod with a long exposure can capture the red tone. Weather and the Moon's height above your horizon decide how well you will see it.",
+        "If you follow astrology, many people treat the eclipse windows as a time to avoid big commitments and to reflect on what is ending. That is a tradition, not a fact, and it is offered here for reflection only."
       ]
     }
   }
