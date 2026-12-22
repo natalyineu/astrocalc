@@ -24,6 +24,8 @@ jobs:
         env:
           SITE_URL: https://astromatch.fit
           PUBLIC_THEME_SWITCHER: '1'
+      - name: Content quality guard (thin pages, duplicate titles, broken links)
+        run: node scripts/check-quality.mjs --min=3000
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
