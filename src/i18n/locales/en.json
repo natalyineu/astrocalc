@@ -1,5 +1,8 @@
 {
-  "site": { "name": "AstroCalc", "tagline": "Free astrology calculators" },
+  "site": {
+    "name": "AstroCalc",
+    "tagline": "Free astrology calculators"
+  },
   "ui": {
     "home": "Home",
     "about": "About",
@@ -30,11 +33,28 @@
     "life-path": "Numerology",
     "chinese-zodiac": "Chinese"
   },
-  "elements": { "fire": "Fire", "earth": "Earth", "air": "Air", "water": "Water" },
-  "modalities": { "cardinal": "Cardinal", "fixed": "Fixed", "mutable": "Mutable" },
+  "elements": {
+    "fire": "Fire",
+    "earth": "Earth",
+    "air": "Air",
+    "water": "Water"
+  },
+  "modalities": {
+    "cardinal": "Cardinal",
+    "fixed": "Fixed",
+    "mutable": "Mutable"
+  },
   "planets": {
-    "mars": "Mars", "venus": "Venus", "mercury": "Mercury", "moon": "the Moon", "sun": "the Sun",
-    "jupiter": "Jupiter", "saturn": "Saturn", "uranus": "Uranus", "neptune": "Neptune", "pluto": "Pluto"
+    "mars": "Mars",
+    "venus": "Venus",
+    "mercury": "Mercury",
+    "moon": "the Moon",
+    "sun": "the Sun",
+    "jupiter": "Jupiter",
+    "saturn": "Saturn",
+    "uranus": "Uranus",
+    "neptune": "Neptune",
+    "pluto": "Pluto"
   },
   "home": {
     "title": "AstroCalc – Free Astrology Calculators: Zodiac, Moon Sign & Compatibility",
@@ -63,9 +83,18 @@
       "invalidText": "That month does not have that many days.",
       "listHeading": "The 12 zodiac signs and their dates",
       "faq": [
-        { "q": "How do I find my zodiac sign?", "a": "Your zodiac (sun) sign depends on the date you were born. Enter your birth month and day above and the calculator shows your sign, element and ruling planet." },
-        { "q": "What if I was born on the cusp?", "a": "If you were born within a day or two of a sign change, the exact time and place of birth decide your sun sign. Use a birth chart calculator with your birth time to be sure." },
-        { "q": "Are sun signs the same in the southern hemisphere?", "a": "Yes. Western astrology uses the same dates for the zodiac signs everywhere in the world." }
+        {
+          "q": "How do I find my zodiac sign?",
+          "a": "Your zodiac (sun) sign depends on the date you were born. Enter your birth month and day above and the calculator shows your sign, element and ruling planet."
+        },
+        {
+          "q": "What if I was born on the cusp?",
+          "a": "If you were born within a day or two of a sign change, the exact time and place of birth decide your sun sign. Use a birth chart calculator with your birth time to be sure."
+        },
+        {
+          "q": "Are sun signs the same in the southern hemisphere?",
+          "a": "Yes. Western astrology uses the same dates for the zodiac signs everywhere in the world."
+        }
       ]
     },
     "moon-sign": {
@@ -81,10 +110,22 @@
       "aboutHeading": "What your moon sign means",
       "aboutText": "While your sun sign describes your core identity, your moon sign describes your inner world: how you process feelings, what comforts you and how you react when you are not performing for anyone. Two people with the same sun sign can feel very different if their moon signs differ.",
       "faq": [
-        { "q": "What is a moon sign?", "a": "Your moon sign is the zodiac sign the Moon was in when you were born. It is associated with emotions, instincts and what makes you feel secure." },
-        { "q": "Do I need my exact birth time?", "a": "The Moon changes sign roughly every two and a half days, so the date is often enough. If you were born on a day the Moon changed sign, the time matters." },
-        { "q": "How accurate is this calculator?", "a": "It uses astronomical ephemeris calculations of the Moon's ecliptic longitude, the same data used by professional astrology software." },
-        { "q": "What is my UTC offset?", "a": "It is the time difference between your birth place and UTC at that moment. For example New York is UTC−5 in winter and UTC−4 in summer, London is UTC+0 in winter and UTC+1 in summer." }
+        {
+          "q": "What is a moon sign?",
+          "a": "Your moon sign is the zodiac sign the Moon was in when you were born. It is associated with emotions, instincts and what makes you feel secure."
+        },
+        {
+          "q": "Do I need my exact birth time?",
+          "a": "The Moon changes sign roughly every two and a half days, so the date is often enough. If you were born on a day the Moon changed sign, the time matters."
+        },
+        {
+          "q": "How accurate is this calculator?",
+          "a": "It uses astronomical ephemeris calculations of the Moon's ecliptic longitude, the same data used by professional astrology software."
+        },
+        {
+          "q": "What is my UTC offset?",
+          "a": "It is the time difference between your birth place and UTC at that moment. For example New York is UTC−5 in winter and UTC−4 in summer, London is UTC+0 in winter and UTC+1 in summer."
+        }
       ]
     },
     "compatibility": {
@@ -112,9 +153,18 @@
       "resultLabel": "Your life path number is",
       "meaningsHeading": "Life path number meanings",
       "faq": [
-        { "q": "How do you calculate a life path number?", "a": "Reduce the birth year, month and day separately to single digits, add them together and reduce again. The numbers 11, 22 and 33 are master numbers and are not reduced further." },
-        { "q": "What are master numbers?", "a": "Master numbers 11, 22 and 33 are considered to carry a stronger potential and a stronger challenge than their single-digit versions." },
-        { "q": "Is numerology scientifically proven?", "a": "No. Numerology is a belief system used for reflection and entertainment, not a predictive science." }
+        {
+          "q": "How do you calculate a life path number?",
+          "a": "Reduce the birth year, month and day separately to single digits, add them together and reduce again. The numbers 11, 22 and 33 are master numbers and are not reduced further."
+        },
+        {
+          "q": "What are master numbers?",
+          "a": "Master numbers 11, 22 and 33 are considered to carry a stronger potential and a stronger challenge than their single-digit versions."
+        },
+        {
+          "q": "Is numerology scientifically proven?",
+          "a": "No. Numerology is a belief system used for reflection and entertainment, not a predictive science."
+        }
       ]
     },
     "chinese-zodiac": {
@@ -132,42 +182,331 @@
       "animalsHeading": "The 12 animals",
       "animalsText": "The animal cycle repeats every 12 years and combines with five elements for a 60-year cycle. The year changes at Lunar New Year, not on January 1.",
       "faq": [
-        { "q": "Why is my Chinese zodiac animal different from my birth year?", "a": "The Chinese zodiac year starts on Lunar New Year, which falls between late January and mid February. If you were born before it, your animal is the one from the previous year." },
-        { "q": "What is the Chinese zodiac element?", "a": "Each year also has one of five elements: Wood, Fire, Earth, Metal, Water. Each element lasts two years, which gives a 60-year cycle." }
+        {
+          "q": "Why is my Chinese zodiac animal different from my birth year?",
+          "a": "The Chinese zodiac year starts on Lunar New Year, which falls between late January and mid February. If you were born before it, your animal is the one from the previous year."
+        },
+        {
+          "q": "What is the Chinese zodiac element?",
+          "a": "Each year also has one of five elements: Wood, Fire, Earth, Metal, Water. Each element lasts two years, which gives a 60-year cycle."
+        }
       ]
     }
   },
   "chinese": {
-    "animals": ["Rat", "Ox", "Tiger", "Rabbit", "Dragon", "Snake", "Horse", "Goat", "Monkey", "Rooster", "Dog", "Pig"],
-    "elements": ["Wood", "Fire", "Earth", "Metal", "Water"]
+    "animals": [
+      "Rat",
+      "Ox",
+      "Tiger",
+      "Rabbit",
+      "Dragon",
+      "Snake",
+      "Horse",
+      "Goat",
+      "Monkey",
+      "Rooster",
+      "Dog",
+      "Pig"
+    ],
+    "elements": [
+      "Wood",
+      "Fire",
+      "Earth",
+      "Metal",
+      "Water"
+    ]
   },
   "lifePath": {
-    "1": { "title": "The Leader", "text": "Independent, driven and original. Life path 1 people start things, trust their own judgement and learn to balance self-reliance with cooperation." },
-    "2": { "title": "The Peacemaker", "text": "Sensitive, diplomatic and attuned to others. Life path 2 thrives in partnership and learns to speak up for its own needs." },
-    "3": { "title": "The Communicator", "text": "Expressive, creative and sociable. Life path 3 brings joy and ideas, and learns to focus its many talents." },
-    "4": { "title": "The Builder", "text": "Practical, disciplined and dependable. Life path 4 builds lasting foundations and learns to stay flexible." },
-    "5": { "title": "The Adventurer", "text": "Freedom-loving, curious and adaptable. Life path 5 craves variety and learns commitment without feeling caged." },
-    "6": { "title": "The Nurturer", "text": "Caring, responsible and community-minded. Life path 6 looks after others and learns not to carry everyone's burdens." },
-    "7": { "title": "The Seeker", "text": "Analytical, introspective and spiritual. Life path 7 searches for truth and learns to trust and connect." },
-    "8": { "title": "The Powerhouse", "text": "Ambitious, strategic and results-oriented. Life path 8 is drawn to achievement and learns to balance success with values." },
-    "9": { "title": "The Humanitarian", "text": "Compassionate, idealistic and generous. Life path 9 serves a bigger picture and learns to let go." },
-    "11": { "title": "The Visionary (master number)", "text": "Intuitive, inspiring and highly sensitive. Life path 11 carries a strong inner vision and learns to ground it in daily life." },
-    "22": { "title": "The Master Builder (master number)", "text": "Practical visionary with the potential to turn big dreams into reality, and the pressure that comes with it." },
-    "33": { "title": "The Master Teacher (master number)", "text": "Selfless, healing and devoted to uplifting others. Life path 33 learns to care for itself while serving." }
+    "1": {
+      "title": "The Leader",
+      "text": "Independent, driven and original. Life path 1 people start things, trust their own judgement and learn to balance self-reliance with cooperation."
+    },
+    "2": {
+      "title": "The Peacemaker",
+      "text": "Sensitive, diplomatic and attuned to others. Life path 2 thrives in partnership and learns to speak up for its own needs."
+    },
+    "3": {
+      "title": "The Communicator",
+      "text": "Expressive, creative and sociable. Life path 3 brings joy and ideas, and learns to focus its many talents."
+    },
+    "4": {
+      "title": "The Builder",
+      "text": "Practical, disciplined and dependable. Life path 4 builds lasting foundations and learns to stay flexible."
+    },
+    "5": {
+      "title": "The Adventurer",
+      "text": "Freedom-loving, curious and adaptable. Life path 5 craves variety and learns commitment without feeling caged."
+    },
+    "6": {
+      "title": "The Nurturer",
+      "text": "Caring, responsible and community-minded. Life path 6 looks after others and learns not to carry everyone's burdens."
+    },
+    "7": {
+      "title": "The Seeker",
+      "text": "Analytical, introspective and spiritual. Life path 7 searches for truth and learns to trust and connect."
+    },
+    "8": {
+      "title": "The Powerhouse",
+      "text": "Ambitious, strategic and results-oriented. Life path 8 is drawn to achievement and learns to balance success with values."
+    },
+    "9": {
+      "title": "The Humanitarian",
+      "text": "Compassionate, idealistic and generous. Life path 9 serves a bigger picture and learns to let go."
+    },
+    "11": {
+      "title": "The Visionary (master number)",
+      "text": "Intuitive, inspiring and highly sensitive. Life path 11 carries a strong inner vision and learns to ground it in daily life."
+    },
+    "22": {
+      "title": "The Master Builder (master number)",
+      "text": "Practical visionary with the potential to turn big dreams into reality, and the pressure that comes with it."
+    },
+    "33": {
+      "title": "The Master Teacher (master number)",
+      "text": "Selfless, healing and devoted to uplifting others. Life path 33 learns to care for itself while serving."
+    }
   },
   "signs": {
-    "aries": { "name": "Aries", "slug": "aries", "keywords": ["bold", "direct", "energetic"], "strengths": ["courage", "initiative", "honesty"], "challenges": ["impatience", "impulsiveness", "a short fuse"], "love": "Aries loves the chase and wants a partner who can keep up without being controlled." },
-    "taurus": { "name": "Taurus", "slug": "taurus", "keywords": ["steady", "sensual", "loyal"], "strengths": ["reliability", "patience", "practicality"], "challenges": ["stubbornness", "resistance to change", "possessiveness"], "love": "Taurus shows love through consistency, comfort and physical affection." },
-    "gemini": { "name": "Gemini", "slug": "gemini", "keywords": ["curious", "witty", "adaptable"], "strengths": ["communication", "versatility", "humor"], "challenges": ["restlessness", "inconsistency", "overthinking"], "love": "Gemini needs mental connection first; boredom is the fastest way to lose them." },
-    "cancer": { "name": "Cancer", "slug": "cancer", "keywords": ["nurturing", "intuitive", "protective"], "strengths": ["empathy", "loyalty", "emotional depth"], "challenges": ["moodiness", "clinginess", "holding on to the past"], "love": "Cancer builds a home in a relationship and needs to feel emotionally safe." },
-    "leo": { "name": "Leo", "slug": "leo", "keywords": ["generous", "proud", "warm"], "strengths": ["confidence", "creativity", "big-heartedness"], "challenges": ["ego", "need for attention", "stubborn pride"], "love": "Leo loves loudly and wants a partner who is openly appreciative." },
-    "virgo": { "name": "Virgo", "slug": "virgo", "keywords": ["analytical", "helpful", "precise"], "strengths": ["attention to detail", "service", "discipline"], "challenges": ["perfectionism", "self-criticism", "worry"], "love": "Virgo shows love through acts of service and quietly paying attention." },
-    "libra": { "name": "Libra", "slug": "libra", "keywords": ["diplomatic", "charming", "fair"], "strengths": ["harmony", "taste", "social grace"], "challenges": ["indecision", "conflict avoidance", "people-pleasing"], "love": "Libra is a romantic at heart and thrives in partnership." },
-    "scorpio": { "name": "Scorpio", "slug": "scorpio", "keywords": ["intense", "private", "determined"], "strengths": ["loyalty", "perception", "resilience"], "challenges": ["jealousy", "secrecy", "holding grudges"], "love": "Scorpio wants depth or nothing, and trust is earned slowly." },
-    "sagittarius": { "name": "Sagittarius", "slug": "sagittarius", "keywords": ["adventurous", "optimistic", "frank"], "strengths": ["enthusiasm", "openness", "big-picture thinking"], "challenges": ["bluntness", "commitment-phobia", "overpromising"], "love": "Sagittarius needs freedom and a partner who is also a travel companion in life." },
-    "capricorn": { "name": "Capricorn", "slug": "capricorn", "keywords": ["ambitious", "disciplined", "responsible"], "strengths": ["perseverance", "strategy", "dependability"], "challenges": ["workaholism", "pessimism", "emotional reserve"], "love": "Capricorn takes love seriously and shows commitment through long-term action." },
-    "aquarius": { "name": "Aquarius", "slug": "aquarius", "keywords": ["original", "independent", "humanitarian"], "strengths": ["innovation", "objectivity", "loyalty to ideals"], "challenges": ["detachment", "rebelliousness", "emotional distance"], "love": "Aquarius wants friendship and intellectual freedom inside a relationship." },
-    "pisces": { "name": "Pisces", "slug": "pisces", "keywords": ["dreamy", "compassionate", "artistic"], "strengths": ["imagination", "compassion", "adaptability"], "challenges": ["escapism", "boundaries", "oversensitivity"], "love": "Pisces loves without conditions and needs a partner who is gentle and sincere." }
+    "aries": {
+      "name": "Aries",
+      "slug": "aries",
+      "keywords": [
+        "bold",
+        "direct",
+        "energetic"
+      ],
+      "strengths": [
+        "courage",
+        "initiative",
+        "honesty"
+      ],
+      "challenges": [
+        "impatience",
+        "impulsiveness",
+        "a short fuse"
+      ],
+      "love": "Aries loves the chase and wants a partner who can keep up without being controlled."
+    },
+    "taurus": {
+      "name": "Taurus",
+      "slug": "taurus",
+      "keywords": [
+        "steady",
+        "sensual",
+        "loyal"
+      ],
+      "strengths": [
+        "reliability",
+        "patience",
+        "practicality"
+      ],
+      "challenges": [
+        "stubbornness",
+        "resistance to change",
+        "possessiveness"
+      ],
+      "love": "Taurus shows love through consistency, comfort and physical affection."
+    },
+    "gemini": {
+      "name": "Gemini",
+      "slug": "gemini",
+      "keywords": [
+        "curious",
+        "witty",
+        "adaptable"
+      ],
+      "strengths": [
+        "communication",
+        "versatility",
+        "humor"
+      ],
+      "challenges": [
+        "restlessness",
+        "inconsistency",
+        "overthinking"
+      ],
+      "love": "Gemini needs mental connection first; boredom is the fastest way to lose them."
+    },
+    "cancer": {
+      "name": "Cancer",
+      "slug": "cancer",
+      "keywords": [
+        "nurturing",
+        "intuitive",
+        "protective"
+      ],
+      "strengths": [
+        "empathy",
+        "loyalty",
+        "emotional depth"
+      ],
+      "challenges": [
+        "moodiness",
+        "clinginess",
+        "holding on to the past"
+      ],
+      "love": "Cancer builds a home in a relationship and needs to feel emotionally safe."
+    },
+    "leo": {
+      "name": "Leo",
+      "slug": "leo",
+      "keywords": [
+        "generous",
+        "proud",
+        "warm"
+      ],
+      "strengths": [
+        "confidence",
+        "creativity",
+        "big-heartedness"
+      ],
+      "challenges": [
+        "ego",
+        "need for attention",
+        "stubborn pride"
+      ],
+      "love": "Leo loves loudly and wants a partner who is openly appreciative."
+    },
+    "virgo": {
+      "name": "Virgo",
+      "slug": "virgo",
+      "keywords": [
+        "analytical",
+        "helpful",
+        "precise"
+      ],
+      "strengths": [
+        "attention to detail",
+        "service",
+        "discipline"
+      ],
+      "challenges": [
+        "perfectionism",
+        "self-criticism",
+        "worry"
+      ],
+      "love": "Virgo shows love through acts of service and quietly paying attention."
+    },
+    "libra": {
+      "name": "Libra",
+      "slug": "libra",
+      "keywords": [
+        "diplomatic",
+        "charming",
+        "fair"
+      ],
+      "strengths": [
+        "harmony",
+        "taste",
+        "social grace"
+      ],
+      "challenges": [
+        "indecision",
+        "conflict avoidance",
+        "people-pleasing"
+      ],
+      "love": "Libra is a romantic at heart and thrives in partnership."
+    },
+    "scorpio": {
+      "name": "Scorpio",
+      "slug": "scorpio",
+      "keywords": [
+        "intense",
+        "private",
+        "determined"
+      ],
+      "strengths": [
+        "loyalty",
+        "perception",
+        "resilience"
+      ],
+      "challenges": [
+        "jealousy",
+        "secrecy",
+        "holding grudges"
+      ],
+      "love": "Scorpio wants depth or nothing, and trust is earned slowly."
+    },
+    "sagittarius": {
+      "name": "Sagittarius",
+      "slug": "sagittarius",
+      "keywords": [
+        "adventurous",
+        "optimistic",
+        "frank"
+      ],
+      "strengths": [
+        "enthusiasm",
+        "openness",
+        "big-picture thinking"
+      ],
+      "challenges": [
+        "bluntness",
+        "commitment-phobia",
+        "overpromising"
+      ],
+      "love": "Sagittarius needs freedom and a partner who is also a travel companion in life."
+    },
+    "capricorn": {
+      "name": "Capricorn",
+      "slug": "capricorn",
+      "keywords": [
+        "ambitious",
+        "disciplined",
+        "responsible"
+      ],
+      "strengths": [
+        "perseverance",
+        "strategy",
+        "dependability"
+      ],
+      "challenges": [
+        "workaholism",
+        "pessimism",
+        "emotional reserve"
+      ],
+      "love": "Capricorn takes love seriously and shows commitment through long-term action."
+    },
+    "aquarius": {
+      "name": "Aquarius",
+      "slug": "aquarius",
+      "keywords": [
+        "original",
+        "independent",
+        "humanitarian"
+      ],
+      "strengths": [
+        "innovation",
+        "objectivity",
+        "loyalty to ideals"
+      ],
+      "challenges": [
+        "detachment",
+        "rebelliousness",
+        "emotional distance"
+      ],
+      "love": "Aquarius wants friendship and intellectual freedom inside a relationship."
+    },
+    "pisces": {
+      "name": "Pisces",
+      "slug": "pisces",
+      "keywords": [
+        "dreamy",
+        "compassionate",
+        "artistic"
+      ],
+      "strengths": [
+        "imagination",
+        "compassion",
+        "adaptability"
+      ],
+      "challenges": [
+        "escapism",
+        "boundaries",
+        "oversensitivity"
+      ],
+      "love": "Pisces loves without conditions and needs a partner who is gentle and sincere."
+    }
   },
   "signPage": {
     "dir": "signs",
@@ -181,8 +520,18 @@
   },
   "compat": {
     "connector": "and",
-    "ratings": { "excellent": "Excellent match", "strong": "Strong match", "good": "Good with effort", "challenging": "Challenging, but possible" },
-    "stats": { "love": "Love", "friendship": "Friendship", "communication": "Communication", "trust": "Trust" },
+    "ratings": {
+      "excellent": "Excellent match",
+      "strong": "Strong match",
+      "good": "Good with effort",
+      "challenging": "Challenging, but possible"
+    },
+    "stats": {
+      "love": "Love",
+      "friendship": "Friendship",
+      "communication": "Communication",
+      "trust": "Trust"
+    },
     "pairTitle": "{a} and {b} Compatibility: Love, Friendship & Trust",
     "pairDescription": "{a} and {b} compatibility is {score}%. See love, friendship, communication and trust scores and what this {e1}–{e2} pairing means.",
     "pairH1": "{a} and {b} Compatibility",
@@ -194,9 +543,18 @@
     "challengesHeading": "Challenges to watch",
     "challengesLine": "{name}: {list}.",
     "faq": [
-      { "q": "Are {a} and {b} compatible?", "a": "{a} and {b} have a compatibility score of {score}% ({rating}). {summary}" },
-      { "q": "What is the biggest challenge for {a} and {b}?", "a": "{a} can struggle with {ca}, while {b} can struggle with {cb}. Recognising these early helps the relationship." },
-      { "q": "Does compatibility depend only on sun signs?", "a": "No. Moon sign, Venus sign and the full birth charts add a lot of nuance. Sun sign compatibility is a fun starting point rather than a verdict." }
+      {
+        "q": "Are {a} and {b} compatible?",
+        "a": "{a} and {b} have a compatibility score of {score}% ({rating}). {summary}"
+      },
+      {
+        "q": "What is the biggest challenge for {a} and {b}?",
+        "a": "{a} can struggle with {ca}, while {b} can struggle with {cb}. Recognising these early helps the relationship."
+      },
+      {
+        "q": "Does compatibility depend only on sun signs?",
+        "a": "No. Moon sign, Venus sign and the full birth charts add a lot of nuance. Sun sign compatibility is a fun starting point rather than a verdict."
+      }
     ],
     "elementPairs": {
       "fire-fire": "Two fire signs create heat and excitement fast. Both are passionate and confident, so the relationship runs on energy, but neither likes to back down.",
@@ -226,9 +584,15 @@
       "description": "About AstroCalc, free astrology calculators.",
       "h1": "About",
       "blocks": [
-        { "p": "AstroCalc offers free astrology calculators: zodiac sign, moon sign, compatibility, numerology and Chinese zodiac. Moon positions are computed from astronomical ephemeris data." },
-        { "p": "Astrology and numerology are provided for entertainment and self-reflection. They are not scientific predictions, and nothing on this site is medical, legal or financial advice." },
-        { "p": "Contact: rumiantsevanatali@gmail.com. AstroCalc is written and maintained by Nataliia Rumiantseva." }
+        {
+          "p": "AstroCalc offers free astrology calculators: zodiac sign, moon sign, compatibility, numerology and Chinese zodiac. Moon positions are computed from astronomical ephemeris data."
+        },
+        {
+          "p": "Astrology and numerology are provided for entertainment and self-reflection. They are not scientific predictions, and nothing on this site is medical, legal or financial advice."
+        },
+        {
+          "p": "Contact: rumiantsevanatali@gmail.com. AstroCalc is written and maintained by Nataliia Rumiantseva."
+        }
       ]
     },
     "privacy": {
@@ -237,11 +601,21 @@
       "description": "Privacy policy for AstroCalc.",
       "h1": "Privacy Policy",
       "blocks": [
-        { "p": "Birth dates and times that you enter into the calculators are processed in your browser and are not sent to or stored on our servers." },
-        { "h2": "Advertising and analytics" },
-        { "p": "We may use third-party vendors, including Google, to show ads and measure traffic. These vendors use cookies to serve ads based on your visits to this and other websites. You can opt out of personalised advertising in Google Ads Settings." },
-        { "h2": "Contact" },
-        { "p": "Questions about this policy: rumiantsevanatali@gmail.com" }
+        {
+          "p": "Birth dates and times that you enter into the calculators are processed in your browser and are not sent to or stored on our servers."
+        },
+        {
+          "h2": "Advertising and analytics"
+        },
+        {
+          "p": "We may use third-party vendors, including Google, to show ads and measure traffic. These vendors use cookies to serve ads based on your visits to this and other websites. You can opt out of personalised advertising in Google Ads Settings."
+        },
+        {
+          "h2": "Contact"
+        },
+        {
+          "p": "Questions about this policy: rumiantsevanatali@gmail.com"
+        }
       ]
     }
   },
@@ -376,6 +750,191 @@
       "capricorn": "Moon in Capricorn is serious, disciplined and goal-minded. It suits work, structure, long-term plans and taking responsibility. Feelings are kept in check, so make a little room for rest and warmth.",
       "aquarius": "Moon in Aquarius is detached, original and social. It suits groups, friends, technology and fresh ideas. Emotions can feel distant, so say plainly what you need instead of expecting to be read.",
       "pisces": "Moon in Pisces is dreamy, empathic and porous. It suits rest, music, imagination and quiet reflection. Boundaries blur easily, so avoid big financial or legal decisions and protect your energy."
+    }
+  },
+  "planetSign": {
+    "slug": "planet-signs",
+    "planets": {
+      "venus": {
+        "slug": "venus-sign-calculator",
+        "crumb": "Venus sign calculator",
+        "title": "Venus Sign Calculator – Find Your Venus Sign by Birth Date",
+        "description": "Free Venus sign calculator. Enter your birth date and time to see which zodiac sign Venus was in when you were born, calculated from astronomical data.",
+        "h1": "Venus Sign Calculator",
+        "lead": "Venus describes how you love, what you find attractive and how you give and receive affection. Enter your birth date to see its sign.",
+        "button": "Find my Venus sign",
+        "resultLabel": "Your Venus sign",
+        "resultText": "Venus was at {degrees}° {sign} when you were born.",
+        "retroYes": "Venus was retrograde at your birth, so its themes may feel more inward.",
+        "retroNo": "Venus was moving forward (direct) at your birth.",
+        "aboutHeading": "What your Venus sign says",
+        "about": "Venus is the planet of love, beauty, values and pleasure. Its sign shows your romantic style, what you look for in a partner and how you share affection. It changes sign about every four weeks, so it is often different from your Sun sign. Venus never strays far from the Sun, which means it is always in your Sun sign or one of the two neighbouring signs. The calculator uses the astronomy-engine library to find the exact position of Venus at your birth. If you do not know your birth time, noon works for most dates. Venus moves less than a degree and a half a day, so the sign only changes if you were born on the day it crossed a boundary.",
+        "signsHeading": "Venus in each sign",
+        "signs": {
+          "aries": "Venus in Aries loves with energy and honesty. You like the chase, say what you feel and get bored by slow games. Attraction is instant, so you need a partner who keeps up and does not take your directness as aggression.",
+          "taurus": "Venus in Taurus loves with loyalty and the senses. You show care through touch, good food and steady presence, and you move at your own pace. Security matters a great deal, and once you commit it is meant to last.",
+          "gemini": "Venus in Gemini loves with words and curiosity. Conversation is your form of flirting, and a partner who is funny and mentally lively wins you faster than grand gestures. You need variety to stay interested.",
+          "cancer": "Venus in Cancer loves with protection and memory. You give care freely and want to feel safe before you open up. Home, shared rituals and emotional loyalty are how you show affection.",
+          "leo": "Venus in Leo loves with warmth and generosity. You enjoy romance, gestures and being appreciated, and you give the same in return. Pride is part of the package, so respect and praise matter to you.",
+          "virgo": "Venus in Virgo loves through useful care. You notice what your partner needs and quietly provide it, and you value honesty, reliability and small daily kindnesses over drama. Self-criticism can hold you back.",
+          "libra": "Venus in Libra loves with charm and fairness. You want harmony, beauty and a true partnership, and you work hard to keep the peace. Your challenge is avoiding conflict until it grows larger than it needed to be.",
+          "scorpio": "Venus in Scorpio loves with depth and intensity. You want total honesty and a bond that goes beneath the surface, and you do not do casual easily. Trust is everything, and jealousy shows when it is shaken.",
+          "sagittarius": "Venus in Sagittarius loves with freedom and humour. You want a partner who is also a companion for adventure, learning and honest talk. Commitment feels easy when it leaves room to grow.",
+          "capricorn": "Venus in Capricorn loves with commitment and patience. You are cautious at first and show love through reliability, effort and building something together. Warmth grows over time and is deeply dependable.",
+          "aquarius": "Venus in Aquarius loves with friendship and independence. You are drawn to minds that are original and respect your space, and affection often starts as a friendship. Emotional distance can be mistaken for coolness.",
+          "pisces": "Venus in Pisces loves with romance and compassion. You idealise easily, give a lot and respond to tenderness and imagination. Boundaries are your lesson, so choose partners who are kind without taking advantage."
+        },
+        "faq": [
+          {
+            "q": "Why is my Venus sign different from my Sun sign?",
+            "a": "Venus orbits close to the Sun, so it is never more than two signs away. It can be in your Sun sign, the sign before or the sign after."
+          },
+          {
+            "q": "Do I need my birth time?",
+            "a": "Usually not. Venus moves slowly, so the date is enough unless it changed sign on your birthday."
+          }
+        ]
+      },
+      "mars": {
+        "slug": "mars-sign-calculator",
+        "crumb": "Mars sign calculator",
+        "title": "Mars Sign Calculator – Find Your Mars Sign by Birth Date",
+        "description": "Free Mars sign calculator. Enter your birth date and time to see which zodiac sign Mars was in when you were born, calculated from astronomical data.",
+        "h1": "Mars Sign Calculator",
+        "lead": "Mars describes your drive, how you act and how you handle anger and desire. Enter your birth date to see its sign.",
+        "button": "Find my Mars sign",
+        "resultLabel": "Your Mars sign",
+        "resultText": "Mars was at {degrees}° {sign} when you were born.",
+        "retroYes": "Mars was retrograde at your birth, so its themes may feel more inward.",
+        "retroNo": "Mars was moving forward (direct) at your birth.",
+        "aboutHeading": "What your Mars sign says",
+        "about": "Mars is the planet of energy, action, ambition and desire. Its sign shows how you pursue goals, how you fight and what your physical drive looks like. Mars spends about six weeks in a sign on average, though it can stay far longer during retrograde periods. The calculator uses the astronomy-engine library to find the exact position of Mars at your birth. If you do not know your birth time, noon works for most dates, since Mars moves less than a degree a day. A small number of people are born at a retrograde, when Mars looks like it moves backward from Earth, and the calculator tells you if that applies.",
+        "signsHeading": "Mars in each sign",
+        "signs": {
+          "aries": "Mars in Aries acts first and thinks later. Your drive is direct, competitive and fast, and anger flares quickly and passes quickly. Channel it into sport or projects with a clear finish line.",
+          "taurus": "Mars in Taurus is slow to start and hard to stop. You work steadily, resist pressure and can be stubborn when pushed. Anger builds quietly, so release tension through physical activity.",
+          "gemini": "Mars in Gemini acts through talk and movement. You juggle many tasks, argue well and get restless when bored. Energy scatters easily, so pick a few priorities and finish them.",
+          "cancer": "Mars in Cancer acts indirectly and protectively. You fight hardest for the people and home you love, and moods drive your energy. Avoid passive aggression by saying what is wrong.",
+          "leo": "Mars in Leo acts with confidence and flair. You lead, perform and want your effort recognised, and you rarely do things halfway. Wounded pride is the usual trigger for anger.",
+          "virgo": "Mars in Virgo acts with precision and discipline. You excel at detail, process and practical problem solving, and you work best with a plan. Worry and criticism are where the energy leaks.",
+          "libra": "Mars in Libra acts through cooperation and tact. You prefer to negotiate, and you find it hard to act alone or in conflict. Indecision slows you, so set a deadline for deciding.",
+          "scorpio": "Mars in Scorpio acts with focus and persistence. You pursue goals with great intensity, keep your plans private and rarely give up. Resentment can last, so learn to release it.",
+          "sagittarius": "Mars in Sagittarius acts boldly and with optimism. You are energised by movement, big goals and honest debate, and you hate restriction. Impatience and overpromising are the risks.",
+          "capricorn": "Mars in Capricorn acts with discipline and ambition. You work for the long game, handle pressure well and climb steadily. The cost can be overwork, so schedule real rest.",
+          "aquarius": "Mars in Aquarius acts with originality and detachment. You fight for causes and ideas more than for personal gain, and you resist being told what to do. Stubbornness about your own method is the trap.",
+          "pisces": "Mars in Pisces acts by intuition and flow. You give your energy to creative and compassionate work and can struggle with direct confrontation. Without structure, drive can dissolve, so build gentle routines."
+        },
+        "faq": [
+          {
+            "q": "What does Mars in retrograde mean for a birth chart?",
+            "a": "Astrologers say retrograde energy turns inward: drive is less outwardly aggressive and more strategic. It is a tendency, not a verdict."
+          },
+          {
+            "q": "How long is Mars in one sign?",
+            "a": "About six weeks on average, but retrograde periods can extend a stay to several months."
+          }
+        ]
+      },
+      "mercury": {
+        "slug": "mercury-sign-calculator",
+        "crumb": "Mercury sign calculator",
+        "title": "Mercury Sign Calculator – Find Your Mercury Sign by Birth Date",
+        "description": "Free Mercury sign calculator. Enter your birth date and time to see which zodiac sign Mercury was in when you were born, calculated from astronomical data.",
+        "h1": "Mercury Sign Calculator",
+        "lead": "Mercury describes how you think, learn and communicate. Enter your birth date to see its sign.",
+        "button": "Find my Mercury sign",
+        "resultLabel": "Your Mercury sign",
+        "resultText": "Mercury was at {degrees}° {sign} when you were born.",
+        "retroYes": "Mercury was retrograde at your birth, so its themes may feel more inward.",
+        "retroNo": "Mercury was moving forward (direct) at your birth.",
+        "aboutHeading": "What your Mercury sign says",
+        "about": "Mercury is the planet of mind, speech, learning and travel. Its sign shows your thinking style and the way you talk and write. Mercury stays close to the Sun, so it is always in your Sun sign or one of the two signs beside it, and it is retrograde about three times a year for roughly three weeks. The calculator uses the astronomy-engine library to find the exact position of Mercury at your birth, and it tells you whether Mercury was retrograde on your birth date. Because Mercury is the fastest planet, an exact birth time helps if you were born on the day it changed sign.",
+        "signsHeading": "Mercury in each sign",
+        "signs": {
+          "aries": "Mercury in Aries thinks fast and speaks directly. You decide quickly, enjoy debate and dislike long explanations. The risk is speaking before listening, so pause before sending.",
+          "taurus": "Mercury in Taurus thinks slowly and deliberately. You prefer concrete facts, take your time to decide and rarely change your mind. Your speech is calm and practical.",
+          "gemini": "Mercury in Gemini is at home: quick, curious and talkative. You learn through conversation, reading and variety, and you can switch topics in a heartbeat. Depth needs a deliberate effort.",
+          "cancer": "Mercury in Cancer thinks with feeling and memory. You remember how things felt more than exact facts, and you communicate best with people you trust. Words can be guarded until you feel safe.",
+          "leo": "Mercury in Leo speaks with warmth and drama. You are a natural storyteller and presenter, and you think big. Listening to other views is the skill to practise.",
+          "virgo": "Mercury in Virgo is at home: analytical, precise and observant. You catch errors, organise information well and prefer clear, useful language. Overanalysis and nitpicking are the downsides.",
+          "libra": "Mercury in Libra thinks in balance and speaks with tact. You weigh both sides, enjoy collaboration and communicate diplomatically. Making a final decision can take longer than you expect.",
+          "scorpio": "Mercury in Scorpio thinks deeply and investigates. You notice what is hidden, ask probing questions and keep your own counsel. Suspicion can creep in, so check facts before assuming.",
+          "sagittarius": "Mercury in Sagittarius thinks big and speaks frankly. You like philosophy, travel and broad ideas, and you say what you think. Details and tact are what you need to add.",
+          "capricorn": "Mercury in Capricorn thinks practically and plans ahead. Your communication is concise, structured and goal oriented. Humour can be dry, and flexibility takes practice.",
+          "aquarius": "Mercury in Aquarius thinks originally and logically. You are drawn to systems, technology and unconventional ideas, and you enjoy debate for its own sake. You may seem detached when you are only thinking.",
+          "pisces": "Mercury in Pisces thinks by intuition and imagery. You absorb moods and ideas easily and express yourself poetically. Practical details can slip, so use lists and reminders."
+        },
+        "faq": [
+          {
+            "q": "What if I was born during Mercury retrograde?",
+            "a": "Astrologers read it as a more reflective, inward thinking style. It does not mean communication problems for life."
+          },
+          {
+            "q": "Why is my Mercury sign often the same as my Sun sign?",
+            "a": "Mercury never travels more than about 28 degrees from the Sun, so it is in your Sun sign or an adjacent one."
+          }
+        ]
+      }
+    },
+    "hubNote": "More calculators"
+  },
+  "sky": {
+    "slug": "sky",
+    "retro": {
+      "slug": "retrograde",
+      "title": "Planetary Retrograde Dates {year}: Mercury, Venus, Mars and More",
+      "description": "Exact dates of every planetary retrograde in {year}, from Mercury to Pluto, with the sign each planet is in at the start and end.",
+      "h1": "Planetary Retrograde Dates {year}",
+      "lead": "When each planet appears to move backward in {year}, with exact start and end dates in UTC and the zodiac sign at each station.",
+      "crumb": "Retrograde {year}",
+      "tableHeading": "All retrogrades in {year}",
+      "line": "{planet}: retrograde from {start} in {startSign} until {end} in {endSign}.",
+      "lineBefore": "{planet}: already retrograde at the start of {year}, until {end} in {endSign}. It began on {start} in {startSign}.",
+      "lineAfter": "{planet}: retrograde from {start} in {startSign}, continuing into the next year (it ends on {end} in {endSign}).",
+      "whatHeading": "What retrograde means",
+      "what": [
+        "A planet is retrograde when, seen from Earth, it seems to travel backward through the zodiac for a few weeks or months. It is an optical effect: planets never reverse. It happens when Earth overtakes or is overtaken by the planet in its orbit, the same way a slower car appears to drift backward when you pass it.",
+        "Astrologers read retrograde periods as times to review, revisit and slow down rather than start. The inner planets matter most in daily life: Mercury retrogrades about three or four times a year for about three weeks, Venus every nineteen months, and Mars about every two years for two to three months. The outer planets spend four to five months of every year retrograde, so it is a normal part of their cycle rather than an event.",
+        "The dates here are calculated from astronomical positions with the astronomy-engine library, and the stations are found to the nearest hour. The shadow period before and after a retrograde, which some astrologers use, is not shown. All times are UTC, so near midnight the date may differ where you live."
+      ],
+      "planetsHeading": "What each planet's retrograde stands for",
+      "planets": {
+        "Mercury": "Mercury retrograde is the best known. It is linked to communication, travel and technology: double check messages, back up files and expect delays. Many people use it to finish old projects rather than start new ones.",
+        "Venus": "Venus retrograde turns attention to love, money and values. Old relationships and spending habits resurface for review. It is a poor time for dramatic makeovers and a good one for asking what you really want.",
+        "Mars": "Mars retrograde slows drive and action. Energy feels blocked, anger turns inward and plans stall. It rewards patience and strategy rather than force.",
+        "Jupiter": "Jupiter retrograde asks you to rethink beliefs, growth and opportunity. Expansion slows while you reassess what you actually want to grow.",
+        "Saturn": "Saturn retrograde revisits responsibility, structure and limits. It is a long review of commitments, and a time to fix foundations.",
+        "Uranus": "Uranus retrograde brings inner reflection on freedom and change. Sudden shifts feel less external and more personal.",
+        "Neptune": "Neptune retrograde thins illusions. Dreams, ideals and fantasies are tested against reality, which can be disorienting and clarifying.",
+        "Pluto": "Pluto retrograde works quietly on power, control and deep change. The effects are slow and internal."
+      }
+    },
+    "eclipse": {
+      "slug": "eclipses",
+      "title": "Eclipses {year}: Dates, Types and Zodiac Signs",
+      "description": "All solar and lunar eclipses of {year} with exact dates, type (total, annular, penumbral) and the zodiac sign each one falls in.",
+      "h1": "Eclipses {year}",
+      "lead": "Every solar and lunar eclipse in {year}, with the exact time of greatest eclipse in UTC, its type and its zodiac sign.",
+      "crumb": "Eclipses {year}",
+      "listHeading": "Eclipse dates in {year}",
+      "line": "{date} at {time} UTC: {kind} in {sign}.",
+      "kinds": {
+        "solar": "Solar eclipse",
+        "lunar": "Lunar eclipse"
+      },
+      "types": {
+        "Total": "total",
+        "Annular": "annular",
+        "Partial": "partial",
+        "Penumbral": "penumbral"
+      },
+      "whatHeading": "How eclipses work",
+      "what": [
+        "A solar eclipse happens at a New Moon, when the Moon passes between the Sun and Earth and hides all or part of the Sun. It can be total, annular (a bright ring remains) or partial, and it is visible only along a narrow path on Earth. A lunar eclipse happens at a Full Moon, when Earth's shadow falls on the Moon. It can be total, partial or penumbral, and it is visible from the whole night side of the planet.",
+        "Eclipses come in seasons about every six months, because the Moon's orbit is tilted and only crosses the Sun's path twice a year. Each season brings at least one solar and one lunar eclipse, and sometimes two solar ones. That is why the dates below cluster around February and August.",
+        "In astrology, eclipses are read as stronger versions of the New and Full Moon: turning points that close one chapter and open another in the area of life ruled by the sign where they fall. This is symbolic and traditional, and it is offered for reflection, not prediction.",
+        "The times are the moment of greatest eclipse in UTC, calculated with the astronomy-engine library. Penumbral lunar eclipses are subtle: the Moon only darkens slightly, and many people cannot see them without a camera."
+      ]
     }
   }
 }

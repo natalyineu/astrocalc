@@ -22,7 +22,7 @@ export const LOCALES: LocaleMeta[] = [
   { code: 'nl', tag: 'nl', name: 'Dutch', native: 'Nederlands' },
   { code: 'ja', tag: 'ja', name: 'Japanese', native: '日本語' },
   { code: 'ko', tag: 'ko', name: 'Korean', native: '한국어' },
-  { code: 'zh', tag: 'zh-Hans', name: 'Chinese (Simplified)', native: '简体中文' },
+  { code: 'zh', tag: 'zh-Hant', name: 'Chinese (Traditional)', native: '繁體中文' },
   { code: 'hi', tag: 'hi', name: 'Hindi', native: 'हिन्दी' },
   { code: 'ar', tag: 'ar', name: 'Arabic', native: 'العربية', dir: 'rtl' },
   { code: 'vi', tag: 'vi', name: 'Vietnamese', native: 'Tiếng Việt' },

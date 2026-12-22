@@ -1,0 +1,381 @@
+{
+  "site": { "name": "AstroCalc", "tagline": "Calcolatori di astrologia gratuiti" },
+  "ui": {
+    "home": "Home",
+    "about": "Chi siamo",
+    "privacy": "Informativa sulla privacy",
+    "language": "Lingua",
+    "faq": "Domande frequenti",
+    "keywords": "Parole chiave",
+    "strengths": "Punti di forza",
+    "challenges": "Sfide",
+    "ruledBy": "governato da {ruler}",
+    "signSummary": "{dates} · {element} · {modality} · {ruledBy}",
+    "month": "Mese",
+    "day": "Giorno",
+    "birthDate": "Data di nascita",
+    "birthTime": "Ora di nascita",
+    "dateOfBirth": "Data di nascita",
+    "timezone": "Fuso orario del luogo di nascita",
+    "disclaimer": "L'astrologia è proposta solo a scopo di intrattenimento e riflessione personale.",
+    "browseSigns": "Scopri i 12 segni",
+    "checkAnother": "← Controlla un'altra coppia",
+    "readProfile": "Leggi il profilo completo",
+    "aboutSign": "Su questo segno"
+  },
+  "nav": {
+    "zodiac-sign": "Segno",
+    "moon-sign": "Luna",
+    "compatibility": "Compatibilità",
+    "life-path": "Numerologia",
+    "chinese-zodiac": "Cinese"
+  },
+  "elements": { "fire": "Fuoco", "earth": "Terra", "air": "Aria", "water": "Acqua" },
+  "modalities": { "cardinal": "Cardinale", "fixed": "Fisso", "mutable": "Mutevole" },
+  "planets": {
+    "mars": "Marte", "venus": "Venere", "mercury": "Mercurio", "moon": "la Luna", "sun": "il Sole",
+    "jupiter": "Giove", "saturn": "Saturno", "uranus": "Urano", "neptune": "Nettuno", "pluto": "Plutone"
+  },
+  "home": {
+    "title": "AstroCalc – Calcolatori di astrologia gratuiti: segno zodiacale, segno lunare e compatibilità",
+    "description": "Calcolatori di astrologia gratuiti: segno zodiacale, segno lunare, compatibilità di coppia, numero del percorso di vita e zodiaco cinese. Veloci, precisi e senza registrazione.",
+    "h1": "Calcolatori di astrologia gratuiti",
+    "lead": "Segno zodiacale, segno lunare, compatibilità e numerologia, senza bisogno di registrarti.",
+    "toolDescriptions": {
+      "zodiac-sign": "Scopri il tuo segno solare dalla data di nascita",
+      "moon-sign": "Scopri dove si trovava la Luna quando sei nato",
+      "compatibility": "Punteggi di amore e amicizia per qualsiasi coppia di segni",
+      "life-path": "Numerologia dalla tua data di nascita",
+      "chinese-zodiac": "Il tuo animale e il tuo elemento"
+    }
+  },
+  "tools": {
+    "zodiac-sign": {
+      "slug": "calcolatore-segno-zodiacale",
+      "crumb": "Calcolatore del segno zodiacale",
+      "title": "Calcolatore del segno zodiacale – Scopri il tuo segno solare dalla data di nascita",
+      "description": "Calcolatore del segno zodiacale gratuito. Inserisci la tua data di nascita e scopri subito il tuo segno solare, l'elemento, la modalità e il pianeta governatore.",
+      "h1": "Calcolatore del segno zodiacale",
+      "lead": "Inserisci la tua data di nascita per scoprire il tuo segno solare.",
+      "button": "Scopri il mio segno",
+      "resultLabel": "Il tuo segno zodiacale è",
+      "invalidTitle": "Data non valida",
+      "invalidText": "Quel mese non ha così tanti giorni.",
+      "listHeading": "I 12 segni zodiacali e le loro date",
+      "faq": [
+        { "q": "Come faccio a scoprire il mio segno zodiacale?", "a": "Il tuo segno zodiacale (solare) dipende dalla data in cui sei nato. Inserisci qui sopra il mese e il giorno di nascita e il calcolatore ti mostra il tuo segno, l'elemento e il pianeta governatore." },
+        { "q": "E se sono nato sulla cuspide?", "a": "Se sei nato a uno o due giorni da un cambio di segno, a decidere il tuo segno solare sono l'ora e il luogo esatti di nascita. Usa un calcolatore del tema natale con la tua ora di nascita per esserne sicuro." },
+        { "q": "I segni solari sono gli stessi nell'emisfero australe?", "a": "Sì. L'astrologia occidentale usa le stesse date per i segni zodiacali in tutto il mondo." }
+      ]
+    },
+    "moon-sign": {
+      "slug": "calcolatore-segno-lunare",
+      "crumb": "Calcolatore del segno lunare",
+      "title": "Calcolatore del segno lunare – Scopri gratis il tuo segno lunare",
+      "description": "Calcolatore del segno lunare gratuito. Inserisci data, ora e fuso orario di nascita per scoprire in quale segno zodiacale si trovava la Luna, calcolato su dati astronomici.",
+      "h1": "Calcolatore del segno lunare",
+      "lead": "Scopri in quale segno zodiacale si trovava la Luna nel momento in cui sei nato.",
+      "button": "Calcola il mio segno lunare",
+      "resultLabel": "Il tuo segno lunare è",
+      "resultText": "La tua Luna era a circa {degrees}° {sign}. Luna di {element}, energia {modality}. Dal punto di vista emotivo tendi a essere {keywords}.",
+      "aboutHeading": "Cosa significa il tuo segno lunare",
+      "aboutText": "Se il segno solare descrive la tua identità di fondo, il segno lunare descrive il tuo mondo interiore: come elabori le emozioni, cosa ti consola e come reagisci quando non devi recitare per nessuno. Due persone con lo stesso segno solare possono sentirsi molto diverse se il loro segno lunare non è lo stesso.",
+      "faq": [
+        { "q": "Cos'è il segno lunare?", "a": "Il segno lunare è il segno zodiacale in cui si trovava la Luna quando sei nato. È associato alle emozioni, agli istinti e a ciò che ti fa sentire al sicuro." },
+        { "q": "Mi serve l'ora esatta di nascita?", "a": "La Luna cambia segno più o meno ogni due giorni e mezzo, quindi spesso basta la data. Se sei nato in un giorno in cui la Luna ha cambiato segno, l'ora è importante." },
+        { "q": "Quanto è preciso questo calcolatore?", "a": "Usa calcoli di effemeridi astronomiche della longitudine eclittica della Luna, gli stessi dati impiegati dai software di astrologia professionali." },
+        { "q": "Qual è il mio scarto rispetto all'UTC?", "a": "È la differenza di fuso orario tra il tuo luogo di nascita e l'UTC in quel momento. Per esempio New York è UTC−5 in inverno e UTC−4 in estate, Londra è UTC+0 in inverno e UTC+1 in estate." }
+      ]
+    },
+    "compatibility": {
+      "slug": "compatibilita-zodiacale",
+      "crumb": "Compatibilità zodiacale",
+      "title": "Calcolatore di compatibilità zodiacale – Amore, amicizia e fiducia",
+      "description": "Calcolatore di compatibilità zodiacale gratuito. Scegli due segni per vedere i punteggi di amore, amicizia, comunicazione e fiducia di ognuna delle 78 coppie di segni.",
+      "h1": "Calcolatore di compatibilità zodiacale",
+      "lead": "Scegli due segni per vedere quanto sono compatibili.",
+      "firstSign": "Primo segno",
+      "secondSign": "Secondo segno",
+      "button": "Controlla la compatibilità",
+      "bySignHeading": "Compatibilità per segno",
+      "bySignSummary": "Compatibilità {name}",
+      "pairLink": "{a} e {b}"
+    },
+    "life-path": {
+      "slug": "calcolatore-percorso-di-vita",
+      "crumb": "Calcolatore del numero del percorso di vita",
+      "title": "Calcolatore del numero del percorso di vita – Numerologia dalla data di nascita",
+      "description": "Calcolatore del numero del percorso di vita gratuito. Inserisci la tua data di nascita per scoprire il tuo numero del percorso di vita in numerologia e il suo significato.",
+      "h1": "Calcolatore del numero del percorso di vita",
+      "lead": "Il tuo numero del percorso di vita si calcola a partire dalla data di nascita completa.",
+      "button": "Calcola",
+      "resultLabel": "Il tuo numero del percorso di vita è",
+      "meaningsHeading": "Significato dei numeri del percorso di vita",
+      "faq": [
+        { "q": "Come si calcola il numero del percorso di vita?", "a": "Riduci separatamente anno, mese e giorno di nascita a una sola cifra, somma i tre risultati e riduci di nuovo. I numeri 11, 22 e 33 sono numeri maestri e non si riducono ulteriormente." },
+        { "q": "Cosa sono i numeri maestri?", "a": "Si ritiene che i numeri maestri 11, 22 e 33 portino con sé un potenziale più forte e una sfida più grande rispetto alle loro versioni a una cifra." },
+        { "q": "La numerologia è scientificamente provata?", "a": "No. La numerologia è un sistema di credenze usato per riflettere e divertirsi, non una scienza predittiva." }
+      ]
+    },
+    "chinese-zodiac": {
+      "slug": "calcolatore-zodiaco-cinese",
+      "crumb": "Calcolatore dello zodiaco cinese",
+      "title": "Calcolatore dello zodiaco cinese – Scopri il tuo animale e il tuo elemento",
+      "description": "Calcolatore dello zodiaco cinese gratuito. Inserisci la tua data di nascita per scoprire il tuo animale e il tuo elemento, con il corretto limite del Capodanno lunare.",
+      "h1": "Calcolatore dello zodiaco cinese",
+      "lead": "Scopri il tuo animale e il tuo elemento dello zodiaco cinese dalla data di nascita.",
+      "button": "Scopri il mio animale",
+      "resultLabel": "Il tuo segno dello zodiaco cinese è",
+      "resultName": "{animal} di {element}",
+      "resultYear": "Il tuo anno dello zodiaco cinese è il {year}.",
+      "resultYearBefore": "Sei nato prima del Capodanno lunare del {birthYear}, quindi il tuo anno dello zodiaco cinese è il {year}.",
+      "animalsHeading": "I 12 animali",
+      "animalsText": "Il ciclo degli animali si ripete ogni 12 anni e si combina con cinque elementi, formando un ciclo di 60 anni. L'anno cambia con il Capodanno lunare, non il 1° gennaio.",
+      "faq": [
+        { "q": "Perché il mio animale dello zodiaco cinese non corrisponde al mio anno di nascita?", "a": "L'anno dello zodiaco cinese inizia con il Capodanno lunare, che cade tra fine gennaio e metà febbraio. Se sei nato prima di quella data, il tuo animale è quello dell'anno precedente." },
+        { "q": "Qual è l'elemento dello zodiaco cinese?", "a": "Ogni anno ha anche uno dei cinque elementi: Legno, Fuoco, Terra, Metallo, Acqua. Ogni elemento dura due anni, dando origine a un ciclo di 60 anni." }
+      ]
+    }
+  },
+  "chinese": {
+    "animals": ["Topo", "Bue", "Tigre", "Coniglio", "Drago", "Serpente", "Cavallo", "Capra", "Scimmia", "Gallo", "Cane", "Maiale"],
+    "elements": ["Legno", "Fuoco", "Terra", "Metallo", "Acqua"]
+  },
+  "lifePath": {
+    "1": { "title": "Il Leader", "text": "Indipendente, determinato e originale. Chi ha il percorso di vita 1 dà il via alle cose, si fida del proprio giudizio e impara a bilanciare autonomia e collaborazione." },
+    "2": { "title": "Il Pacificatore", "text": "Sensibile, diplomatico e in sintonia con gli altri. Il percorso di vita 2 dà il meglio nella coppia e impara a far valere i propri bisogni." },
+    "3": { "title": "Il Comunicatore", "text": "Espressivo, creativo e socievole. Il percorso di vita 3 porta gioia e idee, e impara a concentrare i suoi molti talenti." },
+    "4": { "title": "Il Costruttore", "text": "Pratico, disciplinato e affidabile. Il percorso di vita 4 costruisce basi durature e impara a restare flessibile." },
+    "5": { "title": "L'Avventuriero", "text": "Amante della libertà, curioso e adattabile. Il percorso di vita 5 ha bisogno di varietà e impara a impegnarsi senza sentirsi in gabbia." },
+    "6": { "title": "Il Premuroso", "text": "Attento, responsabile e legato alla comunità. Il percorso di vita 6 si prende cura degli altri e impara a non caricarsi dei pesi di tutti." },
+    "7": { "title": "Il Ricercatore", "text": "Analitico, introspettivo e spirituale. Il percorso di vita 7 cerca la verità e impara a fidarsi e a creare legami." },
+    "8": { "title": "La Forza Motrice", "text": "Ambizioso, strategico e orientato ai risultati. Il percorso di vita 8 è attratto dal successo e impara a bilanciarlo con i propri valori." },
+    "9": { "title": "L'Umanitario", "text": "Compassionevole, idealista e generoso. Il percorso di vita 9 serve un disegno più grande e impara a lasciar andare." },
+    "11": { "title": "Il Visionario (numero maestro)", "text": "Intuitivo, ispirante e molto sensibile. Il percorso di vita 11 porta con sé una forte visione interiore e impara a radicarla nella vita quotidiana." },
+    "22": { "title": "Il Maestro Costruttore (numero maestro)", "text": "Visionario pratico, capace di trasformare grandi sogni in realtà, con la pressione che ne deriva." },
+    "33": { "title": "Il Maestro Insegnante (numero maestro)", "text": "Altruista, guaritore e dedito a sollevare gli altri. Il percorso di vita 33 impara a prendersi cura di sé mentre è al servizio degli altri." }
+  },
+  "signs": {
+    "aries": { "name": "Ariete", "slug": "ariete", "keywords": ["audace", "diretto", "energico"], "strengths": ["coraggio", "iniziativa", "onestà"], "challenges": ["impazienza", "impulsività", "miccia corta"], "love": "L'Ariete ama la conquista e vuole un partner che gli stia al passo senza controllarlo." },
+    "taurus": { "name": "Toro", "slug": "toro", "keywords": ["stabile", "sensuale", "leale"], "strengths": ["affidabilità", "pazienza", "praticità"], "challenges": ["testardaggine", "resistenza al cambiamento", "possessività"], "love": "Il Toro mostra l'amore con costanza, comfort e affetto fisico." },
+    "gemini": { "name": "Gemelli", "slug": "gemelli", "keywords": ["curioso", "brillante", "adattabile"], "strengths": ["comunicazione", "versatilità", "senso dell'umorismo"], "challenges": ["irrequietezza", "incostanza", "pensiero eccessivo"], "love": "I Gemelli hanno bisogno prima di tutto di una connessione mentale; la noia è il modo più rapido per perderli." },
+    "cancer": { "name": "Cancro", "slug": "cancro", "keywords": ["premuroso", "intuitivo", "protettivo"], "strengths": ["empatia", "lealtà", "profondità emotiva"], "challenges": ["lunatichezza", "attaccamento eccessivo", "difficoltà a lasciare il passato"], "love": "Il Cancro costruisce una casa dentro la relazione e ha bisogno di sentirsi al sicuro emotivamente." },
+    "leo": { "name": "Leone", "slug": "leone", "keywords": ["generoso", "orgoglioso", "caloroso"], "strengths": ["sicurezza di sé", "creatività", "grande cuore"], "challenges": ["ego", "bisogno di attenzione", "orgoglio testardo"], "love": "Il Leone ama in modo plateale e vuole un partner che lo apprezzi apertamente." },
+    "virgo": { "name": "Vergine", "slug": "vergine", "keywords": ["analitico", "disponibile", "preciso"], "strengths": ["attenzione ai dettagli", "spirito di servizio", "disciplina"], "challenges": ["perfezionismo", "autocritica", "preoccupazione"], "love": "La Vergine mostra l'amore con gesti concreti e un'attenzione silenziosa." },
+    "libra": { "name": "Bilancia", "slug": "bilancia", "keywords": ["diplomatico", "affascinante", "equo"], "strengths": ["armonia", "gusto", "savoir-faire sociale"], "challenges": ["indecisione", "evitamento dei conflitti", "voglia di compiacere"], "love": "La Bilancia è un'inguaribile romantica e dà il meglio nella coppia." },
+    "scorpio": { "name": "Scorpione", "slug": "scorpione", "keywords": ["intenso", "riservato", "determinato"], "strengths": ["lealtà", "intuito", "resilienza"], "challenges": ["gelosia", "segretezza", "rancore"], "love": "Lo Scorpione vuole profondità o niente, e la fiducia si conquista lentamente." },
+    "sagittarius": { "name": "Sagittario", "slug": "sagittario", "keywords": ["avventuroso", "ottimista", "schietto"], "strengths": ["entusiasmo", "apertura mentale", "visione d'insieme"], "challenges": ["franchezza brusca", "paura dell'impegno", "promesse eccessive"], "love": "Il Sagittario ha bisogno di libertà e di un partner che sia anche un compagno di viaggio nella vita." },
+    "capricorn": { "name": "Capricorno", "slug": "capricorno", "keywords": ["ambizioso", "disciplinato", "responsabile"], "strengths": ["perseveranza", "strategia", "affidabilità"], "challenges": ["dipendenza dal lavoro", "pessimismo", "riservatezza emotiva"], "love": "Il Capricorno prende l'amore sul serio e dimostra l'impegno con azioni a lungo termine." },
+    "aquarius": { "name": "Acquario", "slug": "acquario", "keywords": ["originale", "indipendente", "umanitario"], "strengths": ["innovazione", "obiettività", "fedeltà ai propri ideali"], "challenges": ["distacco", "spirito ribelle", "distanza emotiva"], "love": "L'Acquario cerca amicizia e libertà intellettuale all'interno della relazione." },
+    "pisces": { "name": "Pesci", "slug": "pesci", "keywords": ["sognatore", "compassionevole", "artistico"], "strengths": ["immaginazione", "compassione", "adattabilità"], "challenges": ["fuga dalla realtà", "difficoltà a porre limiti", "ipersensibilità"], "love": "I Pesci amano senza condizioni e hanno bisogno di un partner dolce e sincero." }
+  },
+  "signPage": {
+    "dir": "segni",
+    "title": "Segno zodiacale {name}: date, caratteristiche e compatibilità",
+    "description": "{name} ({dates}): segno di {element} governato da {ruler}. Tratti della personalità, punti di forza, sfide e migliori abbinamenti.",
+    "h1": "Segno zodiacale {name}",
+    "inLove": "{name} in amore",
+    "compatHeading": "Compatibilità {name}",
+    "pairTile": "{a} + {b}",
+    "pairTileSub": "compatibilità {symbol}"
+  },
+  "compat": {
+    "connector": "e",
+    "ratings": { "excellent": "Coppia eccellente", "strong": "Coppia solida", "good": "Buona con impegno", "challenging": "Difficile, ma possibile" },
+    "stats": { "love": "Amore", "friendship": "Amicizia", "communication": "Comunicazione", "trust": "Fiducia" },
+    "pairTitle": "Compatibilità {a} e {b}: amore, amicizia e fiducia",
+    "pairDescription": "La compatibilità tra {a} e {b} è del {score}%. Scopri i punteggi di amore, amicizia, comunicazione e fiducia e cosa significa questo abbinamento {e1}–{e2}.",
+    "pairH1": "Compatibilità {a} e {b}",
+    "ratingLine": "{rating} · punteggio complessivo {score}%",
+    "elementHeadingSame": "Energia di {e}",
+    "elementHeadingMix": "Energia di {e1} e {e2}",
+    "bringsHeading": "Cosa porta {name}",
+    "bringsText": "{name} è {keywords}. Tra i punti di forza: {strengths}. In amore: {love}",
+    "challengesHeading": "Sfide da tenere d'occhio",
+    "challengesLine": "{name}: {list}.",
+    "faq": [
+      { "q": "{a} e {b} sono compatibili?", "a": "{a} e {b} hanno un punteggio di compatibilità del {score}% ({rating}). {summary}" },
+      { "q": "Qual è la sfida più grande per {a} e {b}?", "a": "{a} può faticare con {ca}, mentre {b} può faticare con {cb}. Riconoscerlo fin dall'inizio aiuta la relazione." },
+      { "q": "La compatibilità dipende solo dai segni solari?", "a": "No. Il segno lunare, quello di Venere e i temi natali completi aggiungono molte sfumature. La compatibilità dei segni solari è un punto di partenza divertente, non una sentenza." }
+    ],
+    "elementPairs": {
+      "fire-fire": "Due segni di fuoco creano subito calore ed entusiasmo. Entrambi sono appassionati e sicuri di sé, quindi la relazione corre sull'energia, ma nessuno dei due ama fare un passo indietro.",
+      "earth-earth": "Due segni di terra costruiscono qualcosa di solido. Praticità e lealtà condivise creano un legame stabile e confortevole, con il rischio di restare intrappolati nella routine.",
+      "air-air": "Due segni d'aria condividono una scintilla mentale. La conversazione non si esaurisce mai, ma sul piano emotivo serve uno sforzo consapevole per dare seguito alle parole.",
+      "water-water": "Due segni d'acqua si sentono a fondo, spesso senza parole. Il legame è intenso e tenero, e gli stati d'animo possono amplificarsi a vicenda.",
+      "air-fire": "L'aria alimenta il fuoco. È uno degli abbinamenti più naturalmente energizzanti: idee, avventura ed entusiasmo scorrono in entrambe le direzioni.",
+      "earth-water": "L'acqua nutre la terra. La profondità emotiva incontra la stabilità: un abbinamento di sostegno e crescita.",
+      "earth-fire": "Il fuoco vuole muoversi e la terra vuole costruire. Possono bilanciarsi a vicenda, ma ritmo e priorità vanno negoziati.",
+      "air-earth": "L'aria vive nelle idee e la terra nel concreto. I due vedono il mondo in modo diverso, e questo può risultare rinfrescante oppure frustrante.",
+      "fire-water": "Fuoco e acqua sono opposti per temperamento: diretto contro sensibile. L'intesa è reale, ma servono pazienza e cura per evitare che si crei solo vapore.",
+      "air-water": "L'aria ragiona mentre l'acqua sente. Possono imparare molto l'uno dall'altra se traducono tra logica ed emozione."
+    },
+    "modalityPairs": {
+      "cardinal-cardinal": "Entrambi prendono l'iniziativa, quindi c'è slancio e non mancano i progetti, insieme a qualche gara occasionale su chi guida.",
+      "fixed-fixed": "Entrambi sono leali e determinati. Questo dà costanza nel tempo, ma anche testardaggine quando non sono d'accordo.",
+      "mutable-mutable": "Entrambi sono flessibili e adattabili. Si sta bene insieme, anche se decisioni e coerenza possono perdersi per strada.",
+      "cardinal-fixed": "Uno dà il via alle cose e l'altro le porta avanti: una divisione dei ruoli pratica, se viene rispettata.",
+      "cardinal-mutable": "Chi prende l'iniziativa e chi si adatta di solito funzionano bene insieme: uno indica la direzione e l'altro si adegua con naturalezza.",
+      "fixed-mutable": "Chi è stabile fa da àncora e chi è flessibile ammorbidisce. Funziona bene finché il segno fisso non dà per scontata la flessibilità dell'altro."
+    }
+  },
+  "pages": {
+    "about": {
+      "slug": "chi-siamo",
+      "title": "Chi siamo – AstroCalc",
+      "description": "Chi siamo: AstroCalc, calcolatori di astrologia gratuiti.",
+      "h1": "Chi siamo",
+      "blocks": [
+        { "p": "AstroCalc offre calcolatori di astrologia gratuiti: segno zodiacale, segno lunare, compatibilità, numerologia e zodiaco cinese. Le posizioni della Luna sono calcolate a partire da dati astronomici di effemeridi." },
+        { "p": "Astrologia e numerologia sono proposte per intrattenimento e riflessione personale. Non sono previsioni scientifiche e nulla su questo sito costituisce un consiglio medico, legale o finanziario." },
+        { "p": "Contatti: rumiantsevanatali@gmail.com. AstroCalc è scritto e curato da Nataliia Rumiantseva." }
+      ]
+    },
+    "privacy": {
+      "slug": "privacy",
+      "title": "Informativa sulla privacy – AstroCalc",
+      "description": "Informativa sulla privacy di AstroCalc.",
+      "h1": "Informativa sulla privacy",
+      "blocks": [
+        { "p": "Le date e gli orari di nascita che inserisci nei calcolatori vengono elaborati nel tuo browser e non vengono inviati né conservati sui nostri server." },
+        { "h2": "Pubblicità e analisi" },
+        { "p": "Potremmo usare fornitori terzi, tra cui Google, per mostrare annunci e misurare il traffico. Questi fornitori usano i cookie per proporre annunci in base alle tue visite a questo e ad altri siti. Puoi disattivare la pubblicità personalizzata nelle Impostazioni annunci di Google." },
+        { "h2": "Contatti" },
+        { "p": "Domande su questa informativa: rumiantsevanatali@gmail.com" }
+      ]
+    }
+  },
+  "match": {
+    "brandSub": "Motore globale di sinastria",
+    "superText": "{a} porta {sa}; {b} porta {sb}.",
+    "badge": "Calcolatore universale di sinastria",
+    "title": "Quanto siete compatibili secondo le stelle?",
+    "subtitle": "Scopri la profondità del vostro legame romantico, la chimica degli elementi e i vincoli karmici.",
+    "partner1": "Primo partner",
+    "partner2": "Secondo partner",
+    "nameLabel": "Nome (facoltativo)",
+    "dobLabel": "Data di nascita *",
+    "namePlaceholder1": "es. Alex",
+    "namePlaceholder2": "es. Sam",
+    "btnCalculate": "Calcola l'intesa cosmica",
+    "stat1": "coppie di segni",
+    "stat2": "lingue",
+    "stat3Value": "Gratis",
+    "stat3": "senza registrazione, senza app",
+    "calc1": "Allineamento delle orbite celesti natali...",
+    "calc2": "Armonizzazione delle sinergie tra elementi...",
+    "calc3": "Costruzione della matrice di sinastria...",
+    "calcSub": "Calcolo della risonanza zodiacale e dell'equilibrio degli elementi",
+    "calcWord": "Sinastria",
+    "btnRecalc": "Nuovo calcolo",
+    "btnStory": "Immagine per le storie (9:16)",
+    "aspectsHeading": "Analisi della compatibilità",
+    "dimLove": "Legame romantico",
+    "dimPassion": "Passione e chimica",
+    "dimTrust": "Armonia quotidiana",
+    "dimMind": "Sinergia mentale",
+    "insightSuper": "Il superpotere della coppia",
+    "insightRisk": "Zona vulnerabile",
+    "insightAdvice": "Il consiglio dell'universo",
+    "badgeKarmic": "Armonia karmica",
+    "badgeMirror": "Specchio degli elementi",
+    "badgeMagnet": "Magnete degli opposti",
+    "readMore": "Leggi la compatibilità completa tra {a} e {b} →",
+    "elementLabel": "elemento {element}",
+    "modalTitle": "Sinastria {site}",
+    "modalCopy": "Copia il link da condividere",
+    "modalCopied": "✓ Link copiato!",
+    "modalDownload": "Scarica l'immagine",
+    "modalHint": "Salva questa immagine 9:16 e pubblicala nelle storie di Instagram o su TikTok.",
+    "storyFooter": "Calcola la tua su:",
+    "storyLove": "Amore",
+    "storyPassion": "Passione",
+    "storyTrust": "Fiducia",
+    "storyMind": "Mente",
+    "supportHeading": "Ti piace questo strumento gratuito?",
+    "coffeeTitle": "Offrici un caffè cosmico",
+    "coffeeDesc": "Sostieni server e sviluppo indipendenti. Ogni piccola offerta è molto apprezzata!",
+    "coffeeBtn": "Lascia una mancia su Ko-fi ($3)",
+    "communityTitle": "Approfondimenti astrologici quotidiani",
+    "communityDesc": "Ricevi ogni settimana l'analisi dei transiti e sincronie personalizzate nella nostra community.",
+    "communityBtn": "Unisciti alla community"
+  },
+  "moonCal": {
+    "slug": "calendario-lunare",
+    "crumb": "Calendario lunare",
+    "kinds": {
+      "new": "Luna nuova",
+      "firstQuarter": "Primo quarto di Luna",
+      "full": "Luna piena",
+      "lastQuarter": "Ultimo quarto di Luna"
+    },
+    "phases": {
+      "new": "Luna nuova",
+      "waxingCrescent": "Luna crescente",
+      "firstQuarter": "Primo quarto",
+      "waxingGibbous": "Gibbosa crescente",
+      "full": "Luna piena",
+      "waningGibbous": "Gibbosa calante",
+      "lastQuarter": "Ultimo quarto",
+      "waningCrescent": "Luna calante"
+    },
+    "hub": {
+      "title": "Calendario lunare {year}: segni lunari, lune nuove e piene mese per mese",
+      "description": "Calendario lunare {year} con il segno e la fase della Luna per ogni giorno, più le date esatte di lune nuove e lune piene. Calcolato su dati astronomici.",
+      "h1": "Calendario lunare {year}",
+      "lead": "Scopri il segno zodiacale e la fase della Luna per ogni giorno del {year}, con le date esatte di luna nuova e luna piena calcolate su dati astronomici.",
+      "todayLabel": "La Luna in questo momento",
+      "todayText": "Oggi la Luna è in {sign}, illuminata per circa il {lit}%, nella sua fase di {phase}.",
+      "monthsHeading": "Scegli un mese",
+      "yearHeading": "Lune nuove e lune piene nel {year}",
+      "yearLine": "{kind}: {date} alle {time} UTC, in {sign}",
+      "howHeading": "Come usare questo calendario",
+      "how": [
+        "Ogni pagina mensile elenca il segno della Luna per ogni giorno, il minuto esatto in cui passa da un segno al successivo e la data di ogni luna nuova, primo quarto, luna piena e ultimo quarto. I numeri provengono dalla stessa libreria astronomica open source che alimenta il calcolatore del segno lunare, quindi i cambi di segno corrispondono alla posizione reale della Luna nello zodiaco tropicale, non a una tabella approssimata.",
+        "La Luna attraversa tutti e dodici i segni in circa 27 giorni e mezzo, il che significa che resta in ciascuno per circa due giorni e mezzo. Gli astrologi leggono il segno come il tono emotivo della giornata: una Luna in Toro tende a essere lenta e sensoriale, una Luna in Gemelli irrequieta e loquace, una Luna in Scorpione intensa e riservata. La fase ti dice a che punto sei del ciclo, dall'inizio tranquillo della luna nuova al culmine della luna piena e al rilascio che segue.",
+        "Tutti gli orari di queste pagine sono in Tempo coordinato universale (UTC). Se vivi in Italia, aggiungi un'ora in inverno e due in estate. Un cambio di segno che avviene a tarda sera in UTC può cadere nel giorno successivo da te, quindi controlla lo scarto orario prima di organizzarti attorno a un momento preciso.",
+        "Considera il calendario uno strumento di riflessione, non una previsione. Molte persone usano il ritmo lunare per scandire piccoli rituali, come fissare le intenzioni alla luna nuova o fare il punto del mese alla luna piena, ed è un uso più che ragionevole. L'astrologia è proposta qui per intrattenimento e riflessione personale, e nulla su questo sito sostituisce un consiglio medico, legale o finanziario."
+      ]
+    },
+    "month": {
+      "title": "Calendario lunare {month} {year}: segni lunari, fasi e date",
+      "description": "Segno e fase della Luna per ogni giorno di {month} {year}, orari esatti dei cambi di segno e date di luna nuova, primo quarto, luna piena e ultimo quarto.",
+      "h1": "Calendario lunare di {month} {year}",
+      "lead": "Il segno zodiacale e la fase della Luna per ogni giorno di {month} {year}, con i cambi di segno esatti e le date delle fasi lunari in UTC.",
+      "introHeading": "{month} {year} in sintesi",
+      "intro": "{month} {year} si apre con la Luna in {startSign}. Durante il mese cambia segno {n} volte e attraversa tutti e dodici i segni, con il primo cambio il {firstDate}. Le fasi principali del mese sono {phaseCount}, elencate qui sotto con gli orari esatti. Tutti gli orari sono in UTC.",
+      "intro2": "La tabella giorno per giorno mostra il segno occupato dalla Luna a mezzogiorno UTC, la sua fase e la parte di disco illuminata. Poiché la Luna si sposta di circa 13 gradi al giorno, il segno di mezzogiorno è un buon riassunto della giornata, ma l'elenco dei cambi di segno qui sotto indica il minuto esatto se ti serve.",
+      "phasesHeading": "Fasi lunari di {month} {year}",
+      "phaseLine": "{kind}: {date} alle {time} UTC, con la Luna in {sign}.",
+      "ingressHeading": "Quando la Luna cambia segno a {month}",
+      "ingressLine": "{date} alle {time} UTC: la Luna entra in {sign}.",
+      "tableHeading": "Segno e fase della Luna giorno per giorno",
+      "cols": {
+        "day": "Giorno",
+        "sign": "Segno lunare",
+        "phase": "Fase",
+        "lit": "Illuminata"
+      },
+      "signsHeading": "Cosa porta ogni segno lunare",
+      "signsIntro": "Nel mese di {month} la Luna attraversa tutti i segni. Ecco la lettura tradizionale di ciascuno, che puoi usare per organizzare i giorni in cui è presente.",
+      "signLine": "Luna in {sign}, dal {from} al {to}.",
+      "prev": "← {month} {year}",
+      "next": "{month} {year} →",
+      "allMonths": "Tutti i mesi del {year}"
+    },
+    "signs": {
+      "aries": "La Luna in Ariete è rapida, diretta e impaziente. Le emozioni arrivano in fretta e se ne vanno in fretta, quindi è adatta per iniziare cose nuove, fare attività fisica e avere conversazioni sincere, ma non è il giorno per trattative lunghe. Attenzione alle parole taglienti dette di fretta.",
+      "taurus": "La Luna in Toro è calma, fisica e legata al comfort. Favorisce il buon cibo, una passeggiata, le faccende di denaro svolte con calma e tutto ciò che richiede pazienza. Le persone si impuntano, quindi evita di forzare un cambio d'opinione rapido.",
+      "gemini": "La Luna in Gemelli è curiosa, loquace e dispersiva. È un buon momento per messaggi, brevi viaggi, studio e incontri, e un momento poco adatto al silenzio profondo. L'umore cambia facilmente, quindi annota le cose.",
+      "cancer": "La Luna in Cancro è a casa sua, e questo rende le emozioni più forti e la memoria più nitida. È adatta alla famiglia, alla cucina, a prendersi cura degli altri e a stare in un luogo familiare. La sensibilità è alta, quindi usa delicatezza con le critiche.",
+      "leo": "La Luna in Leone è calorosa, orgogliosa e generosa. È adatta al lavoro creativo, alle esibizioni, al gioco e a tutto ciò che si fa con cuore e pensando a un pubblico. L'orgoglio si ferisce facilmente, quindi un elogio vale più di un consiglio.",
+      "virgo": "La Luna in Vergine è pratica, ordinata e analitica. È adatta a pianificare, a fare pulizie, alle routine di salute e a sistemare piccoli problemi. Il rischio è pensare troppo e giudicarsi con durezza, quindi mantieni standard realistici.",
+      "libra": "La Luna in Bilancia cerca equilibrio, bellezza e compagnia. È adatta alle relazioni di coppia, alla diplomazia, all'arte e alle decisioni che richiedono di pesare entrambe le parti. La trappola è l'indecisione, quindi fissa una scadenza per scegliere.",
+      "scorpio": "La Luna in Scorpione è intensa, riservata e percettiva. È adatta alla ricerca, a parlare con sincerità di cose difficili e a portare a termine ciò che hai evitato. Gelosia e segretezza possono emergere, quindi dai un nome alle emozioni invece di mettere gli altri alla prova.",
+      "sagittarius": "La Luna in Sagittario è inquieta, ottimista e affamata di senso. È adatta a viaggi, studio, sport e pianificazione su larga scala. Le promesse vengono facili, quindi controlla i dettagli prima di impegnarti.",
+      "capricorn": "La Luna in Capricorno è seria, disciplinata e orientata agli obiettivi. È adatta al lavoro, alla struttura, ai piani a lungo termine e all'assunzione di responsabilità. Le emozioni sono tenute sotto controllo, quindi lascia un po' di spazio al riposo e al calore.",
+      "aquarius": "La Luna in Acquario è distaccata, originale e socievole. È adatta ai gruppi, agli amici, alla tecnologia e alle idee nuove. Le emozioni possono sembrare lontane, quindi dì chiaramente ciò di cui hai bisogno invece di aspettarti di essere capito al volo.",
+      "pisces": "La Luna in Pesci è sognante, empatica e permeabile. È adatta al riposo, alla musica, all'immaginazione e alla riflessione tranquilla. I confini si sfumano facilmente, quindi evita grandi decisioni finanziarie o legali e proteggi la tua energia."
+    }
+  }
+}

@@ -36,7 +36,9 @@ for (const file of walk(DIST)) {
   const main = (html.match(/<main[\s\S]*?<\/main>/) || [html])[0]
     .replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ');
   const len = decode(main).replace(/\s+/g, ' ').trim().length;
-  if (len < min) problems.push(`thin page (${len} < ${min} chars): /${rel}`);
+  // Japanese and Chinese carry about 2.5x more meaning per character.
+  const lim = /^(ja|zh)\//.test(rel) ? Math.round(min * 0.4) : min;
+  if (len < lim) problems.push(`thin page (${len} < ${lim} chars): /${rel}`);
   const title = html.match(/<title>([\s\S]*?)<\/title>/)?.[1]?.trim();
   const desc = html.match(/<meta name="description" content="([^"]*)"/)?.[1]?.trim();
   if (!title) problems.push(`missing <title>: /${rel}`);

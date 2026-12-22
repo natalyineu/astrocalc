@@ -1,0 +1,381 @@
+{
+  "site": { "name": "AstroCalc", "tagline": "Ücretsiz astroloji hesaplayıcıları" },
+  "ui": {
+    "home": "Ana sayfa",
+    "about": "Hakkında",
+    "privacy": "Gizlilik Politikası",
+    "language": "Dil",
+    "faq": "Sıkça sorulan sorular",
+    "keywords": "Anahtar kelimeler",
+    "strengths": "Güçlü yönler",
+    "challenges": "Zorluklar",
+    "ruledBy": "yönetici gezegen: {ruler}",
+    "signSummary": "{dates} · {element} · {modality} · {ruledBy}",
+    "month": "Ay",
+    "day": "Gün",
+    "birthDate": "Doğum tarihi",
+    "birthTime": "Doğum saati",
+    "dateOfBirth": "Doğum tarihi",
+    "timezone": "Doğum yerinin saat dilimi",
+    "disclaimer": "Astroloji yalnızca eğlence ve kendini tanıma amacıyla sunulur.",
+    "browseSigns": "12 burca göz at",
+    "checkAnother": "← Başka bir çifti kontrol et",
+    "readProfile": "Tüm profili oku",
+    "aboutSign": "Bu burç hakkında"
+  },
+  "nav": {
+    "zodiac-sign": "Burç",
+    "moon-sign": "Ay",
+    "compatibility": "Uyum",
+    "life-path": "Numeroloji",
+    "chinese-zodiac": "Çin"
+  },
+  "elements": { "fire": "Ateş", "earth": "Toprak", "air": "Hava", "water": "Su" },
+  "modalities": { "cardinal": "Öncü", "fixed": "Sabit", "mutable": "Değişken" },
+  "planets": {
+    "mars": "Mars", "venus": "Venüs", "mercury": "Merkür", "moon": "Ay", "sun": "Güneş",
+    "jupiter": "Jüpiter", "saturn": "Satürn", "uranus": "Uranüs", "neptune": "Neptün", "pluto": "Plüton"
+  },
+  "home": {
+    "title": "AstroCalc – Ücretsiz Astroloji Hesaplayıcıları: Burç, Ay Burcu ve Uyum",
+    "description": "Ücretsiz astroloji hesaplayıcıları: burç, ay burcu, burç uyumu, yaşam yolu sayısı ve Çin burcu. Hızlı, doğru ve üyelik gerektirmez.",
+    "h1": "Ücretsiz Astroloji Hesaplayıcıları",
+    "lead": "Burç, ay burcu, uyum ve numeroloji hesaplayıcıları, üyelik gerekmez.",
+    "toolDescriptions": {
+      "zodiac-sign": "Doğum gününden güneş burcunu bul",
+      "moon-sign": "Doğduğun anda Ay'ın nerede olduğunu gör",
+      "compatibility": "Herhangi iki burç için aşk ve arkadaşlık puanları",
+      "life-path": "Doğum tarihinden numeroloji hesabı",
+      "chinese-zodiac": "Hayvanın ve elementin"
+    }
+  },
+  "tools": {
+    "zodiac-sign": {
+      "slug": "burc-hesaplama",
+      "crumb": "Burç hesaplama",
+      "title": "Burç Hesaplama – Doğum Tarihine Göre Güneş Burcunu Bul",
+      "description": "Ücretsiz burç hesaplayıcı. Doğum tarihini gir, güneş burcunu, elementini, niteliğini ve yönetici gezegenini anında öğren.",
+      "h1": "Burç Hesaplama",
+      "lead": "Güneş burcunu bulmak için doğum tarihini gir.",
+      "button": "Burcumu bul",
+      "resultLabel": "Senin burcun",
+      "invalidTitle": "Geçersiz tarih",
+      "invalidText": "Bu ayda o kadar gün yok.",
+      "listHeading": "12 burç ve tarihleri",
+      "faq": [
+        { "q": "Burcumu nasıl bulurum?", "a": "Burcun (güneş burcun) doğduğun tarihe bağlıdır. Yukarıya doğum ayını ve gününü gir, hesaplayıcı burcunu, elementini ve yönetici gezegenini göstersin." },
+        { "q": "Geçiş gününde doğduysam ne olur?", "a": "Bir burç değişiminin bir iki gün yakınında doğduysan, güneş burcunu doğum saatin ve yerin belirler. Emin olmak için doğum saatinle bir doğum haritası hesaplayıcısı kullan." },
+        { "q": "Güney yarımkürede burç tarihleri aynı mı?", "a": "Evet. Batı astrolojisi burç tarihlerini dünyanın her yerinde aynı şekilde kullanır." }
+      ]
+    },
+    "moon-sign": {
+      "slug": "ay-burcu-hesaplama",
+      "crumb": "Ay burcu hesaplama",
+      "title": "Ay Burcu Hesaplama – Ay Burcunu Ücretsiz Bul",
+      "description": "Ücretsiz ay burcu hesaplayıcı. Doğum tarihini, saatini ve saat dilimini gir, Ay'ın hangi burçta olduğunu astronomik verilerle hesaplayalım.",
+      "h1": "Ay Burcu Hesaplama",
+      "lead": "Doğduğun anda Ay'ın hangi burçta olduğunu bul.",
+      "button": "Ay burcumu hesapla",
+      "resultLabel": "Senin ay burcun",
+      "resultText": "Ay konumun: {sign} burcu, yaklaşık {degrees}°. {element} elementi, {modality} enerji. Duygusal olarak {keywords} birisin.",
+      "aboutHeading": "Ay burcun ne anlama gelir",
+      "aboutText": "Güneş burcun temel kimliğini anlatırken, ay burcun iç dünyanı anlatır: duygularını nasıl işlediğini, seni neyin rahatlattığını ve kimseye gösteriş yapmadığın anlarda nasıl tepki verdiğini. Güneş burcu aynı olan iki kişi, ay burçları farklıysa çok farklı hissedebilir.",
+      "faq": [
+        { "q": "Ay burcu nedir?", "a": "Ay burcun, doğduğun anda Ay'ın bulunduğu burçtur. Duygularla, içgüdülerle ve kendini güvende hissettiren şeylerle ilişkilendirilir." },
+        { "q": "Tam doğum saatime ihtiyacım var mı?", "a": "Ay yaklaşık iki buçuk günde bir burç değiştirir, bu yüzden çoğu zaman tarih yeterlidir. Ay'ın burç değiştirdiği bir günde doğduysan saat önemlidir." },
+        { "q": "Bu hesaplayıcı ne kadar doğru?", "a": "Ay'ın ekliptik boylamını astronomik efemeris hesaplarıyla bulur. Profesyonel astroloji yazılımlarının kullandığı veriyle aynıdır." },
+        { "q": "UTC farkım nedir?", "a": "Doğum yerinin o andaki saatiyle UTC arasındaki farktır. Örneğin New York kışın UTC−5, yazın UTC−4; Londra kışın UTC+0, yazın UTC+1 saatindedir." }
+      ]
+    },
+    "compatibility": {
+      "slug": "burc-uyumu",
+      "crumb": "Burç uyumu",
+      "title": "Burç Uyumu Hesaplama – Aşk, Arkadaşlık ve Güven",
+      "description": "Ücretsiz burç uyumu hesaplayıcı. İki burç seç, 78 burç çiftinin hepsi için aşk, arkadaşlık, iletişim ve güven puanlarını gör.",
+      "h1": "Burç Uyumu Hesaplama",
+      "lead": "İki burç seç, ne kadar uyumlu olduklarını gör.",
+      "firstSign": "Birinci burç",
+      "secondSign": "İkinci burç",
+      "button": "Uyumu kontrol et",
+      "bySignHeading": "Burca göre uyum",
+      "bySignSummary": "{name} uyumu",
+      "pairLink": "{a} ve {b}"
+    },
+    "life-path": {
+      "slug": "yasam-yolu-sayisi-hesaplama",
+      "crumb": "Yaşam yolu sayısı hesaplama",
+      "title": "Yaşam Yolu Sayısı Hesaplama – Doğum Tarihine Göre Numeroloji",
+      "description": "Ücretsiz yaşam yolu sayısı hesaplayıcı. Doğum tarihini gir, numeroloji yaşam yolu sayını ve anlamını öğren.",
+      "h1": "Yaşam Yolu Sayısı Hesaplama",
+      "lead": "Yaşam yolu sayın, doğum tarihinin tamamından hesaplanır.",
+      "button": "Hesapla",
+      "resultLabel": "Senin yaşam yolu sayın",
+      "meaningsHeading": "Yaşam yolu sayılarının anlamları",
+      "faq": [
+        { "q": "Yaşam yolu sayısı nasıl hesaplanır?", "a": "Doğum yılını, ayını ve gününü ayrı ayrı tek haneye indir, üçünü topla ve yine tek haneye indir. 11, 22 ve 33 usta sayılardır ve daha fazla indirgenmez." },
+        { "q": "Usta sayılar nedir?", "a": "11, 22 ve 33 usta sayıları, tek haneli karşılıklarından daha güçlü bir potansiyel ve daha büyük bir sınav taşıdığı kabul edilen sayılardır." },
+        { "q": "Numeroloji bilimsel olarak kanıtlanmış mı?", "a": "Hayır. Numeroloji, kendini tanıma ve eğlence için kullanılan bir inanç sistemidir, kehanet bilimi değildir." }
+      ]
+    },
+    "chinese-zodiac": {
+      "slug": "cin-burcu-hesaplama",
+      "crumb": "Çin burcu hesaplama",
+      "title": "Çin Burcu Hesaplama – Hayvanını ve Elementini Bul",
+      "description": "Ücretsiz Çin burcu hesaplayıcı. Doğum tarihini gir, Ay Yeni Yılı sınırını doğru uygulayarak hayvan burcunu ve elementini bul.",
+      "h1": "Çin Burcu Hesaplama",
+      "lead": "Doğum tarihinden Çin burcu hayvanını ve elementini bul.",
+      "button": "Hayvanımı bul",
+      "resultLabel": "Senin Çin burcun",
+      "resultName": "{element} {animal}",
+      "resultYear": "Çin burcu yılın {year}.",
+      "resultYearBefore": "{birthYear} yılında Ay Yeni Yılı'ndan önce doğdun, bu yüzden Çin burcu yılın {year}.",
+      "animalsHeading": "12 hayvan",
+      "animalsText": "Hayvan döngüsü her 12 yılda bir tekrarlanır ve beş elementle birleşerek 60 yıllık bir döngü oluşturur. Yıl 1 Ocak'ta değil, Ay Yeni Yılı'nda değişir.",
+      "faq": [
+        { "q": "Çin burcu hayvanım neden doğum yılımdan farklı çıkıyor?", "a": "Çin burcu yılı, Ocak sonu ile Şubat ortası arasında denk gelen Ay Yeni Yılı'nda başlar. Ondan önce doğduysan hayvanın bir önceki yılın hayvanıdır." },
+        { "q": "Çin burcu elementi nedir?", "a": "Her yıl ayrıca beş elementten birine sahiptir: Ağaç, Ateş, Toprak, Metal, Su. Her element iki yıl sürer ve böylece 60 yıllık bir döngü oluşur." }
+      ]
+    }
+  },
+  "chinese": {
+    "animals": ["Fare", "Öküz", "Kaplan", "Tavşan", "Ejderha", "Yılan", "At", "Keçi", "Maymun", "Horoz", "Köpek", "Domuz"],
+    "elements": ["Ağaç", "Ateş", "Toprak", "Metal", "Su"]
+  },
+  "lifePath": {
+    "1": { "title": "Lider", "text": "Bağımsız, kararlı ve özgün. 1 numaralı yaşam yolundakiler işleri başlatır, kendi yargısına güvenir ve öz güveni iş birliğiyle dengelemeyi öğrenir." },
+    "2": { "title": "Barış Yapıcı", "text": "Duyarlı, diplomatik ve başkalarının ihtiyaçlarına açık. 2 numaralı yaşam yolu ilişkilerde parlar ve kendi ihtiyaçlarını dile getirmeyi öğrenir." },
+    "3": { "title": "İletişimci", "text": "İfade gücü yüksek, yaratıcı ve sosyal. 3 numaralı yaşam yolu neşe ve fikir getirir, birçok yeteneğine odaklanmayı öğrenir." },
+    "4": { "title": "Kurucu", "text": "Pratik, disiplinli ve güvenilir. 4 numaralı yaşam yolu kalıcı temeller kurar ve esnek kalmayı öğrenir." },
+    "5": { "title": "Maceracı", "text": "Özgürlüğüne düşkün, meraklı ve uyumlu. 5 numaralı yaşam yolu çeşitliliği sever, kafese kapatılmış hissetmeden bağlılığı öğrenir." },
+    "6": { "title": "Şefkatli Bakıcı", "text": "İlgili, sorumluluk sahibi ve topluluğa değer veren. 6 numaralı yaşam yolu başkalarına bakar ve herkesin yükünü taşımamayı öğrenir." },
+    "7": { "title": "Arayıcı", "text": "Analitik, içe dönük ve ruhani. 7 numaralı yaşam yolu gerçeği arar, güvenmeyi ve bağ kurmayı öğrenir." },
+    "8": { "title": "Güç Merkezi", "text": "Hırslı, stratejik ve sonuç odaklı. 8 numaralı yaşam yolu başarıya yönelir ve başarıyı değerlerle dengelemeyi öğrenir." },
+    "9": { "title": "İnsanseverlik", "text": "Şefkatli, idealist ve cömert. 9 numaralı yaşam yolu daha büyük bir amaca hizmet eder ve bırakmayı öğrenir." },
+    "11": { "title": "Vizyoner (usta sayı)", "text": "Sezgisel, ilham verici ve son derece duyarlı. 11 numaralı yaşam yolu güçlü bir iç vizyon taşır ve onu günlük hayata yerleştirmeyi öğrenir." },
+    "22": { "title": "Usta Kurucu (usta sayı)", "text": "Büyük hayalleri gerçeğe dönüştürme potansiyeli olan pratik bir vizyoner; bununla birlikte gelen baskıyı da taşır." },
+    "33": { "title": "Usta Öğretmen (usta sayı)", "text": "Özverili, iyileştirici ve başkalarını yükseltmeye adanmış. 33 numaralı yaşam yolu hizmet ederken kendine de bakmayı öğrenir." }
+  },
+  "signs": {
+    "aries": { "name": "Koç", "slug": "koc", "keywords": ["cesur", "doğrudan", "enerjik"], "strengths": ["cesaret", "inisiyatif", "dürüstlük"], "challenges": ["sabırsızlık", "düşünmeden davranma", "çabuk öfkelenme"], "love": "Koç burcu kovalamacayı sever ve kontrol edilmeden kendine ayak uyduran bir partner ister." },
+    "taurus": { "name": "Boğa", "slug": "boga", "keywords": ["istikrarlı", "duyusal", "sadık"], "strengths": ["güvenilirlik", "sabır", "pratiklik"], "challenges": ["inatçılık", "değişime direnç", "sahiplenicilik"], "love": "Boğa burcu sevgisini tutarlılık, konfor ve fiziksel yakınlıkla gösterir." },
+    "gemini": { "name": "İkizler", "slug": "ikizler", "keywords": ["meraklı", "esprili", "uyumlu"], "strengths": ["iletişim", "çok yönlülük", "mizah"], "challenges": ["huzursuzluk", "tutarsızlık", "aşırı düşünme"], "love": "İkizler burcunun önce zihinsel bir bağa ihtiyacı vardır; sıkılmak onu kaybetmenin en kısa yoludur." },
+    "cancer": { "name": "Yengeç", "slug": "yengec", "keywords": ["şefkatli", "sezgisel", "koruyucu"], "strengths": ["empati", "sadakat", "duygusal derinlik"], "challenges": ["değişken ruh hali", "yapışkanlık", "geçmişe tutunma"], "love": "Yengeç burcu ilişkide bir yuva kurar ve duygusal olarak güvende hissetmeye ihtiyaç duyar." },
+    "leo": { "name": "Aslan", "slug": "aslan", "keywords": ["cömert", "gururlu", "sıcakkanlı"], "strengths": ["özgüven", "yaratıcılık", "büyük yüreklilik"], "challenges": ["ego", "ilgi ihtiyacı", "inatçı gurur"], "love": "Aslan burcu sevgisini yüksek sesle yaşar ve kendisini açıkça takdir eden bir partner ister." },
+    "virgo": { "name": "Başak", "slug": "basak", "keywords": ["analitik", "yardımsever", "titiz"], "strengths": ["ayrıntılara dikkat", "hizmet", "disiplin"], "challenges": ["mükemmeliyetçilik", "kendini eleştirme", "endişe"], "love": "Başak burcu sevgisini hizmet ederek ve sessizce dikkat ederek gösterir." },
+    "libra": { "name": "Terazi", "slug": "terazi", "keywords": ["diplomatik", "çekici", "adil"], "strengths": ["uyum", "zevk", "sosyal incelik"], "challenges": ["kararsızlık", "çatışmadan kaçınma", "herkesi memnun etme çabası"], "love": "Terazi burcu özünde romantiktir ve ilişki içinde çiçek açar." },
+    "scorpio": { "name": "Akrep", "slug": "akrep", "keywords": ["yoğun", "mahrem", "kararlı"], "strengths": ["sadakat", "algı gücü", "dayanıklılık"], "challenges": ["kıskançlık", "gizlilik", "kin tutma"], "love": "Akrep burcu ya derinlik ister ya hiçbir şey; güven yavaş yavaş kazanılır." },
+    "sagittarius": { "name": "Yay", "slug": "yay", "keywords": ["maceracı", "iyimser", "açık sözlü"], "strengths": ["coşku", "açıklık", "geniş perspektif"], "challenges": ["patavatsızlık", "bağlanma korkusu", "tutamayacağı sözler verme"], "love": "Yay burcunun özgürlüğe ve hayatta aynı zamanda yol arkadaşı olacak bir partnere ihtiyacı vardır." },
+    "capricorn": { "name": "Oğlak", "slug": "oglak", "keywords": ["hırslı", "disiplinli", "sorumluluk sahibi"], "strengths": ["azim", "strateji", "güvenilirlik"], "challenges": ["işkoliklik", "karamsarlık", "duygusal mesafe"], "love": "Oğlak burcu aşkı ciddiye alır ve bağlılığını uzun vadeli adımlarla gösterir." },
+    "aquarius": { "name": "Kova", "slug": "kova", "keywords": ["özgün", "bağımsız", "insancıl"], "strengths": ["yenilikçilik", "nesnellik", "ideallerine bağlılık"], "challenges": ["kopukluk", "isyankârlık", "duygusal mesafe"], "love": "Kova burcu ilişkinin içinde arkadaşlık ve düşünsel özgürlük ister." },
+    "pisces": { "name": "Balık", "slug": "balik", "keywords": ["hayalperest", "şefkatli", "sanatsal"], "strengths": ["hayal gücü", "merhamet", "uyum yeteneği"], "challenges": ["gerçeklerden kaçış", "sınır koyamama", "aşırı duyarlılık"], "love": "Balık burcu koşulsuz sever ve nazik, samimi bir partnere ihtiyaç duyar." }
+  },
+  "signPage": {
+    "dir": "burclar",
+    "title": "{name} Burcu: Tarihler, Özellikler ve Uyum",
+    "description": "{name} burcu ({dates}): {element} elementi, yönetici gezegen {ruler}. Kişilik özellikleri, güçlü yönler, zorluklar ve en uyumlu burçlar.",
+    "h1": "{name} Burcu",
+    "inLove": "Aşkta {name}",
+    "compatHeading": "{name} uyumu",
+    "pairTile": "{a} + {b}",
+    "pairTileSub": "{symbol} uyumu"
+  },
+  "compat": {
+    "connector": "ve",
+    "ratings": { "excellent": "Mükemmel uyum", "strong": "Güçlü uyum", "good": "Emekle iyi", "challenging": "Zorlu ama mümkün" },
+    "stats": { "love": "Aşk", "friendship": "Arkadaşlık", "communication": "İletişim", "trust": "Güven" },
+    "pairTitle": "{a} ve {b} Uyumu: Aşk, Arkadaşlık ve Güven",
+    "pairDescription": "{a} ve {b} uyumu %{score}. Aşk, arkadaşlık, iletişim ve güven puanlarını, {e1}–{e2} eşleşmesinin ne anlama geldiğini gör.",
+    "pairH1": "{a} ve {b} Uyumu",
+    "ratingLine": "{rating} · genel puan %{score}",
+    "elementHeadingSame": "{e} enerjisi",
+    "elementHeadingMix": "{e1} ve {e2} enerjisi",
+    "bringsHeading": "{name} ilişkiye ne katar",
+    "bringsText": "{name} {keywords} bir burçtur. Güçlü yönleri: {strengths}. Aşkta: {love}",
+    "challengesHeading": "Dikkat edilecek zorluklar",
+    "challengesLine": "{name}: {list}.",
+    "faq": [
+      { "q": "{a} ve {b} uyumlu mu?", "a": "{a} ve {b} için uyum puanı %{score} ({rating}). {summary}" },
+      { "q": "{a} ve {b} için en büyük zorluk nedir?", "a": "{a} burcu şu konuda zorlanabilir: {ca}. {b} burcu ise şu konuda: {cb}. Bunları erken fark etmek ilişkiye yardımcı olur." },
+      { "q": "Uyum yalnızca güneş burçlarına mı bağlı?", "a": "Hayır. Ay burcu, Venüs burcu ve tam doğum haritaları çok daha fazla ayrıntı katar. Güneş burcu uyumu bir hüküm değil, eğlenceli bir başlangıç noktasıdır." }
+    ],
+    "elementPairs": {
+      "fire-fire": "İki ateş burcu hızla ısı ve heyecan yaratır. İkisi de tutkulu ve kendine güvenlidir, bu yüzden ilişki enerjiyle yürür ama hiçbiri geri adım atmak istemez.",
+      "earth-earth": "İki toprak burcu sağlam bir şey inşa eder. Ortak pratiklik ve sadakat, rahat ve istikrarlı bir bağ kurar; rutine saplanma riski vardır.",
+      "air-air": "İki hava burcu zihinsel bir kıvılcım paylaşır. Sohbet hiç tükenmez, ama duygusal takip bilinçli çaba ister.",
+      "water-water": "İki su burcu birbirini çoğu zaman sözsüz ve derinden hisseder. Bağ yoğun ve naziktir, ruh halleri birbirini büyütebilir.",
+      "air-fire": "Hava ateşi besler. Bu, doğal olarak en enerjik eşleşmelerden biridir: fikirler, macera ve coşku iki yönde de akar.",
+      "earth-water": "Su toprağı besler. Duygusal derinlik istikrarla buluşur; destekleyici ve gelişime açık bir eşleşmedir.",
+      "earth-fire": "Ateş hareket etmek, toprak inşa etmek ister. Birbirlerini dengeleyebilirler, ama tempo ve öncelikler üzerinde uzlaşmak gerekir.",
+      "air-earth": "Hava fikirlerde, toprak somut olanda yaşar. İkisi dünyayı farklı görür; bu ya ferahlatıcı ya da sinir bozucu olabilir.",
+      "fire-water": "Ateş ve su mizaç olarak zıttır: doğrudan ile hassas. Kimya gerçektir, ama buhar olmaması için sabır ve özen gerekir.",
+      "air-water": "Hava mantık yürütür, su hisseder. Mantık ile duygu arasında çeviri yapmayı başarırlarsa birbirlerinden çok şey öğrenebilirler."
+    },
+    "modalityPairs": {
+      "cardinal-cardinal": "İkisi de başlatıcıdır, bu yüzden hem dürtü hem bol plan vardır; arada kimin yöneteceği konusunda çekişmeler de olur.",
+      "fixed-fixed": "İkisi de sadık ve kararlıdır. Bu kalıcılık getirir, anlaşamadıklarında ise inatçılık da getirir.",
+      "mutable-mutable": "İkisi de esnek ve uyumludur. Yanlarında olmak kolaydır, ama kararlar ve sonuca götürme süreci savrulabilir.",
+      "cardinal-fixed": "Biri işleri başlatır, diğeri sürdürür. Saygı gösterildiğinde pratik bir rol paylaşımıdır.",
+      "cardinal-mutable": "Başlatıcı ile uyum sağlayan genelde iyi eşleşir: biri yönü belirler, diğeri pürüzsüzce ayak uydurur.",
+      "fixed-mutable": "Sabit olan sabitler, esnek olan yumuşatır. Sabit burç esnekliği olağan saymadığı sürece iyi işler."
+    }
+  },
+  "pages": {
+    "about": {
+      "slug": "hakkinda",
+      "title": "AstroCalc Hakkında",
+      "description": "Ücretsiz astroloji hesaplayıcıları AstroCalc hakkında.",
+      "h1": "Hakkında",
+      "blocks": [
+        { "p": "AstroCalc ücretsiz astroloji hesaplayıcıları sunar: burç, ay burcu, uyum, numeroloji ve Çin burcu. Ay konumları astronomik efemeris verilerinden hesaplanır." },
+        { "p": "Astroloji ve numeroloji eğlence ve kendini tanıma amacıyla sunulur. Bilimsel tahmin değildir ve bu sitedeki hiçbir şey tıbbi, hukuki veya finansal tavsiye sayılmaz." },
+        { "p": "İletişim: rumiantsevanatali@gmail.com. AstroCalc, Nataliia Rumiantseva tarafından yazılmakta ve yönetilmektedir." }
+      ]
+    },
+    "privacy": {
+      "slug": "gizlilik-politikasi",
+      "title": "Gizlilik Politikası – AstroCalc",
+      "description": "AstroCalc gizlilik politikası.",
+      "h1": "Gizlilik Politikası",
+      "blocks": [
+        { "p": "Hesaplayıcılara girdiğin doğum tarihleri ve saatleri tarayıcında işlenir; sunucularımıza gönderilmez ve orada saklanmaz." },
+        { "h2": "Reklam ve analiz" },
+        { "p": "Reklam göstermek ve trafiği ölçmek için Google dahil üçüncü taraf sağlayıcıları kullanabiliriz. Bu sağlayıcılar, bu siteyi ve diğer siteleri ziyaretlerine göre reklam sunmak için çerez kullanır. Kişiselleştirilmiş reklamları Google Reklam Ayarları'ndan kapatabilirsin." },
+        { "h2": "İletişim" },
+        { "p": "Bu politikayla ilgili sorular için: rumiantsevanatali@gmail.com" }
+      ]
+    }
+  },
+  "match": {
+    "brandSub": "Küresel sinastri motoru",
+    "superText": "{a} tarafı: {sa}; {b} tarafı: {sb}.",
+    "badge": "Evrensel Sinastri Hesaplayıcı",
+    "title": "Yıldızlarda ne kadar uyumlusunuz?",
+    "subtitle": "Romantik bağınızın derinliğini, elementler arası kimyayı ve karmik bağları keşfet.",
+    "partner1": "Birinci kişi",
+    "partner2": "İkinci kişi",
+    "nameLabel": "İsim (isteğe bağlı)",
+    "dobLabel": "Doğum tarihi *",
+    "namePlaceholder1": "ör. Ayşe",
+    "namePlaceholder2": "ör. Mert",
+    "btnCalculate": "Kozmik uyumu hesapla",
+    "stat1": "burç çifti",
+    "stat2": "dil",
+    "stat3Value": "Ücretsiz",
+    "stat3": "üyelik yok, uygulama yok",
+    "calc1": "Doğum haritalarındaki gök yörüngeleri hizalanıyor...",
+    "calc2": "Element uyumları dengeleniyor...",
+    "calc3": "Sinastri matrisi oluşturuluyor...",
+    "calcSub": "Burç rezonansı ve element dengesi hesaplanıyor",
+    "calcWord": "Sinastri",
+    "btnRecalc": "Yeni hesaplama",
+    "btnStory": "Hikaye kartı (9:16)",
+    "aspectsHeading": "Uyum analizi",
+    "dimLove": "Romantik bağ",
+    "dimPassion": "Tutku ve kimya",
+    "dimTrust": "Günlük uyum",
+    "dimMind": "Zihinsel uyum",
+    "insightSuper": "Çiftin süper gücü",
+    "insightRisk": "Hassas bölge",
+    "insightAdvice": "Evrenin tavsiyesi",
+    "badgeKarmic": "Karmik uyum",
+    "badgeMirror": "Element aynası",
+    "badgeMagnet": "Zıtların mıknatısı",
+    "readMore": "{a} ve {b} uyumunun tamamını oku →",
+    "elementLabel": "{element} elementi",
+    "modalTitle": "{site} sinastri",
+    "modalCopy": "Paylaşmak için bağlantıyı kopyala",
+    "modalCopied": "✓ Bağlantı kopyalandı!",
+    "modalDownload": "Görseli indir",
+    "modalHint": "Bu 9:16 kartı kaydet ve Instagram Hikayeleri'nde ya da TikTok'ta paylaş.",
+    "storyFooter": "Seninkini hesapla:",
+    "storyLove": "Aşk",
+    "storyPassion": "Tutku",
+    "storyTrust": "Güven",
+    "storyMind": "Zihin",
+    "supportHeading": "Bu ücretsiz aracı sevdin mi?",
+    "coffeeTitle": "Bize kozmik bir kahve ısmarla",
+    "coffeeDesc": "Bağımsız sunucuları ve geliştirmeyi destekle. Her bahşiş için çok teşekkürler!",
+    "coffeeBtn": "Ko-fi'den bahşiş bırak ($3)",
+    "communityTitle": "Günlük astrolojik içgörüler",
+    "communityDesc": "Topluluğumuzda haftalık transit analizlerini ve sana özel yorumları al.",
+    "communityBtn": "Topluluğa katıl"
+  },
+  "moonCal": {
+    "slug": "ay-takvimi",
+    "crumb": "Ay takvimi",
+    "kinds": {
+      "new": "Yeni Ay",
+      "firstQuarter": "İlk Dördün",
+      "full": "Dolunay",
+      "lastQuarter": "Son Dördün"
+    },
+    "phases": {
+      "new": "Yeni Ay",
+      "waxingCrescent": "Hilal (büyüyen)",
+      "firstQuarter": "İlk Dördün",
+      "waxingGibbous": "Şişkin Ay (büyüyen)",
+      "full": "Dolunay",
+      "waningGibbous": "Şişkin Ay (küçülen)",
+      "lastQuarter": "Son Dördün",
+      "waningCrescent": "Hilal (küçülen)"
+    },
+    "hub": {
+      "title": "Ay Takvimi {year}: Ay Burçları, Yeni Ay ve Dolunaylar Aylara Göre",
+      "description": "{year} ay takvimi: her günün Ay burcu ve evresi, ayrıca yeni ay ve dolunayların tam tarihleri. Astronomik verilerle hesaplanmıştır.",
+      "h1": "Ay Takvimi {year}",
+      "lead": "{year} yılının herhangi bir günü için Ay'ın burcunu ve evresini, astronomik verilerle hesaplanmış yeni ay ve dolunay tarihleriyle birlikte bul.",
+      "todayLabel": "Ay şu anda",
+      "todayText": "Bugün Ay burcu: {sign}. Yaklaşık %{lit} aydınlık, evre: {phase}.",
+      "monthsHeading": "Bir ay seç",
+      "yearHeading": "{year} yılında Yeni Aylar ve Dolunaylar",
+      "yearLine": "{kind}: {date}, saat {time} UTC, burç: {sign}",
+      "howHeading": "Bu takvim nasıl kullanılır",
+      "how": [
+        "Her ay sayfası, Ay'ın her günkü burcunu, bir burçtan diğerine geçtiği tam dakikayı ve her yeni ay, ilk dördün, dolunay ve son dördün tarihini listeler. Rakamlar, ay burcu hesaplayıcısını çalıştıran açık kaynaklı astronomi kütüphanesinden gelir; bu yüzden burç değişimleri yuvarlanmış bir tabloya değil, Ay'ın tropikal zodyaktaki gerçek konumuna uyar.",
+        "Ay on iki burcun hepsini yaklaşık 27,5 günde dolaşır, yani her burçta kabaca iki buçuk gün kalır. Astrologlar burcu günün duygusal tonu olarak okur: Boğa'daki Ay yavaş ve duyusal, İkizler'deki Ay huzursuz ve konuşkan, Akrep'teki Ay yoğun ve içe dönük hissettirir. Evre ise döngünün neresinde olduğunu gösterir: Yeni Ay'ın sessiz başlangıcından Dolunay'ın zirvesine ve ardından gelen bırakışa.",
+        "Bu sayfalardaki tüm saatler Eş Güdümlü Evrensel Zaman'a (UTC) göredir. Türkiye'de yaşıyorsan üç saat ekle; New York'ta kışın beş saat çıkar, Berlin'de bir saat ekle, Tokyo'da dokuz saat ekle. UTC'ye göre akşam geç saatte olan bir burç geçişi, senin yaşadığın yerde ertesi güne denk gelebilir; bu yüzden belirli bir ana göre plan yapmadan önce saat farkını kontrol et.",
+        "Takvimi bir tahmin aracı değil, bir düşünme aracı olarak gör. Birçok kişi ay ritmini küçük ritüelleri zamanlamak için kullanır; örneğin Yeni Ay'da niyet belirlemek ya da Dolunay'da ayı gözden geçirmek. Bu tamamen makul bir kullanımdır. Astroloji burada eğlence ve kendini tanıma amacıyla sunulur ve bu sitedeki hiçbir şey tıbbi, hukuki ya da finansal tavsiyenin yerini tutmaz."
+      ]
+    },
+    "month": {
+      "title": "Ay Takvimi {month} {year}: Ay Burçları, Evreler ve Tarihler",
+      "description": "{month} {year} için her günün Ay burcu ve evresi, tam burç geçiş saatleri ile yeni ay, ilk dördün, dolunay ve son dördün tarihleri.",
+      "h1": "{month} {year} Ay Takvimi",
+      "lead": "{month} {year} için her günün Ay burcu ve evresi, tam burç geçişleri ve ay evresi tarihleri UTC olarak.",
+      "introHeading": "{month} {year} bir bakışta",
+      "intro": "{month} {year} başlangıcında Ay burcu: {startSign}. Ay boyunca Ay {n} kez burç değiştirir ve on iki burcun hepsine uğrar; ilk geçiş {firstDate} tarihinde. Ay içinde {phaseCount} ana evre vardır, aşağıda tam saatleriyle listelenmiştir. Tüm saatler UTC'dir.",
+      "intro2": "Gün gün tablo, Ay'ın UTC öğle saatinde bulunduğu burcu, evresini ve diskin aydınlık kısmının oranını gösterir. Ay günde yaklaşık 13 derece ilerlediği için öğlen burcu günün makul bir özetidir, ama tam dakikaya ihtiyacın varsa aşağıdaki burç geçişleri listesine bak.",
+      "phasesHeading": "{month} {year} ay evreleri",
+      "phaseLine": "{kind}: {date}, saat {time} UTC, Ay burcu {sign}.",
+      "ingressHeading": "{month} ayında Ay ne zaman burç değiştirir",
+      "ingressLine": "{date}, saat {time} UTC: Ay'ın girdiği burç {sign}.",
+      "tableHeading": "Gün gün Ay burcu ve evresi",
+      "cols": {
+        "day": "Gün",
+        "sign": "Ay burcu",
+        "phase": "Evre",
+        "lit": "Aydınlık"
+      },
+      "signsHeading": "Her Ay burcu ne getirir",
+      "signsIntro": "{month} boyunca Ay her burcu ziyaret eder. İşte her birinin geleneksel yorumu; Ay'ın bulunduğu günleri planlamak için kullanabilirsin.",
+      "signLine": "Ay burcu {sign}: {from} ile {to} arası.",
+      "prev": "← {month} {year}",
+      "next": "{month} {year} →",
+      "allMonths": "{year} yılının tüm ayları"
+    },
+    "signs": {
+      "aries": "Koç'taki Ay hızlı, doğrudan ve sabırsızdır. Duygular çabuk gelir ve çabuk gider; bu yüzden bir şeylere başlamak, spor yapmak ve dürüst konuşmalar için uygundur, ama uzun pazarlıklar için uygun bir gün değildir. Aceleyle söylenen sert sözlere dikkat et.",
+      "taurus": "Boğa'daki Ay sakin, bedensel ve konfora bağlıdır. İyi yemeği, yürüyüşü, yavaş yapılan para işlerini ve sabır isteyen her şeyi destekler. İnsanlar bu günlerde ayak direr, bu yüzden hızlıca fikir değiştirmeye zorlama.",
+      "gemini": "İkizler'deki Ay meraklı, konuşkan ve dağınıktır. Mesajlaşmak, kısa geziler, öğrenmek ve yeni insanlarla tanışmak için iyi, derin sessizlik için ise kötü bir zamandır. Ruh hali kolayca değişir, bu yüzden bir şeyleri yaz.",
+      "cancer": "Yengeç'teki Ay evindedir; bu duyguları güçlendirir ve hafızayı keskinleştirir. Aile, yemek yapmak, başkalarına bakmak ve tanıdık bir yerde vakit geçirmek için uygundur. Hassasiyet yüksektir, bu yüzden eleştiride nazik ol.",
+      "leo": "Aslan'daki Ay sıcak, gururlu ve cömerttir. Yaratıcı işler, sahne almak, oyun ve kalpten, izleyiciyi düşünerek yapılan her şey için uygundur. Gurur kolay incinir, bu yüzden övgü, öğütten daha çok işe yarar.",
+      "virgo": "Başak'taki Ay pratik, düzenli ve analitiktir. Planlama, temizlik, sağlık rutinleri ve küçük sorunları düzeltmek için uygundur. Risk, aşırı düşünmek ve kendini sert yargılamaktır, bu yüzden beklentilerini gerçekçi tut.",
+      "libra": "Terazi'deki Ay denge, güzellik ve birliktelik arar. Ortaklıklar, diplomasi, sanat ve iki tarafı da tartmayı gerektiren kararlar için uygundur. Tuzak kararsızlıktır, bu yüzden seçim için bir son tarih belirle.",
+      "scorpio": "Akrep'teki Ay yoğun, mahrem ve algısı güçlüdür. Araştırma, zor konular hakkında dürüst konuşmalar ve kaçındığın şeyleri bitirmek için uygundur. Kıskançlık ve gizlilik yüzeye çıkabilir, bu yüzden insanları sınamak yerine duyguları adlandır.",
+      "sagittarius": "Yay'daki Ay huzursuz, iyimser ve anlama aç bir haldedir. Seyahat, öğrenim, spor ve geniş çaplı planlama için uygundur. Sözler kolay verilir, bu yüzden bağlanmadan önce ayrıntıları kontrol et.",
+      "capricorn": "Oğlak'taki Ay ciddi, disiplinli ve hedef odaklıdır. İş, düzen, uzun vadeli planlar ve sorumluluk almak için uygundur. Duygular dizginde tutulur, bu yüzden dinlenmeye ve sıcaklığa biraz yer aç.",
+      "aquarius": "Kova'daki Ay kopuk, özgün ve sosyaldir. Gruplar, arkadaşlar, teknoloji ve yeni fikirler için uygundur. Duygular uzak hissedilebilir, bu yüzden anlaşılmayı beklemek yerine neye ihtiyacın olduğunu açıkça söyle.",
+      "pisces": "Balık'taki Ay hayalperest, empatik ve geçirgendir. Dinlenme, müzik, hayal gücü ve sessiz düşünme için uygundur. Sınırlar kolayca bulanıklaşır, bu yüzden büyük mali ya da hukuki kararlardan kaçın ve enerjini koru."
+    }
+  }
+}

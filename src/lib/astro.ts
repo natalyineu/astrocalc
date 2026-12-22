@@ -49,3 +49,20 @@ export function chineseZodiac(year: number, month: number, day: number) {
     beforeNewYear: before,
   };
 }
+
+export type PlanetBody = 'Mercury' | 'Venus' | 'Mars' | 'Jupiter' | 'Saturn' | 'Uranus' | 'Neptune' | 'Pluto';
+
+/** Geocentric ecliptic longitude (degrees, 0-360) of a planet for an instant. */
+export function planetLongitude(body: PlanetBody, date: Date): number {
+  const v = Astronomy.GeoVector(body as Astronomy.Body, date, true);
+  return ((Astronomy.Ecliptic(v).elon % 360) + 360) % 360;
+}
+
+/** Tropical sign of a planet, plus whether it is moving retrograde at that moment. */
+export function planetSign(body: PlanetBody, date: Date): { id: SignId; degrees: number; retrograde: boolean } {
+  const lon = planetLongitude(body, date);
+  const a = planetLongitude(body, new Date(date.getTime() - 12 * 3600_000));
+  const b = planetLongitude(body, new Date(date.getTime() + 12 * 3600_000));
+  const delta = ((b - a + 540) % 360) - 180;
+  return { id: SIGN_IDS[Math.floor(lon / 30)], degrees: lon % 30, retrograde: delta < 0 };
+}
