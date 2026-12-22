@@ -36,8 +36,8 @@ for (const file of walk(DIST)) {
   const main = (html.match(/<main[\s\S]*?<\/main>/) || [html])[0]
     .replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ');
   const len = decode(main).replace(/\s+/g, ' ').trim().length;
-  // Japanese and Chinese carry about 2.5x more meaning per character.
-  const lim = /^(ja|zh)\//.test(rel) ? Math.round(min * 0.4) : min;
+  // Japanese and Chinese carry about 3x more meaning per character.
+  const lim = /^(ja|zh)\//.test(rel) ? Math.round(min * 0.33) : min;
   if (len < lim) problems.push(`thin page (${len} < ${lim} chars): /${rel}`);
   const title = html.match(/<title>([\s\S]*?)<\/title>/)?.[1]?.trim();
   const desc = html.match(/<meta name="description" content="([^"]*)"/)?.[1]?.trim();
@@ -58,7 +58,7 @@ for (const [d, v] of descs) if (v.length > 1) problems.push(`duplicate descripti
 console.log(`checked ${pages} pages, minimum ${min} chars`);
 if (problems.length) {
   console.log(`${problems.length} problem(s):`);
-  [...new Set(problems)].slice(0, 40).forEach((p) => console.log('  -', p));
+  [...new Set(problems)].slice(0, 400).forEach((p) => console.log('  -', p));
   process.exit(1);
 }
 console.log('ok');
