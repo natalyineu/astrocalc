@@ -53,7 +53,7 @@
   "compatibility": [
    {
     "h": "Como a nota de compatibilidade é calculada",
-    "p": "A nota parte da relação entre os dois elementos. Signos que compartilham um elemento, e Fogo com Ar ou Terra com Água, começam altos, enquanto Fogo com Terra, Ar com Terra, Fogo com Água e Ar com Água começam mais baixos. Em seguida a calculadora ajusta pela modalidade de cada signo (cardinal, fixo ou mutável), dá um pequeno bônus aos signos opostos, que os astrólogos leem como um eixo complementar, e divide o resultado nas barras de amor, paixão, confiança e mente. Uma pequena variação fixa por par evita que combinações diferentes caiam em números idênticos. Ela compara signos, não mapas completos, então trate o número como ponto de partida para uma conversa."
+    "p": "A nota parte da relação entre os dois elementos. Signos que compartilham um elemento, e Fogo com Ar ou Terra com Água, começam altos, enquanto Fogo com Terra, Ar com Terra, Fogo com Água e Ar com Água começam mais baixos. Em seguida a calculadora ajusta pela modalidade de cada signo (cardinal, fixo ou mutável), dá um pequeno bônus aos signos opostos, que os astrólogos leem como um eixo complementar, e divide o resultado nas barras de amor, paixão, confiança e mente. Também se considera a distância entre os signos no zodíaco: trígonos e sextis somam pontos, e quadraturas trazem atrito que aumenta a paixão mas reduz a facilidade. Cada número vem das mesmas regras fixas, sem acaso. Ela compara signos, não mapas completos, então trate o número como ponto de partida para uma conversa."
    },
    {
     "h": "Compatibilidade de signo solar versus sinastria",
@@ -108,7 +108,7 @@
   },
   {
    "h": "Como calculamos",
-   "p": "O signo lunar usa a biblioteca astronomy-engine, um pacote de código aberto que calcula a posição da Lua a partir de modelos astronômicos, e o ponto de corte do horóscopo chinês usa a data real da lua nova no horário padrão da China. O signo solar usa os intervalos de datas ocidentais padrão. O número do caminho de vida segue o método usual da numerologia, que reduz ano, mês e dia separadamente. A nota de compatibilidade é uma fórmula transparente baseada nos elementos, nas modalidades e nos regentes dos signos, mais uma pequena variação fixa por par, e não é uma medida de nenhum relacionamento real."
+   "p": "O signo lunar usa a biblioteca astronomy-engine, um pacote de código aberto que calcula a posição da Lua a partir de modelos astronômicos, e o ponto de corte do horóscopo chinês usa a data real da lua nova no horário padrão da China. O signo solar usa os intervalos de datas ocidentais padrão. O número do caminho de vida segue o método usual da numerologia, que reduz ano, mês e dia separadamente. A nota de compatibilidade é uma fórmula transparente baseada nos elementos, nas modalidades e nos regentes dos signos, mais o aspecto clássico entre os dois signos, e não é uma medida de nenhum relacionamento real."
   },
   {
    "h": "Como os textos são escritos",

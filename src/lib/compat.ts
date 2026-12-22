@@ -7,11 +7,6 @@ const ELEMENT_BASE: Record<string, number> = {
 };
 const pairKey = (a: string, b: string) => [a, b].sort().join('-');
 
-function hash(str: string): number {
-  let h = 2166136261;
-  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
-  return Math.abs(h);
-}
 const clamp = (n: number) => Math.max(20, Math.min(98, Math.round(n)));
 
 export interface Compat {
@@ -32,16 +27,22 @@ export function compatibility(a: SignId, b: SignId): Compat {
   if (opposite) base += 8; // opposites attract
   if (modalityKey === 'fixed-fixed' && a !== b) base -= 3;
 
-  const j = (salt: string, span = 7) => (hash(`${x}-${y}-${salt}`) % (span * 2 + 1)) - span;
+  // Distance between the signs along the zodiac decides the classical aspect.
+  const dist = Math.abs(SIGN_IDS.indexOf(a) - SIGN_IDS.indexOf(b));
+  const steps = Math.min(dist, 12 - dist);
+  const ASPECT = [0, -2, 3, -4, 4, -3, 0]; // conjunction, semi-sextile, sextile, square, trine, quincunx, opposition
+  const asp = ASPECT[steps];
   const has = (e: string) => ca.element === e || cb.element === e;
-  const overall = clamp(base + j('overall', 4));
+  const mods = [ca.modality, cb.modality];
+  const count = (m: string) => mods.filter((x) => x === m).length;
+  const overall = clamp(base + asp);
   return {
     a, b, overall,
-    love: clamp(base + j('love') + (has('water') ? 3 : 0)),
-    passion: clamp(base + j('passion') + (has('fire') ? 4 : 0) + (opposite ? 3 : 0)),
-    friendship: clamp(base + j('friend') + (has('air') ? 3 : 0)),
-    communication: clamp(base + j('comm') + (ca.element === 'air' && cb.element === 'air' ? 4 : 0)),
-    trust: clamp(base + j('trust') + (ca.modality === 'fixed' || cb.modality === 'fixed' ? 3 : 0)),
+    love: clamp(base + asp + (has('water') ? 3 : 0) + (steps === 4 || steps === 2 ? 1 : 0)),
+    passion: clamp(base + asp + (has('fire') ? 4 : 0) + (opposite ? 3 : 0) + (steps === 3 ? 3 : 0)),
+    friendship: clamp(base + asp + (has('air') ? 3 : 0) + (steps === 2 ? 2 : 0)),
+    communication: clamp(base + Math.round(asp / 2) + (ca.element === 'air' && cb.element === 'air' ? 4 : 0) + count('mutable') * 2),
+    trust: clamp(base + asp + count('fixed') * 2 - (count('cardinal') === 2 ? 3 : 0)),
     rating: overall >= 85 ? 'excellent' : overall >= 72 ? 'strong' : overall >= 58 ? 'good' : 'challenging',
     elementKey, modalityKey, opposite,
   };

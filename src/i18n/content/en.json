@@ -53,7 +53,7 @@
   "compatibility": [
    {
     "h": "How the compatibility score is calculated",
-    "p": "The score starts from the relationship between the two elements. Signs that share an element, and fire with air or earth with water, start high, while fire with earth, air with earth, fire with water and air with water start lower. The calculator then adjusts for the modality of each sign (cardinal, fixed or mutable), gives a small bonus to opposite signs, which astrologers read as a complementary axis, and splits the result into love, passion, trust and mind bars. A small fixed variation per pair keeps different combinations from landing on identical numbers. It compares signs, not full charts, so treat the number as a conversation starter."
+    "p": "The score starts from the relationship between the two elements. Signs that share an element, and fire with air or earth with water, start high, while fire with earth, air with earth, fire with water and air with water start lower. The calculator then adjusts for the modality of each sign (cardinal, fixed or mutable), gives a small bonus to opposite signs, which astrologers read as a complementary axis, and splits the result into love, passion, trust and mind bars. It also looks at the distance between the signs along the zodiac: trines and sextiles add points, squares add friction that raises passion but lowers ease, and every number comes from the same fixed rules, with no randomness. It compares signs, not full charts, so treat the number as a conversation starter."
    },
    {
     "h": "Sun sign compatibility versus synastry",
@@ -108,7 +108,7 @@
   },
   {
    "h": "How we calculate",
-   "p": "The moon sign uses the astronomy-engine library, an open-source package that computes the position of the Moon from astronomical models, and the Chinese zodiac cut-off uses the actual date of the new moon in China Standard Time. The sun sign uses the standard Western date ranges. The life path number follows the usual numerology method of reducing the year, month and day separately. The compatibility score is a transparent formula based on the elements, modalities and rulers of the signs, plus a small fixed variation per pair, and it is not a measurement of any real relationship."
+   "p": "The moon sign uses the astronomy-engine library, an open-source package that computes the position of the Moon from astronomical models, and the Chinese zodiac cut-off uses the actual date of the new moon in China Standard Time. The sun sign uses the standard Western date ranges. The life path number follows the usual numerology method of reducing the year, month and day separately. The compatibility score is a transparent formula based on the elements, modalities and rulers of the signs, plus the classical aspect between the two signs, and it is not a measurement of any real relationship."
   },
   {
    "h": "How the text is written",

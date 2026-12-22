@@ -53,7 +53,7 @@
   "compatibility": [
    {
     "h": "Cómo se calcula la puntuación de compatibilidad",
-    "p": "La puntuación parte de la relación entre los dos elementos. Los signos que comparten elemento, y el Fuego con el Aire o la Tierra con el Agua, empiezan con una cifra alta, mientras que el Fuego con la Tierra, el Aire con la Tierra, el Fuego con el Agua y el Aire con el Agua empiezan más abajo. Después la calculadora ajusta según la modalidad de cada signo (cardinal, fijo o mutable), da una pequeña bonificación a los signos opuestos, que los astrólogos interpretan como un eje complementario, y reparte el resultado en las barras de amor, pasión, confianza y mente. Una pequeña variación fija por pareja evita que combinaciones distintas acaben con números idénticos. Compara signos, no cartas completas, así que toma el número como un punto de partida para conversar."
+    "p": "La puntuación parte de la relación entre los dos elementos. Los signos que comparten elemento, y el Fuego con el Aire o la Tierra con el Agua, empiezan con una cifra alta, mientras que el Fuego con la Tierra, el Aire con la Tierra, el Fuego con el Agua y el Aire con el Agua empiezan más abajo. Después la calculadora ajusta según la modalidad de cada signo (cardinal, fijo o mutable), da una pequeña bonificación a los signos opuestos, que los astrólogos interpretan como un eje complementario, y reparte el resultado en las barras de amor, pasión, confianza y mente. Además se mira la distancia entre los signos en el zodiaco: los trígonos y sextiles suman puntos, y los cuadrados aportan fricción que sube la pasión pero baja la facilidad. Cada número sale de las mismas reglas fijas, sin azar. Compara signos, no cartas completas, así que toma el número como un punto de partida para conversar."
    },
    {
     "h": "Compatibilidad de signos solares frente a sinastría",
@@ -108,7 +108,7 @@
   },
   {
    "h": "Cómo calculamos",
-   "p": "El signo lunar usa la biblioteca astronomy-engine, un paquete de código abierto que calcula la posición de la Luna a partir de modelos astronómicos, y el corte del zodiaco chino usa la fecha real de la luna nueva en la hora estándar de China. El signo solar usa los rangos de fechas occidentales habituales. El número del camino de vida sigue el método numerológico de siempre, que reduce por separado el año, el mes y el día. La puntuación de compatibilidad es una fórmula transparente basada en los elementos, las modalidades y los regentes de los signos, más una pequeña variación fija por pareja, y no es una medida de ninguna relación real."
+   "p": "El signo lunar usa la biblioteca astronomy-engine, un paquete de código abierto que calcula la posición de la Luna a partir de modelos astronómicos, y el corte del zodiaco chino usa la fecha real de la luna nueva en la hora estándar de China. El signo solar usa los rangos de fechas occidentales habituales. El número del camino de vida sigue el método numerológico de siempre, que reduce por separado el año, el mes y el día. La puntuación de compatibilidad es una fórmula transparente basada en los elementos, las modalidades y los regentes de los signos, más el aspecto clásico entre los dos signos, y no es una medida de ninguna relación real."
   },
   {
    "h": "Cómo se escriben los textos",

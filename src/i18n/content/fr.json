@@ -53,7 +53,7 @@
   "compatibility": [
    {
     "h": "Comment le score de compatibilité est calculé",
-    "p": "Le score part de la relation entre les deux éléments. Les signes qui partagent un élément, ainsi que le feu avec l'air ou la terre avec l'eau, démarrent haut, tandis que le feu avec la terre, l'air avec la terre, le feu avec l'eau et l'air avec l'eau démarrent plus bas. Le calculateur ajuste ensuite selon la modalité de chaque signe (cardinal, fixe ou mutable), accorde un petit bonus aux signes opposés, que les astrologues lisent comme un axe complémentaire, et répartit le résultat en barres amour, passion, confiance et esprit. Une petite variation fixe propre à chaque couple évite que des combinaisons différentes tombent sur des chiffres identiques. Il compare des signes, pas des thèmes complets, alors prenez le chiffre comme un sujet de conversation."
+    "p": "Le score part de la relation entre les deux éléments. Les signes qui partagent un élément, ainsi que le feu avec l'air ou la terre avec l'eau, démarrent haut, tandis que le feu avec la terre, l'air avec la terre, le feu avec l'eau et l'air avec l'eau démarrent plus bas. Le calculateur ajuste ensuite selon la modalité de chaque signe (cardinal, fixe ou mutable), accorde un petit bonus aux signes opposés, que les astrologues lisent comme un axe complémentaire, et répartit le résultat en barres amour, passion, confiance et esprit. On regarde aussi la distance entre les signes sur le zodiaque : les trigones et sextiles ajoutent des points, les carrés apportent une friction qui renforce la passion mais réduit l'aisance. Chaque chiffre suit les mêmes règles fixes, sans aucun hasard. Il compare des signes, pas des thèmes complets, alors prenez le chiffre comme un sujet de conversation."
    },
    {
     "h": "Compatibilité des signes solaires et synastrie",
@@ -108,7 +108,7 @@
   },
   {
    "h": "Comment nous calculons",
-   "p": "Le signe lunaire utilise la bibliothèque astronomy-engine, un paquet open source qui calcule la position de la Lune à partir de modèles astronomiques, et la limite du zodiaque chinois utilise la date réelle de la nouvelle lune en heure normale de Chine. Le signe solaire utilise les plages de dates occidentales habituelles. Le chemin de vie suit la méthode numérologique courante, qui réduit séparément l'année, le mois et le jour. Le score de compatibilité est une formule transparente fondée sur les éléments, les modalités et les planètes dominantes des signes, plus une petite variation fixe par couple, et il ne mesure aucune relation réelle."
+   "p": "Le signe lunaire utilise la bibliothèque astronomy-engine, un paquet open source qui calcule la position de la Lune à partir de modèles astronomiques, et la limite du zodiaque chinois utilise la date réelle de la nouvelle lune en heure normale de Chine. Le signe solaire utilise les plages de dates occidentales habituelles. Le chemin de vie suit la méthode numérologique courante, qui réduit séparément l'année, le mois et le jour. Le score de compatibilité est une formule transparente fondée sur les éléments, les modalités et les planètes dominantes des signes, plus l'aspect classique entre les deux signes, et il ne mesure aucune relation réelle."
   },
   {
    "h": "Comment les textes sont rédigés",

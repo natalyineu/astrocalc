@@ -53,7 +53,7 @@
   "compatibility": [
    {
     "h": "So wird der Kompatibilitätswert berechnet",
-    "p": "Der Wert geht von der Beziehung zwischen den beiden Elementen aus. Zeichen mit demselben Element sowie Feuer mit Luft und Erde mit Wasser starten hoch, während Feuer mit Erde, Luft mit Erde, Feuer mit Wasser und Luft mit Wasser niedriger beginnen. Anschließend berücksichtigt der Rechner die Qualität jedes Zeichens (kardinal, fix oder veränderlich), vergibt einen kleinen Bonus für gegenüberliegende Zeichen, die Astrologen als ergänzende Achse lesen, und verteilt das Ergebnis auf die Balken Liebe, Leidenschaft, Vertrauen und Geist. Eine kleine feste Abweichung pro Paar sorgt dafür, dass verschiedene Kombinationen nicht auf identischen Zahlen landen. Verglichen werden Zeichen, nicht ganze Horoskope, nimm die Zahl also als Gesprächsanlass."
+    "p": "Der Wert geht von der Beziehung zwischen den beiden Elementen aus. Zeichen mit demselben Element sowie Feuer mit Luft und Erde mit Wasser starten hoch, während Feuer mit Erde, Luft mit Erde, Feuer mit Wasser und Luft mit Wasser niedriger beginnen. Anschließend berücksichtigt der Rechner die Qualität jedes Zeichens (kardinal, fix oder veränderlich), vergibt einen kleinen Bonus für gegenüberliegende Zeichen, die Astrologen als ergänzende Achse lesen, und verteilt das Ergebnis auf die Balken Liebe, Leidenschaft, Vertrauen und Geist. Zusätzlich zählt der Abstand der Zeichen im Tierkreis: Trigone und Sextile geben Punkte, Quadrate bringen Reibung, die Leidenschaft stärkt, aber Leichtigkeit kostet. Jede Zahl folgt denselben festen Regeln, ganz ohne Zufall. Verglichen werden Zeichen, nicht ganze Horoskope, nimm die Zahl also als Gesprächsanlass."
    },
    {
     "h": "Sonnenzeichen-Kompatibilität und Synastrie",
@@ -108,7 +108,7 @@
   },
   {
    "h": "Wie wir rechnen",
-   "p": "Das Mondzeichen nutzt die Bibliothek astronomy-engine, ein quelloffenes Paket, das die Position des Mondes aus astronomischen Modellen berechnet, und der Stichtag beim chinesischen Tierkreiszeichen beruht auf dem tatsächlichen Neumonddatum in chinesischer Standardzeit. Das Sonnenzeichen verwendet die üblichen westlichen Datumsgrenzen. Die Lebenszahl folgt der gängigen numerologischen Methode, Jahr, Monat und Tag getrennt zu reduzieren. Der Kompatibilitätswert ist eine transparente Formel auf Basis der Elemente, Qualitäten und Herrscher der Zeichen plus einer kleinen festen Abweichung pro Paar, und er ist keine Messung irgendeiner echten Beziehung."
+   "p": "Das Mondzeichen nutzt die Bibliothek astronomy-engine, ein quelloffenes Paket, das die Position des Mondes aus astronomischen Modellen berechnet, und der Stichtag beim chinesischen Tierkreiszeichen beruht auf dem tatsächlichen Neumonddatum in chinesischer Standardzeit. Das Sonnenzeichen verwendet die üblichen westlichen Datumsgrenzen. Die Lebenszahl folgt der gängigen numerologischen Methode, Jahr, Monat und Tag getrennt zu reduzieren. Der Kompatibilitätswert ist eine transparente Formel auf Basis der Elemente, Qualitäten und Herrscher der Zeichen plus dem klassischen Aspekt zwischen den beiden Zeichen, und er ist keine Messung irgendeiner echten Beziehung."
   },
   {
    "h": "Wie die Texte entstehen",

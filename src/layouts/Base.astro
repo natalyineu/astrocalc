@@ -41,6 +41,15 @@ const themes = [
     <meta property="og:site_name" content={t.site.name} />
     <meta property="og:locale" content={meta.tag.replace('-', '_')} />
     <meta name="theme-color" content="#4c3a8c" />
+    <meta name="author" content="Nataliia Rumiantseva" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        { '@type': 'Organization', '@id': abs('/#org'), name: t.site.name, url: abs('/'), logo: abs('/logo-mark.svg'),
+          founder: { '@id': abs('/#author') }, email: 'rumiantsevanatali@gmail.com' },
+        { '@type': 'Person', '@id': abs('/#author'), name: 'Nataliia Rumiantseva', email: 'rumiantsevanatali@gmail.com' },
+      ],
+    })} />
     <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL}favicon.svg`} />
     {adsenseClient && (
       <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`} crossorigin="anonymous"></script>

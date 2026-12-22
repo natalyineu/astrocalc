@@ -228,7 +228,7 @@
       "blocks": [
         { "p": "AstroCalc offers free astrology calculators: zodiac sign, moon sign, compatibility, numerology and Chinese zodiac. Moon positions are computed from astronomical ephemeris data." },
         { "p": "Astrology and numerology are provided for entertainment and self-reflection. They are not scientific predictions, and nothing on this site is medical, legal or financial advice." },
-        { "p": "Contact: add your email here before launch." }
+        { "p": "Contact: rumiantsevanatali@gmail.com. AstroCalc is written and maintained by Nataliia Rumiantseva." }
       ]
     },
     "privacy": {
@@ -241,7 +241,7 @@
         { "h2": "Advertising and analytics" },
         { "p": "We may use third-party vendors, including Google, to show ads and measure traffic. These vendors use cookies to serve ads based on your visits to this and other websites. You can opt out of personalised advertising in Google Ads Settings." },
         { "h2": "Contact" },
-        { "p": "Questions about this policy: add your email here before launch." }
+        { "p": "Questions about this policy: rumiantsevanatali@gmail.com" }
       ]
     }
   },
