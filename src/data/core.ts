@@ -35,4 +35,4 @@ export const SIGN_CORE: Record<SignId, Core> = {
 export const TOOL_IDS = ['zodiac-sign', 'moon-sign', 'compatibility', 'life-path', 'chinese-zodiac'] as const;
 export type ToolId = (typeof TOOL_IDS)[number];
 
-export const STATIC_PAGE_IDS = ['about', 'privacy'] as const;
+export const STATIC_PAGE_IDS = ['about', 'privacy', 'method'] as const;
