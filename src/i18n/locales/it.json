@@ -1,5 +1,8 @@
 {
-  "site": { "name": "AstroCalc", "tagline": "Calcolatori di astrologia gratuiti" },
+  "site": {
+    "name": "AstroCalc",
+    "tagline": "Calcolatori di astrologia gratuiti"
+  },
   "ui": {
     "home": "Home",
     "about": "Chi siamo",
@@ -30,11 +33,28 @@
     "life-path": "Numerologia",
     "chinese-zodiac": "Cinese"
   },
-  "elements": { "fire": "Fuoco", "earth": "Terra", "air": "Aria", "water": "Acqua" },
-  "modalities": { "cardinal": "Cardinale", "fixed": "Fisso", "mutable": "Mutevole" },
+  "elements": {
+    "fire": "Fuoco",
+    "earth": "Terra",
+    "air": "Aria",
+    "water": "Acqua"
+  },
+  "modalities": {
+    "cardinal": "Cardinale",
+    "fixed": "Fisso",
+    "mutable": "Mutevole"
+  },
   "planets": {
-    "mars": "Marte", "venus": "Venere", "mercury": "Mercurio", "moon": "la Luna", "sun": "il Sole",
-    "jupiter": "Giove", "saturn": "Saturno", "uranus": "Urano", "neptune": "Nettuno", "pluto": "Plutone"
+    "mars": "Marte",
+    "venus": "Venere",
+    "mercury": "Mercurio",
+    "moon": "la Luna",
+    "sun": "il Sole",
+    "jupiter": "Giove",
+    "saturn": "Saturno",
+    "uranus": "Urano",
+    "neptune": "Nettuno",
+    "pluto": "Plutone"
   },
   "home": {
     "title": "AstroCalc – Calcolatori di astrologia gratuiti: segno zodiacale, segno lunare e compatibilità",
@@ -63,9 +83,18 @@
       "invalidText": "Quel mese non ha così tanti giorni.",
       "listHeading": "I 12 segni zodiacali e le loro date",
       "faq": [
-        { "q": "Come faccio a scoprire il mio segno zodiacale?", "a": "Il tuo segno zodiacale (solare) dipende dalla data in cui sei nato. Inserisci qui sopra il mese e il giorno di nascita e il calcolatore ti mostra il tuo segno, l'elemento e il pianeta governatore." },
-        { "q": "E se sono nato sulla cuspide?", "a": "Se sei nato a uno o due giorni da un cambio di segno, a decidere il tuo segno solare sono l'ora e il luogo esatti di nascita. Usa un calcolatore del tema natale con la tua ora di nascita per esserne sicuro." },
-        { "q": "I segni solari sono gli stessi nell'emisfero australe?", "a": "Sì. L'astrologia occidentale usa le stesse date per i segni zodiacali in tutto il mondo." }
+        {
+          "q": "Come faccio a scoprire il mio segno zodiacale?",
+          "a": "Il tuo segno zodiacale (solare) dipende dalla data in cui sei nato. Inserisci qui sopra il mese e il giorno di nascita e il calcolatore ti mostra il tuo segno, l'elemento e il pianeta governatore."
+        },
+        {
+          "q": "E se sono nato sulla cuspide?",
+          "a": "Se sei nato a uno o due giorni da un cambio di segno, a decidere il tuo segno solare sono l'ora e il luogo esatti di nascita. Usa un calcolatore del tema natale con la tua ora di nascita per esserne sicuro."
+        },
+        {
+          "q": "I segni solari sono gli stessi nell'emisfero australe?",
+          "a": "Sì. L'astrologia occidentale usa le stesse date per i segni zodiacali in tutto il mondo."
+        }
       ]
     },
     "moon-sign": {
@@ -81,10 +110,22 @@
       "aboutHeading": "Cosa significa il tuo segno lunare",
       "aboutText": "Se il segno solare descrive la tua identità di fondo, il segno lunare descrive il tuo mondo interiore: come elabori le emozioni, cosa ti consola e come reagisci quando non devi recitare per nessuno. Due persone con lo stesso segno solare possono sentirsi molto diverse se il loro segno lunare non è lo stesso.",
       "faq": [
-        { "q": "Cos'è il segno lunare?", "a": "Il segno lunare è il segno zodiacale in cui si trovava la Luna quando sei nato. È associato alle emozioni, agli istinti e a ciò che ti fa sentire al sicuro." },
-        { "q": "Mi serve l'ora esatta di nascita?", "a": "La Luna cambia segno più o meno ogni due giorni e mezzo, quindi spesso basta la data. Se sei nato in un giorno in cui la Luna ha cambiato segno, l'ora è importante." },
-        { "q": "Quanto è preciso questo calcolatore?", "a": "Usa calcoli di effemeridi astronomiche della longitudine eclittica della Luna, gli stessi dati impiegati dai software di astrologia professionali." },
-        { "q": "Qual è il mio scarto rispetto all'UTC?", "a": "È la differenza di fuso orario tra il tuo luogo di nascita e l'UTC in quel momento. Per esempio New York è UTC−5 in inverno e UTC−4 in estate, Londra è UTC+0 in inverno e UTC+1 in estate." }
+        {
+          "q": "Cos'è il segno lunare?",
+          "a": "Il segno lunare è il segno zodiacale in cui si trovava la Luna quando sei nato. È associato alle emozioni, agli istinti e a ciò che ti fa sentire al sicuro."
+        },
+        {
+          "q": "Mi serve l'ora esatta di nascita?",
+          "a": "La Luna cambia segno più o meno ogni due giorni e mezzo, quindi spesso basta la data. Se sei nato in un giorno in cui la Luna ha cambiato segno, l'ora è importante."
+        },
+        {
+          "q": "Quanto è preciso questo calcolatore?",
+          "a": "Usa calcoli di effemeridi astronomiche della longitudine eclittica della Luna, gli stessi dati impiegati dai software di astrologia professionali."
+        },
+        {
+          "q": "Qual è il mio scarto rispetto all'UTC?",
+          "a": "È la differenza di fuso orario tra il tuo luogo di nascita e l'UTC in quel momento. Per esempio New York è UTC−5 in inverno e UTC−4 in estate, Londra è UTC+0 in inverno e UTC+1 in estate."
+        }
       ]
     },
     "compatibility": {
@@ -112,9 +153,18 @@
       "resultLabel": "Il tuo numero del percorso di vita è",
       "meaningsHeading": "Significato dei numeri del percorso di vita",
       "faq": [
-        { "q": "Come si calcola il numero del percorso di vita?", "a": "Riduci separatamente anno, mese e giorno di nascita a una sola cifra, somma i tre risultati e riduci di nuovo. I numeri 11, 22 e 33 sono numeri maestri e non si riducono ulteriormente." },
-        { "q": "Cosa sono i numeri maestri?", "a": "Si ritiene che i numeri maestri 11, 22 e 33 portino con sé un potenziale più forte e una sfida più grande rispetto alle loro versioni a una cifra." },
-        { "q": "La numerologia è scientificamente provata?", "a": "No. La numerologia è un sistema di credenze usato per riflettere e divertirsi, non una scienza predittiva." }
+        {
+          "q": "Come si calcola il numero del percorso di vita?",
+          "a": "Riduci separatamente anno, mese e giorno di nascita a una sola cifra, somma i tre risultati e riduci di nuovo. I numeri 11, 22 e 33 sono numeri maestri e non si riducono ulteriormente."
+        },
+        {
+          "q": "Cosa sono i numeri maestri?",
+          "a": "Si ritiene che i numeri maestri 11, 22 e 33 portino con sé un potenziale più forte e una sfida più grande rispetto alle loro versioni a una cifra."
+        },
+        {
+          "q": "La numerologia è scientificamente provata?",
+          "a": "No. La numerologia è un sistema di credenze usato per riflettere e divertirsi, non una scienza predittiva."
+        }
       ]
     },
     "chinese-zodiac": {
@@ -132,42 +182,331 @@
       "animalsHeading": "I 12 animali",
       "animalsText": "Il ciclo degli animali si ripete ogni 12 anni e si combina con cinque elementi, formando un ciclo di 60 anni. L'anno cambia con il Capodanno lunare, non il 1° gennaio.",
       "faq": [
-        { "q": "Perché il mio animale dello zodiaco cinese non corrisponde al mio anno di nascita?", "a": "L'anno dello zodiaco cinese inizia con il Capodanno lunare, che cade tra fine gennaio e metà febbraio. Se sei nato prima di quella data, il tuo animale è quello dell'anno precedente." },
-        { "q": "Qual è l'elemento dello zodiaco cinese?", "a": "Ogni anno ha anche uno dei cinque elementi: Legno, Fuoco, Terra, Metallo, Acqua. Ogni elemento dura due anni, dando origine a un ciclo di 60 anni." }
+        {
+          "q": "Perché il mio animale dello zodiaco cinese non corrisponde al mio anno di nascita?",
+          "a": "L'anno dello zodiaco cinese inizia con il Capodanno lunare, che cade tra fine gennaio e metà febbraio. Se sei nato prima di quella data, il tuo animale è quello dell'anno precedente."
+        },
+        {
+          "q": "Qual è l'elemento dello zodiaco cinese?",
+          "a": "Ogni anno ha anche uno dei cinque elementi: Legno, Fuoco, Terra, Metallo, Acqua. Ogni elemento dura due anni, dando origine a un ciclo di 60 anni."
+        }
       ]
     }
   },
   "chinese": {
-    "animals": ["Topo", "Bue", "Tigre", "Coniglio", "Drago", "Serpente", "Cavallo", "Capra", "Scimmia", "Gallo", "Cane", "Maiale"],
-    "elements": ["Legno", "Fuoco", "Terra", "Metallo", "Acqua"]
+    "animals": [
+      "Topo",
+      "Bue",
+      "Tigre",
+      "Coniglio",
+      "Drago",
+      "Serpente",
+      "Cavallo",
+      "Capra",
+      "Scimmia",
+      "Gallo",
+      "Cane",
+      "Maiale"
+    ],
+    "elements": [
+      "Legno",
+      "Fuoco",
+      "Terra",
+      "Metallo",
+      "Acqua"
+    ]
   },
   "lifePath": {
-    "1": { "title": "Il Leader", "text": "Indipendente, determinato e originale. Chi ha il percorso di vita 1 dà il via alle cose, si fida del proprio giudizio e impara a bilanciare autonomia e collaborazione." },
-    "2": { "title": "Il Pacificatore", "text": "Sensibile, diplomatico e in sintonia con gli altri. Il percorso di vita 2 dà il meglio nella coppia e impara a far valere i propri bisogni." },
-    "3": { "title": "Il Comunicatore", "text": "Espressivo, creativo e socievole. Il percorso di vita 3 porta gioia e idee, e impara a concentrare i suoi molti talenti." },
-    "4": { "title": "Il Costruttore", "text": "Pratico, disciplinato e affidabile. Il percorso di vita 4 costruisce basi durature e impara a restare flessibile." },
-    "5": { "title": "L'Avventuriero", "text": "Amante della libertà, curioso e adattabile. Il percorso di vita 5 ha bisogno di varietà e impara a impegnarsi senza sentirsi in gabbia." },
-    "6": { "title": "Il Premuroso", "text": "Attento, responsabile e legato alla comunità. Il percorso di vita 6 si prende cura degli altri e impara a non caricarsi dei pesi di tutti." },
-    "7": { "title": "Il Ricercatore", "text": "Analitico, introspettivo e spirituale. Il percorso di vita 7 cerca la verità e impara a fidarsi e a creare legami." },
-    "8": { "title": "La Forza Motrice", "text": "Ambizioso, strategico e orientato ai risultati. Il percorso di vita 8 è attratto dal successo e impara a bilanciarlo con i propri valori." },
-    "9": { "title": "L'Umanitario", "text": "Compassionevole, idealista e generoso. Il percorso di vita 9 serve un disegno più grande e impara a lasciar andare." },
-    "11": { "title": "Il Visionario (numero maestro)", "text": "Intuitivo, ispirante e molto sensibile. Il percorso di vita 11 porta con sé una forte visione interiore e impara a radicarla nella vita quotidiana." },
-    "22": { "title": "Il Maestro Costruttore (numero maestro)", "text": "Visionario pratico, capace di trasformare grandi sogni in realtà, con la pressione che ne deriva." },
-    "33": { "title": "Il Maestro Insegnante (numero maestro)", "text": "Altruista, guaritore e dedito a sollevare gli altri. Il percorso di vita 33 impara a prendersi cura di sé mentre è al servizio degli altri." }
+    "1": {
+      "title": "Il Leader",
+      "text": "Indipendente, determinato e originale. Chi ha il percorso di vita 1 dà il via alle cose, si fida del proprio giudizio e impara a bilanciare autonomia e collaborazione."
+    },
+    "2": {
+      "title": "Il Pacificatore",
+      "text": "Sensibile, diplomatico e in sintonia con gli altri. Il percorso di vita 2 dà il meglio nella coppia e impara a far valere i propri bisogni."
+    },
+    "3": {
+      "title": "Il Comunicatore",
+      "text": "Espressivo, creativo e socievole. Il percorso di vita 3 porta gioia e idee, e impara a concentrare i suoi molti talenti."
+    },
+    "4": {
+      "title": "Il Costruttore",
+      "text": "Pratico, disciplinato e affidabile. Il percorso di vita 4 costruisce basi durature e impara a restare flessibile."
+    },
+    "5": {
+      "title": "L'Avventuriero",
+      "text": "Amante della libertà, curioso e adattabile. Il percorso di vita 5 ha bisogno di varietà e impara a impegnarsi senza sentirsi in gabbia."
+    },
+    "6": {
+      "title": "Il Premuroso",
+      "text": "Attento, responsabile e legato alla comunità. Il percorso di vita 6 si prende cura degli altri e impara a non caricarsi dei pesi di tutti."
+    },
+    "7": {
+      "title": "Il Ricercatore",
+      "text": "Analitico, introspettivo e spirituale. Il percorso di vita 7 cerca la verità e impara a fidarsi e a creare legami."
+    },
+    "8": {
+      "title": "La Forza Motrice",
+      "text": "Ambizioso, strategico e orientato ai risultati. Il percorso di vita 8 è attratto dal successo e impara a bilanciarlo con i propri valori."
+    },
+    "9": {
+      "title": "L'Umanitario",
+      "text": "Compassionevole, idealista e generoso. Il percorso di vita 9 serve un disegno più grande e impara a lasciar andare."
+    },
+    "11": {
+      "title": "Il Visionario (numero maestro)",
+      "text": "Intuitivo, ispirante e molto sensibile. Il percorso di vita 11 porta con sé una forte visione interiore e impara a radicarla nella vita quotidiana."
+    },
+    "22": {
+      "title": "Il Maestro Costruttore (numero maestro)",
+      "text": "Visionario pratico, capace di trasformare grandi sogni in realtà, con la pressione che ne deriva."
+    },
+    "33": {
+      "title": "Il Maestro Insegnante (numero maestro)",
+      "text": "Altruista, guaritore e dedito a sollevare gli altri. Il percorso di vita 33 impara a prendersi cura di sé mentre è al servizio degli altri."
+    }
   },
   "signs": {
-    "aries": { "name": "Ariete", "slug": "ariete", "keywords": ["audace", "diretto", "energico"], "strengths": ["coraggio", "iniziativa", "onestà"], "challenges": ["impazienza", "impulsività", "miccia corta"], "love": "L'Ariete ama la conquista e vuole un partner che gli stia al passo senza controllarlo." },
-    "taurus": { "name": "Toro", "slug": "toro", "keywords": ["stabile", "sensuale", "leale"], "strengths": ["affidabilità", "pazienza", "praticità"], "challenges": ["testardaggine", "resistenza al cambiamento", "possessività"], "love": "Il Toro mostra l'amore con costanza, comfort e affetto fisico." },
-    "gemini": { "name": "Gemelli", "slug": "gemelli", "keywords": ["curioso", "brillante", "adattabile"], "strengths": ["comunicazione", "versatilità", "senso dell'umorismo"], "challenges": ["irrequietezza", "incostanza", "pensiero eccessivo"], "love": "I Gemelli hanno bisogno prima di tutto di una connessione mentale; la noia è il modo più rapido per perderli." },
-    "cancer": { "name": "Cancro", "slug": "cancro", "keywords": ["premuroso", "intuitivo", "protettivo"], "strengths": ["empatia", "lealtà", "profondità emotiva"], "challenges": ["lunatichezza", "attaccamento eccessivo", "difficoltà a lasciare il passato"], "love": "Il Cancro costruisce una casa dentro la relazione e ha bisogno di sentirsi al sicuro emotivamente." },
-    "leo": { "name": "Leone", "slug": "leone", "keywords": ["generoso", "orgoglioso", "caloroso"], "strengths": ["sicurezza di sé", "creatività", "grande cuore"], "challenges": ["ego", "bisogno di attenzione", "orgoglio testardo"], "love": "Il Leone ama in modo plateale e vuole un partner che lo apprezzi apertamente." },
-    "virgo": { "name": "Vergine", "slug": "vergine", "keywords": ["analitico", "disponibile", "preciso"], "strengths": ["attenzione ai dettagli", "spirito di servizio", "disciplina"], "challenges": ["perfezionismo", "autocritica", "preoccupazione"], "love": "La Vergine mostra l'amore con gesti concreti e un'attenzione silenziosa." },
-    "libra": { "name": "Bilancia", "slug": "bilancia", "keywords": ["diplomatico", "affascinante", "equo"], "strengths": ["armonia", "gusto", "savoir-faire sociale"], "challenges": ["indecisione", "evitamento dei conflitti", "voglia di compiacere"], "love": "La Bilancia è un'inguaribile romantica e dà il meglio nella coppia." },
-    "scorpio": { "name": "Scorpione", "slug": "scorpione", "keywords": ["intenso", "riservato", "determinato"], "strengths": ["lealtà", "intuito", "resilienza"], "challenges": ["gelosia", "segretezza", "rancore"], "love": "Lo Scorpione vuole profondità o niente, e la fiducia si conquista lentamente." },
-    "sagittarius": { "name": "Sagittario", "slug": "sagittario", "keywords": ["avventuroso", "ottimista", "schietto"], "strengths": ["entusiasmo", "apertura mentale", "visione d'insieme"], "challenges": ["franchezza brusca", "paura dell'impegno", "promesse eccessive"], "love": "Il Sagittario ha bisogno di libertà e di un partner che sia anche un compagno di viaggio nella vita." },
-    "capricorn": { "name": "Capricorno", "slug": "capricorno", "keywords": ["ambizioso", "disciplinato", "responsabile"], "strengths": ["perseveranza", "strategia", "affidabilità"], "challenges": ["dipendenza dal lavoro", "pessimismo", "riservatezza emotiva"], "love": "Il Capricorno prende l'amore sul serio e dimostra l'impegno con azioni a lungo termine." },
-    "aquarius": { "name": "Acquario", "slug": "acquario", "keywords": ["originale", "indipendente", "umanitario"], "strengths": ["innovazione", "obiettività", "fedeltà ai propri ideali"], "challenges": ["distacco", "spirito ribelle", "distanza emotiva"], "love": "L'Acquario cerca amicizia e libertà intellettuale all'interno della relazione." },
-    "pisces": { "name": "Pesci", "slug": "pesci", "keywords": ["sognatore", "compassionevole", "artistico"], "strengths": ["immaginazione", "compassione", "adattabilità"], "challenges": ["fuga dalla realtà", "difficoltà a porre limiti", "ipersensibilità"], "love": "I Pesci amano senza condizioni e hanno bisogno di un partner dolce e sincero." }
+    "aries": {
+      "name": "Ariete",
+      "slug": "ariete",
+      "keywords": [
+        "audace",
+        "diretto",
+        "energico"
+      ],
+      "strengths": [
+        "coraggio",
+        "iniziativa",
+        "onestà"
+      ],
+      "challenges": [
+        "impazienza",
+        "impulsività",
+        "miccia corta"
+      ],
+      "love": "L'Ariete ama la conquista e vuole un partner che gli stia al passo senza controllarlo."
+    },
+    "taurus": {
+      "name": "Toro",
+      "slug": "toro",
+      "keywords": [
+        "stabile",
+        "sensuale",
+        "leale"
+      ],
+      "strengths": [
+        "affidabilità",
+        "pazienza",
+        "praticità"
+      ],
+      "challenges": [
+        "testardaggine",
+        "resistenza al cambiamento",
+        "possessività"
+      ],
+      "love": "Il Toro mostra l'amore con costanza, comfort e affetto fisico."
+    },
+    "gemini": {
+      "name": "Gemelli",
+      "slug": "gemelli",
+      "keywords": [
+        "curioso",
+        "brillante",
+        "adattabile"
+      ],
+      "strengths": [
+        "comunicazione",
+        "versatilità",
+        "senso dell'umorismo"
+      ],
+      "challenges": [
+        "irrequietezza",
+        "incostanza",
+        "pensiero eccessivo"
+      ],
+      "love": "I Gemelli hanno bisogno prima di tutto di una connessione mentale; la noia è il modo più rapido per perderli."
+    },
+    "cancer": {
+      "name": "Cancro",
+      "slug": "cancro",
+      "keywords": [
+        "premuroso",
+        "intuitivo",
+        "protettivo"
+      ],
+      "strengths": [
+        "empatia",
+        "lealtà",
+        "profondità emotiva"
+      ],
+      "challenges": [
+        "lunatichezza",
+        "attaccamento eccessivo",
+        "difficoltà a lasciare il passato"
+      ],
+      "love": "Il Cancro costruisce una casa dentro la relazione e ha bisogno di sentirsi al sicuro emotivamente."
+    },
+    "leo": {
+      "name": "Leone",
+      "slug": "leone",
+      "keywords": [
+        "generoso",
+        "orgoglioso",
+        "caloroso"
+      ],
+      "strengths": [
+        "sicurezza di sé",
+        "creatività",
+        "grande cuore"
+      ],
+      "challenges": [
+        "ego",
+        "bisogno di attenzione",
+        "orgoglio testardo"
+      ],
+      "love": "Il Leone ama in modo plateale e vuole un partner che lo apprezzi apertamente."
+    },
+    "virgo": {
+      "name": "Vergine",
+      "slug": "vergine",
+      "keywords": [
+        "analitico",
+        "disponibile",
+        "preciso"
+      ],
+      "strengths": [
+        "attenzione ai dettagli",
+        "spirito di servizio",
+        "disciplina"
+      ],
+      "challenges": [
+        "perfezionismo",
+        "autocritica",
+        "preoccupazione"
+      ],
+      "love": "La Vergine mostra l'amore con gesti concreti e un'attenzione silenziosa."
+    },
+    "libra": {
+      "name": "Bilancia",
+      "slug": "bilancia",
+      "keywords": [
+        "diplomatico",
+        "affascinante",
+        "equo"
+      ],
+      "strengths": [
+        "armonia",
+        "gusto",
+        "savoir-faire sociale"
+      ],
+      "challenges": [
+        "indecisione",
+        "evitamento dei conflitti",
+        "voglia di compiacere"
+      ],
+      "love": "La Bilancia è un'inguaribile romantica e dà il meglio nella coppia."
+    },
+    "scorpio": {
+      "name": "Scorpione",
+      "slug": "scorpione",
+      "keywords": [
+        "intenso",
+        "riservato",
+        "determinato"
+      ],
+      "strengths": [
+        "lealtà",
+        "intuito",
+        "resilienza"
+      ],
+      "challenges": [
+        "gelosia",
+        "segretezza",
+        "rancore"
+      ],
+      "love": "Lo Scorpione vuole profondità o niente, e la fiducia si conquista lentamente."
+    },
+    "sagittarius": {
+      "name": "Sagittario",
+      "slug": "sagittario",
+      "keywords": [
+        "avventuroso",
+        "ottimista",
+        "schietto"
+      ],
+      "strengths": [
+        "entusiasmo",
+        "apertura mentale",
+        "visione d'insieme"
+      ],
+      "challenges": [
+        "franchezza brusca",
+        "paura dell'impegno",
+        "promesse eccessive"
+      ],
+      "love": "Il Sagittario ha bisogno di libertà e di un partner che sia anche un compagno di viaggio nella vita."
+    },
+    "capricorn": {
+      "name": "Capricorno",
+      "slug": "capricorno",
+      "keywords": [
+        "ambizioso",
+        "disciplinato",
+        "responsabile"
+      ],
+      "strengths": [
+        "perseveranza",
+        "strategia",
+        "affidabilità"
+      ],
+      "challenges": [
+        "dipendenza dal lavoro",
+        "pessimismo",
+        "riservatezza emotiva"
+      ],
+      "love": "Il Capricorno prende l'amore sul serio e dimostra l'impegno con azioni a lungo termine."
+    },
+    "aquarius": {
+      "name": "Acquario",
+      "slug": "acquario",
+      "keywords": [
+        "originale",
+        "indipendente",
+        "umanitario"
+      ],
+      "strengths": [
+        "innovazione",
+        "obiettività",
+        "fedeltà ai propri ideali"
+      ],
+      "challenges": [
+        "distacco",
+        "spirito ribelle",
+        "distanza emotiva"
+      ],
+      "love": "L'Acquario cerca amicizia e libertà intellettuale all'interno della relazione."
+    },
+    "pisces": {
+      "name": "Pesci",
+      "slug": "pesci",
+      "keywords": [
+        "sognatore",
+        "compassionevole",
+        "artistico"
+      ],
+      "strengths": [
+        "immaginazione",
+        "compassione",
+        "adattabilità"
+      ],
+      "challenges": [
+        "fuga dalla realtà",
+        "difficoltà a porre limiti",
+        "ipersensibilità"
+      ],
+      "love": "I Pesci amano senza condizioni e hanno bisogno di un partner dolce e sincero."
+    }
   },
   "signPage": {
     "dir": "segni",
@@ -181,8 +520,18 @@
   },
   "compat": {
     "connector": "e",
-    "ratings": { "excellent": "Coppia eccellente", "strong": "Coppia solida", "good": "Buona con impegno", "challenging": "Difficile, ma possibile" },
-    "stats": { "love": "Amore", "friendship": "Amicizia", "communication": "Comunicazione", "trust": "Fiducia" },
+    "ratings": {
+      "excellent": "Coppia eccellente",
+      "strong": "Coppia solida",
+      "good": "Buona con impegno",
+      "challenging": "Difficile, ma possibile"
+    },
+    "stats": {
+      "love": "Amore",
+      "friendship": "Amicizia",
+      "communication": "Comunicazione",
+      "trust": "Fiducia"
+    },
     "pairTitle": "Compatibilità {a} e {b}: amore, amicizia e fiducia",
     "pairDescription": "La compatibilità tra {a} e {b} è del {score}%. Scopri i punteggi di amore, amicizia, comunicazione e fiducia e cosa significa questo abbinamento {e1}–{e2}.",
     "pairH1": "Compatibilità {a} e {b}",
@@ -194,9 +543,18 @@
     "challengesHeading": "Sfide da tenere d'occhio",
     "challengesLine": "{name}: {list}.",
     "faq": [
-      { "q": "{a} e {b} sono compatibili?", "a": "{a} e {b} hanno un punteggio di compatibilità del {score}% ({rating}). {summary}" },
-      { "q": "Qual è la sfida più grande per {a} e {b}?", "a": "{a} può faticare con {ca}, mentre {b} può faticare con {cb}. Riconoscerlo fin dall'inizio aiuta la relazione." },
-      { "q": "La compatibilità dipende solo dai segni solari?", "a": "No. Il segno lunare, quello di Venere e i temi natali completi aggiungono molte sfumature. La compatibilità dei segni solari è un punto di partenza divertente, non una sentenza." }
+      {
+        "q": "{a} e {b} sono compatibili?",
+        "a": "{a} e {b} hanno un punteggio di compatibilità del {score}% ({rating}). {summary}"
+      },
+      {
+        "q": "Qual è la sfida più grande per {a} e {b}?",
+        "a": "{a} può faticare con {ca}, mentre {b} può faticare con {cb}. Riconoscerlo fin dall'inizio aiuta la relazione."
+      },
+      {
+        "q": "La compatibilità dipende solo dai segni solari?",
+        "a": "No. Il segno lunare, quello di Venere e i temi natali completi aggiungono molte sfumature. La compatibilità dei segni solari è un punto di partenza divertente, non una sentenza."
+      }
     ],
     "elementPairs": {
       "fire-fire": "Due segni di fuoco creano subito calore ed entusiasmo. Entrambi sono appassionati e sicuri di sé, quindi la relazione corre sull'energia, ma nessuno dei due ama fare un passo indietro.",
@@ -226,9 +584,15 @@
       "description": "Chi siamo: AstroCalc, calcolatori di astrologia gratuiti.",
       "h1": "Chi siamo",
       "blocks": [
-        { "p": "AstroCalc offre calcolatori di astrologia gratuiti: segno zodiacale, segno lunare, compatibilità, numerologia e zodiaco cinese. Le posizioni della Luna sono calcolate a partire da dati astronomici di effemeridi." },
-        { "p": "Astrologia e numerologia sono proposte per intrattenimento e riflessione personale. Non sono previsioni scientifiche e nulla su questo sito costituisce un consiglio medico, legale o finanziario." },
-        { "p": "Contatti: rumiantsevanatali@gmail.com. AstroCalc è scritto e curato da Nataliia Rumiantseva." }
+        {
+          "p": "AstroCalc offre calcolatori di astrologia gratuiti: segno zodiacale, segno lunare, compatibilità, numerologia e zodiaco cinese. Le posizioni della Luna sono calcolate a partire da dati astronomici di effemeridi."
+        },
+        {
+          "p": "Astrologia e numerologia sono proposte per intrattenimento e riflessione personale. Non sono previsioni scientifiche e nulla su questo sito costituisce un consiglio medico, legale o finanziario."
+        },
+        {
+          "p": "Contatti: rumiantsevanatali@gmail.com. AstroCalc è scritto e curato da Nataliia Rumiantseva."
+        }
       ]
     },
     "privacy": {
@@ -237,11 +601,21 @@
       "description": "Informativa sulla privacy di AstroCalc.",
       "h1": "Informativa sulla privacy",
       "blocks": [
-        { "p": "Le date e gli orari di nascita che inserisci nei calcolatori vengono elaborati nel tuo browser e non vengono inviati né conservati sui nostri server." },
-        { "h2": "Pubblicità e analisi" },
-        { "p": "Potremmo usare fornitori terzi, tra cui Google, per mostrare annunci e misurare il traffico. Questi fornitori usano i cookie per proporre annunci in base alle tue visite a questo e ad altri siti. Puoi disattivare la pubblicità personalizzata nelle Impostazioni annunci di Google." },
-        { "h2": "Contatti" },
-        { "p": "Domande su questa informativa: rumiantsevanatali@gmail.com" }
+        {
+          "p": "Le date e gli orari di nascita che inserisci nei calcolatori vengono elaborati nel tuo browser e non vengono inviati né conservati sui nostri server."
+        },
+        {
+          "h2": "Pubblicità e analisi"
+        },
+        {
+          "p": "Potremmo usare fornitori terzi, tra cui Google, per mostrare annunci e misurare il traffico. Questi fornitori usano i cookie per proporre annunci in base alle tue visite a questo e ad altri siti. Puoi disattivare la pubblicità personalizzata nelle Impostazioni annunci di Google."
+        },
+        {
+          "h2": "Contatti"
+        },
+        {
+          "p": "Domande su questa informativa: rumiantsevanatali@gmail.com"
+        }
       ]
     }
   },
@@ -376,6 +750,212 @@
       "capricorn": "La Luna in Capricorno è seria, disciplinata e orientata agli obiettivi. È adatta al lavoro, alla struttura, ai piani a lungo termine e all'assunzione di responsabilità. Le emozioni sono tenute sotto controllo, quindi lascia un po' di spazio al riposo e al calore.",
       "aquarius": "La Luna in Acquario è distaccata, originale e socievole. È adatta ai gruppi, agli amici, alla tecnologia e alle idee nuove. Le emozioni possono sembrare lontane, quindi dì chiaramente ciò di cui hai bisogno invece di aspettarti di essere capito al volo.",
       "pisces": "La Luna in Pesci è sognante, empatica e permeabile. È adatta al riposo, alla musica, all'immaginazione e alla riflessione tranquilla. I confini si sfumano facilmente, quindi evita grandi decisioni finanziarie o legali e proteggi la tua energia."
+    }
+  },
+  "planetSign": {
+    "slug": "segni-pianeti",
+    "planets": {
+      "venus": {
+        "slug": "calcolatore-venere",
+        "crumb": "Calcolatore segno di Venere",
+        "title": "Calcolatore del segno di Venere – Scopri il tuo Venere dalla data di nascita",
+        "description": "Calcolatore gratuito del segno di Venere. Inserisci data e ora di nascita per vedere in quale segno zodiacale si trovava Venere quando sei nato, calcolato su dati astronomici.",
+        "h1": "Calcolatore del segno di Venere",
+        "lead": "Venere descrive come ami, ciò che trovi attraente e come dai e ricevi affetto. Inserisci la tua data di nascita per scoprire il suo segno.",
+        "button": "Trova il mio Venere",
+        "resultLabel": "Il tuo segno di Venere",
+        "resultText": "Venere si trovava a {degrees}° {sign} quando sei nato.",
+        "retroYes": "Venere era retrograda alla tua nascita, quindi i suoi temi possono risultare più interiori.",
+        "retroNo": "Venere si muoveva in avanti (diretta) alla tua nascita.",
+        "aboutHeading": "Cosa dice il tuo segno di Venere",
+        "about": "Venere è il pianeta dell'amore, della bellezza, dei valori e del piacere. Il suo segno mostra il tuo stile romantico, ciò che cerchi in un partner e il modo in cui condividi l'affetto. Cambia segno circa ogni quattro settimane, quindi spesso è diverso dal tuo segno solare. Venere non si allontana mai molto dal Sole, il che significa che si trova sempre nel tuo segno solare o in uno dei due segni vicini. Il calcolatore usa la libreria astronomy-engine per trovare la posizione esatta di Venere alla tua nascita. Se non conosci l'ora di nascita, il mezzogiorno va bene per la maggior parte delle date. Venere percorre meno di un grado e mezzo al giorno, quindi il segno cambia solo se sei nato nel giorno in cui ha attraversato un confine.",
+        "signsHeading": "Venere in ogni segno",
+        "signs": {
+          "aries": "Venere in Ariete ama con energia e sincerità. Ti piace la conquista, dici ciò che senti e ti annoiano i giochi lenti. L'attrazione è immediata, quindi ti serve un partner che tenga il passo e non scambi la tua franchezza per aggressività.",
+          "taurus": "Venere in Toro ama con lealtà e attraverso i sensi. Mostri affetto con il contatto, il buon cibo e una presenza costante, e vai al tuo ritmo. La sicurezza conta moltissimo e, quando ti impegni, lo fai per durare.",
+          "gemini": "Venere in Gemelli ama con le parole e la curiosità. La conversazione è il tuo modo di flirtare e un partner divertente e mentalmente vivace ti conquista più in fretta dei grandi gesti. Hai bisogno di varietà per restare interessato.",
+          "cancer": "Venere in Cancro ama con protezione e memoria. Offri cura senza risparmio e vuoi sentirti al sicuro prima di aprirti. La casa, i rituali condivisi e la lealtà emotiva sono il tuo modo di mostrare affetto.",
+          "leo": "Venere in Leone ama con calore e generosità. Ti piacciono il romanticismo, i gesti e sentirti apprezzato, e restituisci lo stesso. L'orgoglio fa parte del pacchetto, quindi rispetto ed elogi contano per te.",
+          "virgo": "Venere in Vergine ama attraverso la cura concreta. Noti ciò di cui il partner ha bisogno e glielo offri in silenzio, e dai valore a onestà, affidabilità e piccole gentilezze quotidiane più che ai drammi. L'autocritica può frenarti.",
+          "libra": "Venere in Bilancia ama con fascino ed equità. Vuoi armonia, bellezza e una vera relazione di coppia, e ti impegni molto per mantenere la pace. La tua sfida è non evitare i conflitti finché diventano più grandi del necessario.",
+          "scorpio": "Venere in Scorpione ama con profondità e intensità. Vuoi totale sincerità e un legame che vada oltre la superficie, e non vivi con leggerezza le relazioni. La fiducia è tutto e la gelosia emerge quando viene scossa.",
+          "sagittarius": "Venere in Sagittario ama con libertà e umorismo. Vuoi un partner che sia anche un compagno di avventure, di scoperte e di discorsi sinceri. L'impegno sembra facile quando lascia spazio per crescere.",
+          "capricorn": "Venere in Capricorno ama con impegno e pazienza. All'inizio sei prudente e mostri amore con affidabilità, fatica e la costruzione di qualcosa insieme. Il calore cresce col tempo ed è profondamente affidabile.",
+          "aquarius": "Venere in Acquario ama con amicizia e indipendenza. Ti attraggono le menti originali che rispettano i tuoi spazi, e l'affetto spesso nasce come amicizia. La distanza emotiva può essere scambiata per freddezza.",
+          "pisces": "Venere in Pesci ama con romanticismo e compassione. Idealizzi facilmente, dai molto e rispondi alla tenerezza e all'immaginazione. I confini sono la tua lezione, quindi scegli partner gentili che non approfittino di te."
+        },
+        "faq": [
+          {
+            "q": "Perché il mio Venere è diverso dal mio segno solare?",
+            "a": "Venere orbita vicino al Sole, quindi non è mai a più di due segni di distanza. Può trovarsi nel tuo segno solare, in quello precedente o in quello successivo."
+          },
+          {
+            "q": "Mi serve l'ora di nascita?",
+            "a": "Di solito no. Venere si muove lentamente, quindi la data basta, a meno che non abbia cambiato segno proprio il giorno del tuo compleanno."
+          }
+        ]
+      },
+      "mars": {
+        "slug": "calcolatore-marte",
+        "crumb": "Calcolatore segno di Marte",
+        "title": "Calcolatore del segno di Marte – Scopri il tuo Marte dalla data di nascita",
+        "description": "Calcolatore gratuito del segno di Marte. Inserisci data e ora di nascita per vedere in quale segno zodiacale si trovava Marte quando sei nato, calcolato su dati astronomici.",
+        "h1": "Calcolatore del segno di Marte",
+        "lead": "Marte descrive la tua spinta, il modo in cui agisci e come gestisci rabbia e desiderio. Inserisci la tua data di nascita per scoprire il suo segno.",
+        "button": "Trova il mio Marte",
+        "resultLabel": "Il tuo segno di Marte",
+        "resultText": "Marte si trovava a {degrees}° {sign} quando sei nato.",
+        "retroYes": "Marte era retrogrado alla tua nascita, quindi i suoi temi possono risultare più interiori.",
+        "retroNo": "Marte si muoveva in avanti (diretto) alla tua nascita.",
+        "aboutHeading": "Cosa dice il tuo segno di Marte",
+        "about": "Marte è il pianeta dell'energia, dell'azione, dell'ambizione e del desiderio. Il suo segno mostra come perseguire gli obiettivi, come combatti e che aspetto ha la tua spinta fisica. Marte resta in un segno in media circa sei settimane, anche se durante i periodi retrogradi può fermarsi molto più a lungo. Il calcolatore usa la libreria astronomy-engine per trovare la posizione esatta di Marte alla tua nascita. Se non conosci l'ora di nascita, il mezzogiorno va bene per la maggior parte delle date, dato che Marte percorre meno di un grado al giorno. Un piccolo numero di persone nasce durante una retrogradazione, quando da Terra Marte sembra muoversi all'indietro, e il calcolatore ti dice se è il tuo caso.",
+        "signsHeading": "Marte in ogni segno",
+        "signs": {
+          "aries": "Marte in Ariete agisce prima e pensa dopo. La tua spinta è diretta, competitiva e veloce, e la rabbia divampa in fretta e passa in fretta. Incanalala nello sport o in progetti con un traguardo chiaro.",
+          "taurus": "Marte in Toro è lento a partire e difficile da fermare. Lavori con costanza, resisti alle pressioni e puoi essere testardo se spinto. La rabbia cresce in silenzio, quindi scarica la tensione con l'attività fisica.",
+          "gemini": "Marte in Gemelli agisce attraverso la parola e il movimento. Porti avanti molte cose insieme, discuti bene e ti agiti quando ti annoi. L'energia si disperde facilmente, quindi scegli poche priorità e portale a termine.",
+          "cancer": "Marte in Cancro agisce in modo indiretto e protettivo. Combatti con più forza per le persone e la casa che ami, e gli stati d'animo guidano la tua energia. Evita l'aggressività passiva dicendo cosa non va.",
+          "leo": "Marte in Leone agisce con sicurezza e stile. Guidi, ti esibisci e vuoi che il tuo impegno venga riconosciuto, e raramente fai le cose a metà. L'orgoglio ferito è il solito innesco della rabbia.",
+          "virgo": "Marte in Vergine agisce con precisione e disciplina. Eccelli nei dettagli, nei procedimenti e nella risoluzione pratica dei problemi, e lavori meglio con un piano. Preoccupazione e critica sono i punti in cui l'energia si disperde.",
+          "libra": "Marte in Bilancia agisce attraverso la cooperazione e il tatto. Preferisci negoziare e fai fatica ad agire da solo o in mezzo al conflitto. L'indecisione ti rallenta, quindi fissa una scadenza per decidere.",
+          "scorpio": "Marte in Scorpione agisce con concentrazione e perseveranza. Persegui gli obiettivi con grande intensità, tieni riservati i tuoi piani e raramente ti arrendi. Il rancore può durare, quindi impara a lasciarlo andare.",
+          "sagittarius": "Marte in Sagittario agisce con audacia e ottimismo. Ti danno energia il movimento, i grandi obiettivi e il confronto sincero, e detesti le restrizioni. Impazienza e promesse eccessive sono i rischi.",
+          "capricorn": "Marte in Capricorno agisce con disciplina e ambizione. Lavori sul lungo periodo, gestisci bene la pressione e sali con costanza. Il prezzo può essere il lavoro eccessivo, quindi programma un vero riposo.",
+          "aquarius": "Marte in Acquario agisce con originalità e distacco. Ti batti per cause e idee più che per il vantaggio personale, e non sopporti che ti dicano cosa fare. La trappola è l'ostinazione sul tuo metodo.",
+          "pisces": "Marte in Pesci agisce per intuito e flusso. Dedichi la tua energia al lavoro creativo e compassionevole e puoi faticare di fronte allo scontro diretto. Senza struttura la spinta può dissolversi, quindi costruisci routine gentili."
+        },
+        "faq": [
+          {
+            "q": "Cosa significa Marte retrogrado in un tema natale?",
+            "a": "Gli astrologi dicono che l'energia retrograda si rivolge all'interno: la spinta è meno aggressiva all'esterno e più strategica. È una tendenza, non un verdetto."
+          },
+          {
+            "q": "Quanto resta Marte in un segno?",
+            "a": "In media circa sei settimane, ma i periodi retrogradi possono prolungare la permanenza a diversi mesi."
+          }
+        ]
+      },
+      "mercury": {
+        "slug": "calcolatore-mercurio",
+        "crumb": "Calcolatore segno di Mercurio",
+        "title": "Calcolatore del segno di Mercurio – Scopri il tuo Mercurio dalla data di nascita",
+        "description": "Calcolatore gratuito del segno di Mercurio. Inserisci data e ora di nascita per vedere in quale segno zodiacale si trovava Mercurio quando sei nato, calcolato su dati astronomici.",
+        "h1": "Calcolatore del segno di Mercurio",
+        "lead": "Mercurio descrive come pensi, impari e comunichi. Inserisci la tua data di nascita per scoprire il suo segno.",
+        "button": "Trova il mio Mercurio",
+        "resultLabel": "Il tuo segno di Mercurio",
+        "resultText": "Mercurio si trovava a {degrees}° {sign} quando sei nato.",
+        "retroYes": "Mercurio era retrogrado alla tua nascita, quindi i suoi temi possono risultare più interiori.",
+        "retroNo": "Mercurio si muoveva in avanti (diretto) alla tua nascita.",
+        "aboutHeading": "Cosa dice il tuo segno di Mercurio",
+        "about": "Mercurio è il pianeta della mente, della parola, dell'apprendimento e dei viaggi. Il suo segno mostra il tuo stile di pensiero e il modo in cui parli e scrivi. Mercurio resta vicino al Sole, quindi si trova sempre nel tuo segno solare o in uno dei due segni accanto, ed è retrogrado circa tre volte l'anno per circa tre settimane. Il calcolatore usa la libreria astronomy-engine per trovare la posizione esatta di Mercurio alla tua nascita e ti dice se Mercurio era retrogrado nella tua data di nascita. Poiché Mercurio è il pianeta più veloce, l'ora esatta di nascita aiuta se sei nato nel giorno in cui ha cambiato segno.",
+        "signsHeading": "Mercurio in ogni segno",
+        "signs": {
+          "aries": "Mercurio in Ariete pensa in fretta e parla in modo diretto. Decidi velocemente, ti piace il confronto e non sopporti le spiegazioni lunghe. Il rischio è parlare prima di ascoltare, quindi fai una pausa prima di inviare.",
+          "taurus": "Mercurio in Toro pensa con lentezza e ponderazione. Preferisci i fatti concreti, ti prendi il tempo per decidere e raramente cambi idea. Il tuo modo di parlare è calmo e pratico.",
+          "gemini": "Mercurio in Gemelli è a casa sua: rapido, curioso e loquace. Impari parlando, leggendo e variando, e puoi cambiare argomento in un attimo. La profondità richiede uno sforzo voluto.",
+          "cancer": "Mercurio in Cancro pensa con sentimento e memoria. Ricordi come ti sei sentito più dei fatti esatti e comunichi meglio con chi ti ispira fiducia. Le parole possono restare caute finché non ti senti al sicuro.",
+          "leo": "Mercurio in Leone parla con calore e teatralità. Sei un narratore e un oratore naturale e pensi in grande. Ascoltare i punti di vista altrui è l'abilità da esercitare.",
+          "virgo": "Mercurio in Vergine è a casa sua: analitico, preciso e attento. Individui gli errori, organizzi bene le informazioni e preferisci un linguaggio chiaro e utile. Iperanalisi e pignoleria sono i lati negativi.",
+          "libra": "Mercurio in Bilancia pensa in equilibrio e parla con tatto. Valuti entrambe le parti, ami collaborare e comunichi con diplomazia. Prendere una decisione definitiva può richiedere più tempo del previsto.",
+          "scorpio": "Mercurio in Scorpione pensa a fondo e indaga. Noti ciò che è nascosto, fai domande incisive e tieni per te le tue opinioni. Può insinuarsi il sospetto, quindi verifica i fatti prima di presumere.",
+          "sagittarius": "Mercurio in Sagittario pensa in grande e parla con franchezza. Ti piacciono la filosofia, i viaggi e le idee ampie, e dici ciò che pensi. Dettagli e tatto sono ciò che devi aggiungere.",
+          "capricorn": "Mercurio in Capricorno pensa in modo pratico e pianifica in anticipo. La tua comunicazione è concisa, strutturata e orientata agli obiettivi. L'umorismo può essere asciutto e la flessibilità richiede esercizio.",
+          "aquarius": "Mercurio in Acquario pensa in modo originale e logico. Ti attraggono i sistemi, la tecnologia e le idee anticonvenzionali, e ti piace discutere per il gusto di farlo. Puoi sembrare distaccato quando in realtà stai solo riflettendo.",
+          "pisces": "Mercurio in Pesci pensa per intuizione e immagini. Assorbi con facilità stati d'animo e idee e ti esprimi in modo poetico. I dettagli pratici possono sfuggirti, quindi usa elenchi e promemoria."
+        },
+        "faq": [
+          {
+            "q": "E se sono nato durante Mercurio retrogrado?",
+            "a": "Gli astrologi lo leggono come uno stile di pensiero più riflessivo e interiore. Non significa problemi di comunicazione per tutta la vita."
+          },
+          {
+            "q": "Perché il mio Mercurio è spesso nello stesso segno del Sole?",
+            "a": "Mercurio non si allontana mai più di circa 28 gradi dal Sole, quindi si trova nel tuo segno solare o in uno adiacente."
+          }
+        ]
+      }
+    },
+    "hubNote": "Altri calcolatori"
+  },
+  "sky": {
+    "slug": "cielo",
+    "retro": {
+      "slug": "retrogradazioni",
+      "title": "Date delle retrogradazioni planetarie {year}: Mercurio, Venere, Marte e altri",
+      "description": "Le date esatte di ogni retrogradazione planetaria nel {year}, da Mercurio a Plutone, con il segno in cui si trova ciascun pianeta all'inizio e alla fine.",
+      "h1": "Date delle retrogradazioni planetarie {year}",
+      "lead": "Quando ogni pianeta sembra muoversi all'indietro nel {year}, con date esatte di inizio e fine in UTC e il segno zodiacale a ogni stazione.",
+      "crumb": "Retrogradazioni {year}",
+      "tableHeading": "Tutte le retrogradazioni del {year}",
+      "line": "{planet}: retrogrado dal {start} in {startSign} fino al {end} in {endSign}.",
+      "lineBefore": "{planet}: già retrogrado all'inizio dell'anno, fino al {end} in {endSign}. È iniziato il {start} in {startSign}.",
+      "lineAfter": "{planet}: retrogrado dal {start} in {startSign}, prosegue nell'anno successivo (termina il {end} in {endSign}).",
+      "whatHeading": "Cosa significa retrogrado",
+      "what": [
+        "Un pianeta è retrogrado quando, visto dalla Terra, sembra percorrere lo zodiaco all'indietro per alcune settimane o mesi. È un effetto ottico: i pianeti non invertono mai la marcia. Accade quando la Terra supera il pianeta, o ne viene superata, lungo la propria orbita, proprio come un'auto più lenta sembra tornare indietro quando la sorpassi.",
+        "Gli astrologi leggono i periodi retrogradi come momenti per rivedere, riprendere in mano e rallentare, più che per iniziare. I pianeti interni contano di più nella vita quotidiana: Mercurio è retrogrado circa tre o quattro volte l'anno per circa tre settimane, Venere ogni diciannove mesi e Marte circa ogni due anni per due o tre mesi. I pianeti esterni passano da quattro a cinque mesi di ogni anno in retrogradazione, quindi per loro è una parte normale del ciclo e non un evento.",
+        "Le date qui riportate sono calcolate da posizioni astronomiche con la libreria astronomy-engine e le stazioni sono individuate con l'approssimazione di un'ora. Il periodo d'ombra prima e dopo una retrogradazione, che alcuni astrologi usano, non è mostrato. Tutti gli orari sono in UTC, quindi vicino alla mezzanotte la data può essere diversa nel tuo fuso."
+      ],
+      "planetsHeading": "Cosa rappresenta la retrogradazione di ogni pianeta",
+      "planets": {
+        "Mercury": "Mercurio retrogrado è il più conosciuto. È legato a comunicazione, viaggi e tecnologia: ricontrolla i messaggi, fai il backup dei file e metti in conto i ritardi. Molte persone ne approfittano per chiudere vecchi progetti invece di avviarne di nuovi.",
+        "Venus": "Venere retrograda porta l'attenzione su amore, denaro e valori. Vecchie relazioni e abitudini di spesa tornano a galla per essere riviste. È un brutto momento per cambiamenti drastici di look e un buon momento per chiederti cosa vuoi davvero.",
+        "Mars": "Marte retrogrado rallenta la spinta e l'azione. L'energia sembra bloccata, la rabbia si rivolge all'interno e i piani si fermano. Premia la pazienza e la strategia, non la forza.",
+        "Jupiter": "Giove retrogrado ti invita a ripensare convinzioni, crescita e opportunità. L'espansione rallenta mentre riconsideri che cosa vuoi davvero far crescere.",
+        "Saturn": "Saturno retrogrado rivede responsabilità, struttura e limiti. È una lunga verifica degli impegni e un momento per sistemare le fondamenta.",
+        "Uranus": "Urano retrogrado porta una riflessione interiore su libertà e cambiamento. I mutamenti improvvisi sembrano meno esterni e più personali.",
+        "Neptune": "Nettuno retrogrado dirada le illusioni. Sogni, ideali e fantasie vengono messi alla prova della realtà, il che può disorientare e chiarire allo stesso tempo.",
+        "Pluto": "Plutone retrogrado lavora in silenzio su potere, controllo e cambiamenti profondi. Gli effetti sono lenti e interiori."
+      }
+    },
+    "eclipse": {
+      "slug": "eclissi",
+      "title": "Eclissi {year}: date, tipi e segni zodiacali",
+      "description": "Tutte le eclissi solari e lunari del {year} con date esatte, tipo (totale, anulare, penombrale) e segno zodiacale in cui cade ciascuna.",
+      "h1": "Eclissi {year}",
+      "lead": "Ogni eclissi solare e lunare del {year}, con l'ora esatta del massimo in UTC, il tipo e il segno zodiacale.",
+      "crumb": "Eclissi {year}",
+      "listHeading": "Date delle eclissi nel {year}",
+      "line": "{date} alle {time} UTC: {kind} in {sign}.",
+      "whatHeading": "Come funzionano le eclissi",
+      "what": [
+        "Un'eclissi solare avviene alla Luna Nuova, quando la Luna passa tra il Sole e la Terra e nasconde in tutto o in parte il Sole. Può essere totale, anulare (resta un anello luminoso) o parziale, ed è visibile solo lungo una stretta fascia sulla Terra. Un'eclissi lunare avviene alla Luna Piena, quando l'ombra della Terra cade sulla Luna. Può essere totale, parziale o penombrale ed è visibile da tutto il lato notturno del pianeta.",
+        "Le eclissi arrivano a stagioni, circa ogni sei mesi, perché l'orbita della Luna è inclinata e incrocia il percorso del Sole solo due volte l'anno. Ogni stagione porta almeno un'eclissi solare e una lunare, e talvolta due solari. Per questo le date qui sotto si concentrano intorno a febbraio e ad agosto.",
+        "In astrologia le eclissi sono lette come versioni più forti della Luna Nuova e della Luna Piena: punti di svolta che chiudono un capitolo e ne aprono un altro nell'area di vita governata dal segno in cui cadono. È un'interpretazione simbolica e tradizionale, proposta per riflettere, non per prevedere.",
+        "Gli orari indicano il momento del massimo dell'eclissi in UTC, calcolato con la libreria astronomy-engine. Le eclissi lunari penombrali sono sottili: la Luna si oscura solo leggermente e molte persone non riescono a vederle senza una fotocamera."
+      ],
+      "names": {
+        "solar": {
+          "Total": "Eclissi solare totale",
+          "Annular": "Eclissi solare anulare",
+          "Partial": "Eclissi solare parziale"
+        },
+        "lunar": {
+          "Total": "Eclissi lunare totale",
+          "Partial": "Eclissi lunare parziale",
+          "Penumbral": "Eclissi lunare penombrale"
+        }
+      },
+      "typesHeading": "I tipi di eclissi spiegati",
+      "typeText": {
+        "solar": {
+          "Total": "Un'eclissi solare totale avviene quando la Luna copre completamente il Sole per alcuni minuti lungo una fascia larga un centinaio di chilometri. Il giorno diventa crepuscolo, la temperatura scende e la corona solare diventa visibile. È il tipo più raro e spettacolare, e un dato luogo sulla Terra ne vede una in media solo ogni 375 anni circa.",
+          "Annular": "Un'eclissi solare anulare avviene quando la Luna è troppo lontana dalla Terra per coprire del tutto il Sole, lasciando un anello luminoso di luce solare attorno al suo bordo, spesso chiamato anello di fuoco. Il cielo resta abbastanza chiaro e non è mai sicuro guardarla senza gli appositi filtri solari.",
+          "Partial": "Un'eclissi solare parziale avviene quando la Luna copre solo una parte del Sole. È visibile su un'area molto più ampia di una totale, ma l'effetto è sottile e per osservarla in sicurezza servono occhiali da eclissi."
+        },
+        "lunar": {
+          "Total": "Un'eclissi lunare totale avviene quando la Luna attraversa interamente la parte più scura dell'ombra della Terra. Assume un profondo rosso rame, un effetto chiamato luna di sangue, e si può osservare a occhio nudo da tutto il lato notturno della Terra.",
+          "Partial": "Un'eclissi lunare parziale avviene quando solo una parte della Luna entra nell'ombra più scura. Sembra che un morso scuro venga staccato dalla Luna mentre il resto rimane luminoso.",
+          "Penumbral": "Un'eclissi lunare penombrale avviene quando la Luna attraversa solo la debole ombra esterna della Terra. L'oscuramento è lieve, quindi molte persone non lo notano senza confrontare delle foto. Gli astrologi segnano comunque queste date come punti di eclissi."
+        }
+      },
+      "tipsHeading": "Come seguire un'eclissi in sicurezza",
+      "tips": [
+        "Non guardare mai un'eclissi solare a occhio nudo, con normali occhiali da sole o con la fotocamera del telefono, se non per i brevi istanti della totalità, quando il Sole è completamente coperto. Usa occhiali da eclissi certificati o un proiettore stenopeico e controlla il percorso dell'eclissi per la tua località, perché la totalità è visibile solo lungo una stretta fascia.",
+        "Le eclissi lunari si possono guardare in sicurezza a occhio nudo. Un binocolo o un piccolo telescopio rendono i colori più ricchi, e una fotocamera su treppiede con una lunga esposizione può catturare la tonalità rossa. Il meteo e l'altezza della Luna sull'orizzonte decidono quanto la vedrai bene.",
+        "Se segui l'astrologia, molte persone considerano le finestre delle eclissi un momento per evitare grandi impegni e riflettere su ciò che sta finendo. È una tradizione, non un fatto, e qui è proposta solo come spunto di riflessione."
+      ]
     }
   }
 }

@@ -1,5 +1,8 @@
 {
-  "site": { "name": "AstroCalc", "tagline": "Kostenlose Astrologie-Rechner" },
+  "site": {
+    "name": "AstroCalc",
+    "tagline": "Kostenlose Astrologie-Rechner"
+  },
   "ui": {
     "home": "Startseite",
     "about": "Über uns",
@@ -30,11 +33,28 @@
     "life-path": "Numerologie",
     "chinese-zodiac": "Chinesisch"
   },
-  "elements": { "fire": "Feuer", "earth": "Erde", "air": "Luft", "water": "Wasser" },
-  "modalities": { "cardinal": "Kardinal", "fixed": "Fix", "mutable": "Veränderlich" },
+  "elements": {
+    "fire": "Feuer",
+    "earth": "Erde",
+    "air": "Luft",
+    "water": "Wasser"
+  },
+  "modalities": {
+    "cardinal": "Kardinal",
+    "fixed": "Fix",
+    "mutable": "Veränderlich"
+  },
   "planets": {
-    "mars": "Mars", "venus": "Venus", "mercury": "Merkur", "moon": "der Mond", "sun": "die Sonne",
-    "jupiter": "Jupiter", "saturn": "Saturn", "uranus": "Uranus", "neptune": "Neptun", "pluto": "Pluto"
+    "mars": "Mars",
+    "venus": "Venus",
+    "mercury": "Merkur",
+    "moon": "der Mond",
+    "sun": "die Sonne",
+    "jupiter": "Jupiter",
+    "saturn": "Saturn",
+    "uranus": "Uranus",
+    "neptune": "Neptun",
+    "pluto": "Pluto"
   },
   "home": {
     "title": "AstroCalc – Kostenlose Astrologie-Rechner: Sternzeichen, Mondzeichen & Partnerschaft",
@@ -63,9 +83,18 @@
       "invalidText": "Dieser Monat hat nicht so viele Tage.",
       "listHeading": "Die 12 Sternzeichen und ihre Daten",
       "faq": [
-        { "q": "Wie finde ich mein Sternzeichen heraus?", "a": "Dein Sternzeichen (Sonnenzeichen) hängt von deinem Geburtsdatum ab. Gib oben Monat und Tag deiner Geburt ein, und der Rechner zeigt dir dein Zeichen, Element und deinen Herrscherplaneten." },
-        { "q": "Was gilt, wenn ich auf der Kuspe geboren bin?", "a": "Wurdest du ein bis zwei Tage vor oder nach einem Zeichenwechsel geboren, entscheiden die genaue Uhrzeit und der Geburtsort über dein Sonnenzeichen. Nutze einen Geburtshoroskop-Rechner mit deiner Geburtszeit, um sicherzugehen." },
-        { "q": "Sind die Sonnenzeichen auf der Südhalbkugel dieselben?", "a": "Ja. Die westliche Astrologie verwendet überall auf der Welt dieselben Daten für die Sternzeichen." }
+        {
+          "q": "Wie finde ich mein Sternzeichen heraus?",
+          "a": "Dein Sternzeichen (Sonnenzeichen) hängt von deinem Geburtsdatum ab. Gib oben Monat und Tag deiner Geburt ein, und der Rechner zeigt dir dein Zeichen, Element und deinen Herrscherplaneten."
+        },
+        {
+          "q": "Was gilt, wenn ich auf der Kuspe geboren bin?",
+          "a": "Wurdest du ein bis zwei Tage vor oder nach einem Zeichenwechsel geboren, entscheiden die genaue Uhrzeit und der Geburtsort über dein Sonnenzeichen. Nutze einen Geburtshoroskop-Rechner mit deiner Geburtszeit, um sicherzugehen."
+        },
+        {
+          "q": "Sind die Sonnenzeichen auf der Südhalbkugel dieselben?",
+          "a": "Ja. Die westliche Astrologie verwendet überall auf der Welt dieselben Daten für die Sternzeichen."
+        }
       ]
     },
     "moon-sign": {
@@ -81,10 +110,22 @@
       "aboutHeading": "Was dein Mondzeichen bedeutet",
       "aboutText": "Während dein Sonnenzeichen deine Kernidentität beschreibt, beschreibt dein Mondzeichen deine innere Welt: wie du Gefühle verarbeitest, was dich tröstet und wie du reagierst, wenn du für niemanden etwas darstellst. Zwei Menschen mit demselben Sonnenzeichen können sehr unterschiedlich empfinden, wenn ihre Mondzeichen verschieden sind.",
       "faq": [
-        { "q": "Was ist ein Mondzeichen?", "a": "Dein Mondzeichen ist das Tierkreiszeichen, in dem der Mond bei deiner Geburt stand. Es wird mit Gefühlen, Instinkten und dem verbunden, was dir Sicherheit gibt." },
-        { "q": "Brauche ich meine genaue Geburtszeit?", "a": "Der Mond wechselt etwa alle zweieinhalb Tage das Zeichen, deshalb reicht oft das Datum. Wurdest du an einem Tag geboren, an dem der Mond das Zeichen wechselte, kommt es auf die Uhrzeit an." },
-        { "q": "Wie genau ist dieser Rechner?", "a": "Er nutzt astronomische Ephemeridenberechnungen der ekliptikalen Länge des Mondes, dieselben Daten wie professionelle Astrologie-Software." },
-        { "q": "Was ist mein UTC-Offset?", "a": "Das ist der Zeitunterschied zwischen deinem Geburtsort und UTC zum damaligen Zeitpunkt. Berlin ist zum Beispiel im Winter UTC+1 und im Sommer UTC+2, New York im Winter UTC−5 und im Sommer UTC−4." }
+        {
+          "q": "Was ist ein Mondzeichen?",
+          "a": "Dein Mondzeichen ist das Tierkreiszeichen, in dem der Mond bei deiner Geburt stand. Es wird mit Gefühlen, Instinkten und dem verbunden, was dir Sicherheit gibt."
+        },
+        {
+          "q": "Brauche ich meine genaue Geburtszeit?",
+          "a": "Der Mond wechselt etwa alle zweieinhalb Tage das Zeichen, deshalb reicht oft das Datum. Wurdest du an einem Tag geboren, an dem der Mond das Zeichen wechselte, kommt es auf die Uhrzeit an."
+        },
+        {
+          "q": "Wie genau ist dieser Rechner?",
+          "a": "Er nutzt astronomische Ephemeridenberechnungen der ekliptikalen Länge des Mondes, dieselben Daten wie professionelle Astrologie-Software."
+        },
+        {
+          "q": "Was ist mein UTC-Offset?",
+          "a": "Das ist der Zeitunterschied zwischen deinem Geburtsort und UTC zum damaligen Zeitpunkt. Berlin ist zum Beispiel im Winter UTC+1 und im Sommer UTC+2, New York im Winter UTC−5 und im Sommer UTC−4."
+        }
       ]
     },
     "compatibility": {
@@ -112,9 +153,18 @@
       "resultLabel": "Deine Lebenszahl ist",
       "meaningsHeading": "Bedeutung der Lebenszahlen",
       "faq": [
-        { "q": "Wie berechnet man die Lebenszahl?", "a": "Reduziere Geburtsjahr, -monat und -tag jeweils auf eine einstellige Zahl, addiere sie und reduziere erneut. Die Zahlen 11, 22 und 33 sind Meisterzahlen und werden nicht weiter reduziert." },
-        { "q": "Was sind Meisterzahlen?", "a": "Den Meisterzahlen 11, 22 und 33 wird ein stärkeres Potenzial, aber auch eine stärkere Herausforderung zugeschrieben als ihren einstelligen Varianten." },
-        { "q": "Ist Numerologie wissenschaftlich belegt?", "a": "Nein. Numerologie ist ein Glaubenssystem für Reflexion und Unterhaltung, keine Vorhersagewissenschaft." }
+        {
+          "q": "Wie berechnet man die Lebenszahl?",
+          "a": "Reduziere Geburtsjahr, -monat und -tag jeweils auf eine einstellige Zahl, addiere sie und reduziere erneut. Die Zahlen 11, 22 und 33 sind Meisterzahlen und werden nicht weiter reduziert."
+        },
+        {
+          "q": "Was sind Meisterzahlen?",
+          "a": "Den Meisterzahlen 11, 22 und 33 wird ein stärkeres Potenzial, aber auch eine stärkere Herausforderung zugeschrieben als ihren einstelligen Varianten."
+        },
+        {
+          "q": "Ist Numerologie wissenschaftlich belegt?",
+          "a": "Nein. Numerologie ist ein Glaubenssystem für Reflexion und Unterhaltung, keine Vorhersagewissenschaft."
+        }
       ]
     },
     "chinese-zodiac": {
@@ -132,42 +182,331 @@
       "animalsHeading": "Die 12 Tiere",
       "animalsText": "Der Tierzyklus wiederholt sich alle 12 Jahre und verbindet sich mit fünf Elementen zu einem 60-Jahres-Zyklus. Das Jahr wechselt zum Mondneujahr, nicht am 1. Januar.",
       "faq": [
-        { "q": "Warum weicht mein chinesisches Tierzeichen von meinem Geburtsjahr ab?", "a": "Das chinesische Jahr beginnt mit dem Mondneujahr, das zwischen Ende Januar und Mitte Februar liegt. Wurdest du davor geboren, ist dein Tier das des Vorjahres." },
-        { "q": "Was ist das Element im chinesischen Horoskop?", "a": "Jedes Jahr hat außerdem eines von fünf Elementen: Holz, Feuer, Erde, Metall, Wasser. Jedes Element dauert zwei Jahre, was einen 60-Jahres-Zyklus ergibt." }
+        {
+          "q": "Warum weicht mein chinesisches Tierzeichen von meinem Geburtsjahr ab?",
+          "a": "Das chinesische Jahr beginnt mit dem Mondneujahr, das zwischen Ende Januar und Mitte Februar liegt. Wurdest du davor geboren, ist dein Tier das des Vorjahres."
+        },
+        {
+          "q": "Was ist das Element im chinesischen Horoskop?",
+          "a": "Jedes Jahr hat außerdem eines von fünf Elementen: Holz, Feuer, Erde, Metall, Wasser. Jedes Element dauert zwei Jahre, was einen 60-Jahres-Zyklus ergibt."
+        }
       ]
     }
   },
   "chinese": {
-    "animals": ["Ratte", "Büffel", "Tiger", "Hase", "Drache", "Schlange", "Pferd", "Ziege", "Affe", "Hahn", "Hund", "Schwein"],
-    "elements": ["Holz", "Feuer", "Erde", "Metall", "Wasser"]
+    "animals": [
+      "Ratte",
+      "Büffel",
+      "Tiger",
+      "Hase",
+      "Drache",
+      "Schlange",
+      "Pferd",
+      "Ziege",
+      "Affe",
+      "Hahn",
+      "Hund",
+      "Schwein"
+    ],
+    "elements": [
+      "Holz",
+      "Feuer",
+      "Erde",
+      "Metall",
+      "Wasser"
+    ]
   },
   "lifePath": {
-    "1": { "title": "Der Anführer", "text": "Unabhängig, zielstrebig und originell. Menschen mit Lebenszahl 1 setzen Dinge in Gang, vertrauen ihrem eigenen Urteil und lernen, Eigenständigkeit und Zusammenarbeit auszubalancieren." },
-    "2": { "title": "Der Friedensstifter", "text": "Sensibel, diplomatisch und auf andere eingestimmt. Lebenszahl 2 blüht in Partnerschaft auf und lernt, für die eigenen Bedürfnisse einzustehen." },
-    "3": { "title": "Der Kommunikator", "text": "Ausdrucksstark, kreativ und gesellig. Lebenszahl 3 bringt Freude und Ideen und lernt, ihre vielen Talente zu bündeln." },
-    "4": { "title": "Der Baumeister", "text": "Praktisch, diszipliniert und verlässlich. Lebenszahl 4 baut dauerhafte Grundlagen und lernt, flexibel zu bleiben." },
-    "5": { "title": "Der Abenteurer", "text": "Freiheitsliebend, neugierig und anpassungsfähig. Lebenszahl 5 sehnt sich nach Abwechslung und lernt, sich zu binden, ohne sich eingesperrt zu fühlen." },
-    "6": { "title": "Der Fürsorgliche", "text": "Fürsorglich, verantwortungsbewusst und gemeinschaftsorientiert. Lebenszahl 6 kümmert sich um andere und lernt, nicht die Lasten aller zu tragen." },
-    "7": { "title": "Der Suchende", "text": "Analytisch, nachdenklich und spirituell. Lebenszahl 7 sucht nach Wahrheit und lernt, zu vertrauen und Verbindungen einzugehen." },
-    "8": { "title": "Das Kraftpaket", "text": "Ehrgeizig, strategisch und ergebnisorientiert. Lebenszahl 8 strebt nach Leistung und lernt, Erfolg mit den eigenen Werten in Einklang zu bringen." },
-    "9": { "title": "Der Menschenfreund", "text": "Mitfühlend, idealistisch und großzügig. Lebenszahl 9 dient einem größeren Ganzen und lernt loszulassen." },
-    "11": { "title": "Der Visionär (Meisterzahl)", "text": "Intuitiv, inspirierend und hochsensibel. Lebenszahl 11 trägt eine starke innere Vision und lernt, sie im Alltag zu erden." },
-    "22": { "title": "Der Meisterbaumeister (Meisterzahl)", "text": "Praktischer Visionär mit dem Potenzial, große Träume Wirklichkeit werden zu lassen, und dem Druck, der damit einhergeht." },
-    "33": { "title": "Der Meisterlehrer (Meisterzahl)", "text": "Selbstlos, heilend und dem Aufbau anderer gewidmet. Lebenszahl 33 lernt, auf sich selbst zu achten, während sie dient." }
+    "1": {
+      "title": "Der Anführer",
+      "text": "Unabhängig, zielstrebig und originell. Menschen mit Lebenszahl 1 setzen Dinge in Gang, vertrauen ihrem eigenen Urteil und lernen, Eigenständigkeit und Zusammenarbeit auszubalancieren."
+    },
+    "2": {
+      "title": "Der Friedensstifter",
+      "text": "Sensibel, diplomatisch und auf andere eingestimmt. Lebenszahl 2 blüht in Partnerschaft auf und lernt, für die eigenen Bedürfnisse einzustehen."
+    },
+    "3": {
+      "title": "Der Kommunikator",
+      "text": "Ausdrucksstark, kreativ und gesellig. Lebenszahl 3 bringt Freude und Ideen und lernt, ihre vielen Talente zu bündeln."
+    },
+    "4": {
+      "title": "Der Baumeister",
+      "text": "Praktisch, diszipliniert und verlässlich. Lebenszahl 4 baut dauerhafte Grundlagen und lernt, flexibel zu bleiben."
+    },
+    "5": {
+      "title": "Der Abenteurer",
+      "text": "Freiheitsliebend, neugierig und anpassungsfähig. Lebenszahl 5 sehnt sich nach Abwechslung und lernt, sich zu binden, ohne sich eingesperrt zu fühlen."
+    },
+    "6": {
+      "title": "Der Fürsorgliche",
+      "text": "Fürsorglich, verantwortungsbewusst und gemeinschaftsorientiert. Lebenszahl 6 kümmert sich um andere und lernt, nicht die Lasten aller zu tragen."
+    },
+    "7": {
+      "title": "Der Suchende",
+      "text": "Analytisch, nachdenklich und spirituell. Lebenszahl 7 sucht nach Wahrheit und lernt, zu vertrauen und Verbindungen einzugehen."
+    },
+    "8": {
+      "title": "Das Kraftpaket",
+      "text": "Ehrgeizig, strategisch und ergebnisorientiert. Lebenszahl 8 strebt nach Leistung und lernt, Erfolg mit den eigenen Werten in Einklang zu bringen."
+    },
+    "9": {
+      "title": "Der Menschenfreund",
+      "text": "Mitfühlend, idealistisch und großzügig. Lebenszahl 9 dient einem größeren Ganzen und lernt loszulassen."
+    },
+    "11": {
+      "title": "Der Visionär (Meisterzahl)",
+      "text": "Intuitiv, inspirierend und hochsensibel. Lebenszahl 11 trägt eine starke innere Vision und lernt, sie im Alltag zu erden."
+    },
+    "22": {
+      "title": "Der Meisterbaumeister (Meisterzahl)",
+      "text": "Praktischer Visionär mit dem Potenzial, große Träume Wirklichkeit werden zu lassen, und dem Druck, der damit einhergeht."
+    },
+    "33": {
+      "title": "Der Meisterlehrer (Meisterzahl)",
+      "text": "Selbstlos, heilend und dem Aufbau anderer gewidmet. Lebenszahl 33 lernt, auf sich selbst zu achten, während sie dient."
+    }
   },
   "signs": {
-    "aries": { "name": "Widder", "slug": "widder", "keywords": ["mutig", "direkt", "energiegeladen"], "strengths": ["Mut", "Initiative", "Ehrlichkeit"], "challenges": ["Ungeduld", "Impulsivität", "ein kurzes Zündholz"], "love": "Der Widder liebt die Jagd und möchte einen Partner, der mithalten kann, ohne ihn zu kontrollieren." },
-    "taurus": { "name": "Stier", "slug": "stier", "keywords": ["beständig", "sinnlich", "treu"], "strengths": ["Verlässlichkeit", "Geduld", "Praxisnähe"], "challenges": ["Sturheit", "Widerstand gegen Veränderung", "Besitzdenken"], "love": "Der Stier zeigt Liebe durch Beständigkeit, Geborgenheit und körperliche Zuneigung." },
-    "gemini": { "name": "Zwillinge", "slug": "zwillinge", "keywords": ["neugierig", "witzig", "anpassungsfähig"], "strengths": ["Kommunikation", "Vielseitigkeit", "Humor"], "challenges": ["Rastlosigkeit", "Unbeständigkeit", "Grübeln"], "love": "Die Zwillinge brauchen zuerst eine geistige Verbindung; Langeweile ist der schnellste Weg, sie zu verlieren." },
-    "cancer": { "name": "Krebs", "slug": "krebs", "keywords": ["fürsorglich", "intuitiv", "beschützend"], "strengths": ["Empathie", "Treue", "emotionale Tiefe"], "challenges": ["Launenhaftigkeit", "Anhänglichkeit", "Festhalten an der Vergangenheit"], "love": "Der Krebs baut in einer Beziehung ein Zuhause auf und muss sich emotional sicher fühlen." },
-    "leo": { "name": "Löwe", "slug": "loewe", "keywords": ["großzügig", "stolz", "herzlich"], "strengths": ["Selbstvertrauen", "Kreativität", "Großherzigkeit"], "challenges": ["Ego", "Bedürfnis nach Aufmerksamkeit", "sturer Stolz"], "love": "Der Löwe liebt laut und wünscht sich einen Partner, der offen Anerkennung zeigt." },
-    "virgo": { "name": "Jungfrau", "slug": "jungfrau", "keywords": ["analytisch", "hilfsbereit", "präzise"], "strengths": ["Liebe zum Detail", "Dienst am anderen", "Disziplin"], "challenges": ["Perfektionismus", "Selbstkritik", "Sorgen"], "love": "Die Jungfrau zeigt Liebe durch hilfreiche Taten und stille Aufmerksamkeit." },
-    "libra": { "name": "Waage", "slug": "waage", "keywords": ["diplomatisch", "charmant", "fair"], "strengths": ["Harmonie", "Geschmack", "soziales Geschick"], "challenges": ["Unentschlossenheit", "Konfliktscheu", "es allen recht machen wollen"], "love": "Die Waage ist im Herzen romantisch und blüht in der Partnerschaft auf." },
-    "scorpio": { "name": "Skorpion", "slug": "skorpion", "keywords": ["intensiv", "verschlossen", "entschlossen"], "strengths": ["Treue", "Wahrnehmung", "Widerstandskraft"], "challenges": ["Eifersucht", "Geheimniskrämerei", "Groll hegen"], "love": "Der Skorpion will Tiefe oder nichts, und Vertrauen muss langsam verdient werden." },
-    "sagittarius": { "name": "Schütze", "slug": "schuetze", "keywords": ["abenteuerlustig", "optimistisch", "offen"], "strengths": ["Begeisterung", "Offenheit", "Blick fürs große Ganze"], "challenges": ["Schonungslosigkeit", "Bindungsangst", "zu viele Versprechen"], "love": "Der Schütze braucht Freiheit und einen Partner, der auch Reisegefährte im Leben ist." },
-    "capricorn": { "name": "Steinbock", "slug": "steinbock", "keywords": ["ehrgeizig", "diszipliniert", "verantwortungsbewusst"], "strengths": ["Ausdauer", "Strategie", "Verlässlichkeit"], "challenges": ["Arbeitssucht", "Pessimismus", "emotionale Zurückhaltung"], "love": "Der Steinbock nimmt Liebe ernst und zeigt Bindung durch langfristiges Handeln." },
-    "aquarius": { "name": "Wassermann", "slug": "wassermann", "keywords": ["originell", "unabhängig", "menschenfreundlich"], "strengths": ["Innovation", "Sachlichkeit", "Treue zu Idealen"], "challenges": ["Distanziertheit", "Rebellion", "emotionale Distanz"], "love": "Der Wassermann wünscht sich Freundschaft und geistige Freiheit innerhalb der Beziehung." },
-    "pisces": { "name": "Fische", "slug": "fische", "keywords": ["verträumt", "mitfühlend", "künstlerisch"], "strengths": ["Fantasie", "Mitgefühl", "Anpassungsfähigkeit"], "challenges": ["Realitätsflucht", "Abgrenzung", "Überempfindlichkeit"], "love": "Die Fische lieben bedingungslos und brauchen einen sanften, aufrichtigen Partner." }
+    "aries": {
+      "name": "Widder",
+      "slug": "widder",
+      "keywords": [
+        "mutig",
+        "direkt",
+        "energiegeladen"
+      ],
+      "strengths": [
+        "Mut",
+        "Initiative",
+        "Ehrlichkeit"
+      ],
+      "challenges": [
+        "Ungeduld",
+        "Impulsivität",
+        "ein kurzes Zündholz"
+      ],
+      "love": "Der Widder liebt die Jagd und möchte einen Partner, der mithalten kann, ohne ihn zu kontrollieren."
+    },
+    "taurus": {
+      "name": "Stier",
+      "slug": "stier",
+      "keywords": [
+        "beständig",
+        "sinnlich",
+        "treu"
+      ],
+      "strengths": [
+        "Verlässlichkeit",
+        "Geduld",
+        "Praxisnähe"
+      ],
+      "challenges": [
+        "Sturheit",
+        "Widerstand gegen Veränderung",
+        "Besitzdenken"
+      ],
+      "love": "Der Stier zeigt Liebe durch Beständigkeit, Geborgenheit und körperliche Zuneigung."
+    },
+    "gemini": {
+      "name": "Zwillinge",
+      "slug": "zwillinge",
+      "keywords": [
+        "neugierig",
+        "witzig",
+        "anpassungsfähig"
+      ],
+      "strengths": [
+        "Kommunikation",
+        "Vielseitigkeit",
+        "Humor"
+      ],
+      "challenges": [
+        "Rastlosigkeit",
+        "Unbeständigkeit",
+        "Grübeln"
+      ],
+      "love": "Die Zwillinge brauchen zuerst eine geistige Verbindung; Langeweile ist der schnellste Weg, sie zu verlieren."
+    },
+    "cancer": {
+      "name": "Krebs",
+      "slug": "krebs",
+      "keywords": [
+        "fürsorglich",
+        "intuitiv",
+        "beschützend"
+      ],
+      "strengths": [
+        "Empathie",
+        "Treue",
+        "emotionale Tiefe"
+      ],
+      "challenges": [
+        "Launenhaftigkeit",
+        "Anhänglichkeit",
+        "Festhalten an der Vergangenheit"
+      ],
+      "love": "Der Krebs baut in einer Beziehung ein Zuhause auf und muss sich emotional sicher fühlen."
+    },
+    "leo": {
+      "name": "Löwe",
+      "slug": "loewe",
+      "keywords": [
+        "großzügig",
+        "stolz",
+        "herzlich"
+      ],
+      "strengths": [
+        "Selbstvertrauen",
+        "Kreativität",
+        "Großherzigkeit"
+      ],
+      "challenges": [
+        "Ego",
+        "Bedürfnis nach Aufmerksamkeit",
+        "sturer Stolz"
+      ],
+      "love": "Der Löwe liebt laut und wünscht sich einen Partner, der offen Anerkennung zeigt."
+    },
+    "virgo": {
+      "name": "Jungfrau",
+      "slug": "jungfrau",
+      "keywords": [
+        "analytisch",
+        "hilfsbereit",
+        "präzise"
+      ],
+      "strengths": [
+        "Liebe zum Detail",
+        "Dienst am anderen",
+        "Disziplin"
+      ],
+      "challenges": [
+        "Perfektionismus",
+        "Selbstkritik",
+        "Sorgen"
+      ],
+      "love": "Die Jungfrau zeigt Liebe durch hilfreiche Taten und stille Aufmerksamkeit."
+    },
+    "libra": {
+      "name": "Waage",
+      "slug": "waage",
+      "keywords": [
+        "diplomatisch",
+        "charmant",
+        "fair"
+      ],
+      "strengths": [
+        "Harmonie",
+        "Geschmack",
+        "soziales Geschick"
+      ],
+      "challenges": [
+        "Unentschlossenheit",
+        "Konfliktscheu",
+        "es allen recht machen wollen"
+      ],
+      "love": "Die Waage ist im Herzen romantisch und blüht in der Partnerschaft auf."
+    },
+    "scorpio": {
+      "name": "Skorpion",
+      "slug": "skorpion",
+      "keywords": [
+        "intensiv",
+        "verschlossen",
+        "entschlossen"
+      ],
+      "strengths": [
+        "Treue",
+        "Wahrnehmung",
+        "Widerstandskraft"
+      ],
+      "challenges": [
+        "Eifersucht",
+        "Geheimniskrämerei",
+        "Groll hegen"
+      ],
+      "love": "Der Skorpion will Tiefe oder nichts, und Vertrauen muss langsam verdient werden."
+    },
+    "sagittarius": {
+      "name": "Schütze",
+      "slug": "schuetze",
+      "keywords": [
+        "abenteuerlustig",
+        "optimistisch",
+        "offen"
+      ],
+      "strengths": [
+        "Begeisterung",
+        "Offenheit",
+        "Blick fürs große Ganze"
+      ],
+      "challenges": [
+        "Schonungslosigkeit",
+        "Bindungsangst",
+        "zu viele Versprechen"
+      ],
+      "love": "Der Schütze braucht Freiheit und einen Partner, der auch Reisegefährte im Leben ist."
+    },
+    "capricorn": {
+      "name": "Steinbock",
+      "slug": "steinbock",
+      "keywords": [
+        "ehrgeizig",
+        "diszipliniert",
+        "verantwortungsbewusst"
+      ],
+      "strengths": [
+        "Ausdauer",
+        "Strategie",
+        "Verlässlichkeit"
+      ],
+      "challenges": [
+        "Arbeitssucht",
+        "Pessimismus",
+        "emotionale Zurückhaltung"
+      ],
+      "love": "Der Steinbock nimmt Liebe ernst und zeigt Bindung durch langfristiges Handeln."
+    },
+    "aquarius": {
+      "name": "Wassermann",
+      "slug": "wassermann",
+      "keywords": [
+        "originell",
+        "unabhängig",
+        "menschenfreundlich"
+      ],
+      "strengths": [
+        "Innovation",
+        "Sachlichkeit",
+        "Treue zu Idealen"
+      ],
+      "challenges": [
+        "Distanziertheit",
+        "Rebellion",
+        "emotionale Distanz"
+      ],
+      "love": "Der Wassermann wünscht sich Freundschaft und geistige Freiheit innerhalb der Beziehung."
+    },
+    "pisces": {
+      "name": "Fische",
+      "slug": "fische",
+      "keywords": [
+        "verträumt",
+        "mitfühlend",
+        "künstlerisch"
+      ],
+      "strengths": [
+        "Fantasie",
+        "Mitgefühl",
+        "Anpassungsfähigkeit"
+      ],
+      "challenges": [
+        "Realitätsflucht",
+        "Abgrenzung",
+        "Überempfindlichkeit"
+      ],
+      "love": "Die Fische lieben bedingungslos und brauchen einen sanften, aufrichtigen Partner."
+    }
   },
   "signPage": {
     "dir": "sternzeichen",
@@ -181,8 +520,18 @@
   },
   "compat": {
     "connector": "und",
-    "ratings": { "excellent": "Hervorragende Kombination", "strong": "Starke Kombination", "good": "Gut mit etwas Mühe", "challenging": "Herausfordernd, aber möglich" },
-    "stats": { "love": "Liebe", "friendship": "Freundschaft", "communication": "Kommunikation", "trust": "Vertrauen" },
+    "ratings": {
+      "excellent": "Hervorragende Kombination",
+      "strong": "Starke Kombination",
+      "good": "Gut mit etwas Mühe",
+      "challenging": "Herausfordernd, aber möglich"
+    },
+    "stats": {
+      "love": "Liebe",
+      "friendship": "Freundschaft",
+      "communication": "Kommunikation",
+      "trust": "Vertrauen"
+    },
     "pairTitle": "{a} und {b} Partnerschaft: Liebe, Freundschaft & Vertrauen",
     "pairDescription": "{a} und {b} passen zu {score}% zusammen. Sieh die Werte für Liebe, Freundschaft, Kommunikation und Vertrauen und was diese Verbindung von {e1} und {e2} bedeutet.",
     "pairH1": "{a} und {b} Partnerschaft",
@@ -194,9 +543,18 @@
     "challengesHeading": "Herausforderungen im Blick",
     "challengesLine": "{name}: {list}.",
     "faq": [
-      { "q": "Passen {a} und {b} zusammen?", "a": "{a} und {b} erreichen einen Verträglichkeitswert von {score}% ({rating}). {summary}" },
-      { "q": "Was ist die größte Herausforderung für {a} und {b}?", "a": "{a} kann mit {ca} kämpfen, während {b} mit {cb} kämpfen kann. Wer das früh erkennt, hilft der Beziehung." },
-      { "q": "Hängt die Verträglichkeit nur von den Sonnenzeichen ab?", "a": "Nein. Mondzeichen, Venuszeichen und die vollständigen Geburtshoroskope bringen viele Nuancen. Die Verträglichkeit der Sonnenzeichen ist ein unterhaltsamer Ausgangspunkt, kein Urteil." }
+      {
+        "q": "Passen {a} und {b} zusammen?",
+        "a": "{a} und {b} erreichen einen Verträglichkeitswert von {score}% ({rating}). {summary}"
+      },
+      {
+        "q": "Was ist die größte Herausforderung für {a} und {b}?",
+        "a": "{a} kann mit {ca} kämpfen, während {b} mit {cb} kämpfen kann. Wer das früh erkennt, hilft der Beziehung."
+      },
+      {
+        "q": "Hängt die Verträglichkeit nur von den Sonnenzeichen ab?",
+        "a": "Nein. Mondzeichen, Venuszeichen und die vollständigen Geburtshoroskope bringen viele Nuancen. Die Verträglichkeit der Sonnenzeichen ist ein unterhaltsamer Ausgangspunkt, kein Urteil."
+      }
     ],
     "elementPairs": {
       "fire-fire": "Zwei Feuerzeichen erzeugen schnell Hitze und Aufregung. Beide sind leidenschaftlich und selbstbewusst, die Beziehung läuft also auf Energie, aber keiner gibt gern nach.",
@@ -226,9 +584,15 @@
       "description": "Über AstroCalc, kostenlose Astrologie-Rechner.",
       "h1": "Über uns",
       "blocks": [
-        { "p": "AstroCalc bietet kostenlose Astrologie-Rechner: Sternzeichen, Mondzeichen, Partnerschaft, Numerologie und chinesisches Horoskop. Die Mondpositionen werden aus astronomischen Ephemeridendaten berechnet." },
-        { "p": "Astrologie und Numerologie werden zur Unterhaltung und Selbstreflexion angeboten. Es sind keine wissenschaftlichen Vorhersagen, und nichts auf dieser Website ist medizinische, rechtliche oder finanzielle Beratung." },
-        { "p": "Kontakt: rumiantsevanatali@gmail.com. AstroCalc wird von Nataliia Rumiantseva geschrieben und betreut." }
+        {
+          "p": "AstroCalc bietet kostenlose Astrologie-Rechner: Sternzeichen, Mondzeichen, Partnerschaft, Numerologie und chinesisches Horoskop. Die Mondpositionen werden aus astronomischen Ephemeridendaten berechnet."
+        },
+        {
+          "p": "Astrologie und Numerologie werden zur Unterhaltung und Selbstreflexion angeboten. Es sind keine wissenschaftlichen Vorhersagen, und nichts auf dieser Website ist medizinische, rechtliche oder finanzielle Beratung."
+        },
+        {
+          "p": "Kontakt: rumiantsevanatali@gmail.com. AstroCalc wird von Nataliia Rumiantseva geschrieben und betreut."
+        }
       ]
     },
     "privacy": {
@@ -237,11 +601,21 @@
       "description": "Datenschutzerklärung von AstroCalc.",
       "h1": "Datenschutzerklärung",
       "blocks": [
-        { "p": "Geburtsdaten und Geburtszeiten, die du in die Rechner eingibst, werden in deinem Browser verarbeitet und weder an unsere Server gesendet noch dort gespeichert." },
-        { "h2": "Werbung und Analyse" },
-        { "p": "Wir können Drittanbieter, darunter Google, nutzen, um Anzeigen zu schalten und den Datenverkehr zu messen. Diese Anbieter verwenden Cookies, um Anzeigen auf Basis deiner Besuche dieser und anderer Websites auszuliefern. Personalisierte Werbung kannst du in den Google-Anzeigeneinstellungen deaktivieren." },
-        { "h2": "Kontakt" },
-        { "p": "Fragen zu dieser Erklärung: rumiantsevanatali@gmail.com" }
+        {
+          "p": "Geburtsdaten und Geburtszeiten, die du in die Rechner eingibst, werden in deinem Browser verarbeitet und weder an unsere Server gesendet noch dort gespeichert."
+        },
+        {
+          "h2": "Werbung und Analyse"
+        },
+        {
+          "p": "Wir können Drittanbieter, darunter Google, nutzen, um Anzeigen zu schalten und den Datenverkehr zu messen. Diese Anbieter verwenden Cookies, um Anzeigen auf Basis deiner Besuche dieser und anderer Websites auszuliefern. Personalisierte Werbung kannst du in den Google-Anzeigeneinstellungen deaktivieren."
+        },
+        {
+          "h2": "Kontakt"
+        },
+        {
+          "p": "Fragen zu dieser Erklärung: rumiantsevanatali@gmail.com"
+        }
       ]
     }
   },
@@ -299,5 +673,289 @@
     "communityTitle": "Tägliche astrologische Einblicke",
     "communityDesc": "Erhalte wöchentliche Transit-Analysen und persönliche Synastrien in unserer Community.",
     "communityBtn": "Der Community beitreten"
+  },
+  "moonCal": {
+    "slug": "mondkalender",
+    "crumb": "Mondkalender",
+    "kinds": {
+      "new": "Neumond",
+      "firstQuarter": "Zunehmender Halbmond",
+      "full": "Vollmond",
+      "lastQuarter": "Abnehmender Halbmond"
+    },
+    "phases": {
+      "new": "Neumond",
+      "waxingCrescent": "Zunehmende Sichel",
+      "firstQuarter": "Zunehmender Halbmond",
+      "waxingGibbous": "Zunehmender Mond",
+      "full": "Vollmond",
+      "waningGibbous": "Abnehmender Mond",
+      "lastQuarter": "Abnehmender Halbmond",
+      "waningCrescent": "Abnehmende Sichel"
+    },
+    "hub": {
+      "title": "Mondkalender {year}: Mondzeichen, Neumond und Vollmond nach Monat",
+      "description": "Mondkalender {year} mit Mondzeichen und Mondphase für jeden Tag sowie den genauen Terminen von Neumond und Vollmond. Berechnet aus astronomischen Daten.",
+      "h1": "Mondkalender {year}",
+      "lead": "Finde das Tierkreiszeichen und die Phase des Mondes für jeden Tag des Jahres {year}, mit genauen Neumond- und Vollmondterminen, berechnet aus astronomischen Daten.",
+      "todayLabel": "Der Mond gerade jetzt",
+      "todayText": "Heute steht der Mond {sign}, etwa {lit} % beleuchtet, in der Phase {phase}.",
+      "monthsHeading": "Wähle einen Monat",
+      "yearHeading": "Neumonde und Vollmonde {year}",
+      "yearLine": "{kind}: {date} um {time} UTC, {sign}",
+      "howHeading": "So nutzt du diesen Kalender",
+      "how": [
+        "Jede Monatsseite listet das Mondzeichen für jeden Tag auf, die genaue Minute, in der der Mond von einem Zeichen ins nächste wechselt, und das Datum von Neumond, zunehmendem Halbmond, Vollmond und abnehmendem Halbmond. Die Zahlen stammen aus derselben quelloffenen Astronomie-Bibliothek, die auch den Mondzeichen-Rechner antreibt. Die Zeichenwechsel entsprechen also der echten Position des Mondes im tropischen Tierkreis und nicht einer gerundeten Tabelle.",
+        "Der Mond durchwandert alle zwölf Zeichen in etwa siebenundzwanzigeinhalb Tagen, also verbringt er rund zweieinhalb Tage in jedem. Astrologen lesen das Zeichen als emotionale Grundstimmung des Tages: Ein Mond im Stier fühlt sich eher langsam und sinnlich an, ein Mond in den Zwillingen unruhig und gesprächig, ein Mond im Skorpion intensiv und verschlossen. Die Phase zeigt dir, wo du im Zyklus stehst, vom ruhigen Beginn beim Neumond über den Höhepunkt beim Vollmond bis zum Loslassen danach.",
+        "Alle Zeiten auf diesen Seiten sind in koordinierter Weltzeit (UTC) angegeben. Wenn du in Deutschland lebst, addiere im Winter eine Stunde und im Sommer zwei Stunden. Ein Zeichenwechsel, der spätabends nach UTC stattfindet, kann bei dir schon auf den nächsten Kalendertag fallen. Prüfe den Zeitunterschied also, bevor du dich nach einem genauen Zeitpunkt richtest.",
+        "Betrachte den Kalender als Werkzeug zur Selbstreflexion und nicht als Vorhersage. Viele Menschen nutzen den Mondrhythmus, um kleine Rituale zu planen, etwa Absichten beim Neumond zu setzen oder den Monat beim Vollmond Revue passieren zu lassen, und das ist völlig in Ordnung. Astrologie wird hier zur Unterhaltung und Selbstreflexion angeboten. Nichts auf dieser Seite ersetzt medizinische, rechtliche oder finanzielle Beratung."
+      ]
+    },
+    "month": {
+      "title": "Mondkalender {month} {year}: Mondzeichen, Phasen und Termine",
+      "description": "Mondzeichen und Mondphase für jeden Tag im {month} {year}, genaue Zeiten der Zeichenwechsel und die Termine von Neumond, zunehmendem Halbmond, Vollmond und abnehmendem Halbmond.",
+      "h1": "Mondkalender für {month} {year}",
+      "lead": "Das Tierkreiszeichen und die Phase des Mondes für jeden Tag im {month} {year}, mit genauen Zeichenwechseln und Mondphasen-Terminen in UTC.",
+      "introHeading": "{month} {year} im Überblick",
+      "intro": "Im {month} {year} beginnt der Mond {startSign}. Im Laufe des Monats wechselt er {n}-mal das Zeichen und besucht alle zwölf Zeichen, der erste Wechsel findet am {firstDate} statt. Der Monat hat {phaseCount} Hauptphasen, die unten mit ihren genauen Zeiten aufgelistet sind. Alle Zeiten sind in UTC.",
+      "intro2": "Die Tabelle Tag für Tag zeigt das Zeichen, in dem der Mond um 12 Uhr UTC steht, seine Phase und den beleuchteten Anteil der Scheibe. Da der Mond etwa 13 Grad pro Tag zurücklegt, ist das Zeichen zur Mittagszeit eine gute Zusammenfassung des Tages. Die Liste der Zeichenwechsel unten nennt dir aber die genaue Minute, falls du sie brauchst.",
+      "phasesHeading": "Mondphasen im {month} {year}",
+      "phaseLine": "{kind}: {date} um {time} UTC, der Mond steht {sign}.",
+      "ingressHeading": "Wann der Mond im {month} das Zeichen wechselt",
+      "ingressLine": "{date} um {time} UTC: Der Mond tritt ein in {sign}.",
+      "tableHeading": "Mondzeichen und Phase Tag für Tag",
+      "cols": {
+        "day": "Tag",
+        "sign": "Mondzeichen",
+        "phase": "Phase",
+        "lit": "Beleuchtet"
+      },
+      "signsHeading": "Was jedes Mondzeichen bringt",
+      "signsIntro": "Im {month} besucht der Mond jedes Zeichen. Hier findest du die traditionelle Deutung jedes Zeichens, mit der du die Tage planen kannst, an denen er dort steht.",
+      "signLine": "Mond {sign}, von {from} bis {to}.",
+      "prev": "← {month} {year}",
+      "next": "{month} {year} →",
+      "allMonths": "Alle Monate {year}"
+    },
+    "signs": {
+      "aries": "Der Mond im Widder ist schnell, direkt und ungeduldig. Gefühle kommen rasch und gehen rasch wieder, deshalb passt dieser Tag zum Anfangen, zum Sport und zu ehrlichen Gesprächen, aber nicht zu langen Verhandlungen. Achte auf scharfe Worte, die in Eile fallen.",
+      "taurus": "Der Mond im Stier ist ruhig, körperlich und am Komfort orientiert. Er begünstigt gutes Essen, einen Spaziergang, Geldangelegenheiten, die du langsam erledigst, und alles, was Geduld braucht. Jetzt bleiben Menschen gern bei ihrer Meinung, also dränge nicht auf einen schnellen Meinungswechsel.",
+      "gemini": "Der Mond in den Zwillingen ist neugierig, gesprächig und zerstreut. Er eignet sich gut für Nachrichten, kurze Reisen, Lernen und neue Begegnungen, aber schlecht für tiefe Stille. Die Stimmung schwankt leicht, schreib dir deshalb Dinge auf.",
+      "cancer": "Der Mond im Krebs ist zu Hause, was Gefühle stärker und die Erinnerung schärfer macht. Er passt zu Familie, Kochen, Fürsorge für andere und Zeit an einem vertrauten Ort. Die Empfindsamkeit ist hoch, also geh mit Kritik behutsam um.",
+      "leo": "Der Mond im Löwen ist warm, stolz und großzügig. Er passt zu kreativer Arbeit, Auftritten, Spiel und allem, was du mit Herz und Publikum im Blick tust. Der Stolz ist leicht verletzt, deshalb bringt Lob mehr als Rat.",
+      "virgo": "Der Mond in der Jungfrau ist praktisch, ordentlich und analytisch. Er passt zu Planung, Aufräumen, Gesundheitsroutinen und dem Beheben kleiner Probleme. Die Gefahr liegt im Grübeln und in harter Selbstkritik, also bleib bei realistischen Ansprüchen.",
+      "libra": "Der Mond in der Waage sucht Ausgleich, Schönheit und Gesellschaft. Er passt zu Partnerschaften, Diplomatie, Kunst und Entscheidungen, bei denen du beide Seiten abwägen musst. Die Falle ist die Unentschlossenheit, also setze dir eine Frist für die Wahl.",
+      "scorpio": "Der Mond im Skorpion ist intensiv, verschlossen und scharfsichtig. Er passt zu Recherche, ehrlichen Gesprächen über Schwieriges und dazu, endlich zu erledigen, was du vermieden hast. Eifersucht und Geheimniskrämerei können auftauchen, also sprich Gefühle aus, statt andere auf die Probe zu stellen.",
+      "sagittarius": "Der Mond im Schützen ist rastlos, optimistisch und hungrig nach Sinn. Er passt zu Reisen, Studium, Sport und Planung im großen Rahmen. Versprechen kommen leicht über die Lippen, prüfe also die Einzelheiten, bevor du dich festlegst.",
+      "capricorn": "Der Mond im Steinbock ist ernst, diszipliniert und zielorientiert. Er passt zu Arbeit, Struktur, langfristigen Plänen und dazu, Verantwortung zu übernehmen. Gefühle werden im Zaum gehalten, also lass ein wenig Raum für Ruhe und Wärme.",
+      "aquarius": "Der Mond im Wassermann ist distanziert, eigenständig und gesellig. Er passt zu Gruppen, Freunden, Technik und frischen Ideen. Emotionen können fern wirken, also sag klar, was du brauchst, statt zu erwarten, dass andere es erraten.",
+      "pisces": "Der Mond in den Fischen ist verträumt, einfühlsam und durchlässig. Er passt zu Ruhe, Musik, Fantasie und stiller Besinnung. Grenzen verschwimmen leicht, also meide große finanzielle oder rechtliche Entscheidungen und schütze deine Energie."
+    }
+  },
+  "planetSign": {
+    "slug": "planetenzeichen",
+    "planets": {
+      "venus": {
+        "slug": "venus-zeichen-rechner",
+        "crumb": "Venus-Zeichen-Rechner",
+        "title": "Venus-Zeichen-Rechner – Finde dein Venuszeichen nach Geburtsdatum",
+        "description": "Kostenloser Venus-Zeichen-Rechner. Gib Geburtsdatum und Uhrzeit ein und sieh, in welchem Tierkreiszeichen die Venus bei deiner Geburt stand, berechnet aus astronomischen Daten.",
+        "h1": "Venus-Zeichen-Rechner",
+        "lead": "Die Venus beschreibt, wie du liebst, was du anziehend findest und wie du Zuneigung gibst und annimmst. Gib dein Geburtsdatum ein und sieh ihr Zeichen.",
+        "button": "Mein Venuszeichen finden",
+        "resultLabel": "Dein Venuszeichen",
+        "resultText": "Die Venus stand bei deiner Geburt bei {degrees}° {sign}.",
+        "retroYes": "Die Venus war bei deiner Geburt rückläufig, ihre Themen fühlen sich deshalb vielleicht eher nach innen gerichtet an.",
+        "retroNo": "Die Venus bewegte sich bei deiner Geburt vorwärts (rechtläufig).",
+        "aboutHeading": "Was dein Venuszeichen aussagt",
+        "about": "Die Venus ist der Planet der Liebe, der Schönheit, der Werte und des Genusses. Ihr Zeichen zeigt deinen romantischen Stil, was du dir von einem Partner wünschst und wie du Zuneigung teilst. Sie wechselt etwa alle vier Wochen das Zeichen und unterscheidet sich deshalb oft von deinem Sonnenzeichen. Die Venus entfernt sich nie weit von der Sonne, sie steht also immer in deinem Sonnenzeichen oder in einem der beiden Nachbarzeichen. Der Rechner nutzt die Bibliothek astronomy-engine, um die genaue Position der Venus bei deiner Geburt zu bestimmen. Wenn du deine Geburtszeit nicht kennst, genügt bei den meisten Daten der Mittag. Die Venus legt weniger als eineinhalb Grad pro Tag zurück, das Zeichen ändert sich also nur, wenn du an dem Tag geboren wurdest, an dem sie eine Zeichengrenze überschritt.",
+        "signsHeading": "Die Venus in jedem Zeichen",
+        "signs": {
+          "aries": "Die Venus im Widder liebt mit Energie und Ehrlichkeit. Du magst die Jagd, sagst, was du fühlst, und langweilst dich bei langsamen Spielchen. Die Anziehung ist sofort da, du brauchst also einen Partner, der mithält und deine Direktheit nicht für Aggression hält.",
+          "taurus": "Die Venus im Stier liebt mit Treue und allen Sinnen. Du zeigst Fürsorge durch Berührung, gutes Essen und beständige Nähe und gehst in deinem eigenen Tempo. Sicherheit ist dir sehr wichtig, und wenn du dich bindest, soll es halten.",
+          "gemini": "Die Venus in den Zwillingen liebt mit Worten und Neugier. Gespräche sind deine Art zu flirten, und ein Partner, der witzig und geistig lebendig ist, gewinnt dich schneller als große Gesten. Du brauchst Abwechslung, um interessiert zu bleiben.",
+          "cancer": "Die Venus im Krebs liebt mit Schutz und Erinnerung. Du gibst Fürsorge großzügig und willst dich sicher fühlen, bevor du dich öffnest. Zuhause, gemeinsame Rituale und emotionale Treue sind deine Art, Zuneigung zu zeigen.",
+          "leo": "Die Venus im Löwen liebt mit Wärme und Großzügigkeit. Du genießt Romantik, Gesten und Anerkennung und gibst genauso viel zurück. Stolz gehört dazu, deshalb sind Respekt und Lob dir wichtig.",
+          "virgo": "Die Venus in der Jungfrau liebt durch nützliche Fürsorge. Du bemerkst, was dein Partner braucht, und sorgst leise dafür, und du schätzt Ehrlichkeit, Verlässlichkeit und kleine tägliche Freundlichkeiten mehr als Drama. Selbstkritik kann dich ausbremsen.",
+          "libra": "Die Venus in der Waage liebt mit Charme und Fairness. Du willst Harmonie, Schönheit und eine echte Partnerschaft und tust viel für den Frieden. Deine Herausforderung ist, Konflikte nicht so lange zu meiden, bis sie größer sind als nötig.",
+          "scorpio": "Die Venus im Skorpion liebt mit Tiefe und Intensität. Du willst völlige Ehrlichkeit und eine Bindung, die unter die Oberfläche geht, und Unverbindliches fällt dir schwer. Vertrauen ist alles, und Eifersucht zeigt sich, wenn es erschüttert wird.",
+          "sagittarius": "Die Venus im Schützen liebt mit Freiheit und Humor. Du willst einen Partner, der zugleich Gefährte für Abenteuer, Lernen und offene Gespräche ist. Verbindlichkeit fällt leicht, wenn sie Raum zum Wachsen lässt.",
+          "capricorn": "Die Venus im Steinbock liebt mit Verbindlichkeit und Geduld. Anfangs bist du vorsichtig und zeigst Liebe durch Verlässlichkeit, Einsatz und den gemeinsamen Aufbau von etwas. Die Wärme wächst mit der Zeit und ist zutiefst verlässlich.",
+          "aquarius": "Die Venus im Wassermann liebt mit Freundschaft und Unabhängigkeit. Dich ziehen eigenständige Köpfe an, die deinen Freiraum respektieren, und Zuneigung beginnt oft als Freundschaft. Emotionale Distanz wird leicht mit Kühle verwechselt.",
+          "pisces": "Die Venus in den Fischen liebt mit Romantik und Mitgefühl. Du idealisierst leicht, gibst viel und reagierst auf Zärtlichkeit und Fantasie. Grenzen sind deine Lektion, such dir also Partner, die freundlich sind, ohne dich auszunutzen."
+        },
+        "faq": [
+          {
+            "q": "Warum unterscheidet sich mein Venuszeichen von meinem Sonnenzeichen?",
+            "a": "Die Venus kreist nahe der Sonne und ist nie mehr als zwei Zeichen von ihr entfernt. Sie kann in deinem Sonnenzeichen, im Zeichen davor oder im Zeichen danach stehen."
+          },
+          {
+            "q": "Brauche ich meine Geburtszeit?",
+            "a": "Meist nicht. Die Venus bewegt sich langsam, das Datum reicht also aus, außer sie hat an deinem Geburtstag das Zeichen gewechselt."
+          }
+        ]
+      },
+      "mars": {
+        "slug": "mars-zeichen-rechner",
+        "crumb": "Mars-Zeichen-Rechner",
+        "title": "Mars-Zeichen-Rechner – Finde dein Marszeichen nach Geburtsdatum",
+        "description": "Kostenloser Mars-Zeichen-Rechner. Gib Geburtsdatum und Uhrzeit ein und sieh, in welchem Tierkreiszeichen der Mars bei deiner Geburt stand, berechnet aus astronomischen Daten.",
+        "h1": "Mars-Zeichen-Rechner",
+        "lead": "Der Mars beschreibt deinen Antrieb, deine Art zu handeln und wie du mit Wut und Verlangen umgehst. Gib dein Geburtsdatum ein und sieh sein Zeichen.",
+        "button": "Mein Marszeichen finden",
+        "resultLabel": "Dein Marszeichen",
+        "resultText": "Der Mars stand bei deiner Geburt bei {degrees}° {sign}.",
+        "retroYes": "Der Mars war bei deiner Geburt rückläufig, seine Themen fühlen sich deshalb vielleicht eher nach innen gerichtet an.",
+        "retroNo": "Der Mars bewegte sich bei deiner Geburt vorwärts (rechtläufig).",
+        "aboutHeading": "Was dein Marszeichen aussagt",
+        "about": "Der Mars ist der Planet der Energie, des Handelns, des Ehrgeizes und des Verlangens. Sein Zeichen zeigt, wie du Ziele verfolgst, wie du dich streitest und wie dein körperlicher Antrieb aussieht. Der Mars bleibt im Durchschnitt etwa sechs Wochen in einem Zeichen, in rückläufigen Phasen aber auch deutlich länger. Der Rechner nutzt die Bibliothek astronomy-engine, um die genaue Position des Mars bei deiner Geburt zu bestimmen. Wenn du deine Geburtszeit nicht kennst, genügt bei den meisten Daten der Mittag, da der Mars weniger als ein Grad pro Tag zurücklegt. Einige wenige Menschen werden während einer Rückläufigkeit geboren, wenn der Mars von der Erde aus gesehen rückwärts zu laufen scheint, und der Rechner sagt dir, ob das auf dich zutrifft.",
+        "signsHeading": "Der Mars in jedem Zeichen",
+        "signs": {
+          "aries": "Der Mars im Widder handelt zuerst und denkt später. Dein Antrieb ist direkt, kämpferisch und schnell, und Wut flammt rasch auf und vergeht rasch. Leite sie in Sport oder Projekte mit einer klaren Ziellinie.",
+          "taurus": "Der Mars im Stier kommt langsam in Gang und ist schwer zu stoppen. Du arbeitest stetig, widerstehst Druck und kannst stur sein, wenn man dich drängt. Wut baut sich leise auf, löse die Spannung also durch Bewegung.",
+          "gemini": "Der Mars in den Zwillingen handelt durch Reden und Bewegung. Du jonglierst viele Aufgaben, diskutierst gut und wirst unruhig, wenn dir langweilig ist. Energie zerstreut sich leicht, such dir also wenige Prioritäten und bring sie zu Ende.",
+          "cancer": "Der Mars im Krebs handelt indirekt und beschützend. Du kämpfst am härtesten für die Menschen und das Zuhause, die du liebst, und Stimmungen steuern deine Energie. Vermeide passive Aggression, indem du sagst, was nicht stimmt.",
+          "leo": "Der Mars im Löwen handelt mit Selbstvertrauen und Flair. Du führst, trittst auf und willst, dass dein Einsatz gesehen wird, und machst selten etwas halbherzig. Verletzter Stolz ist der übliche Auslöser für Wut.",
+          "virgo": "Der Mars in der Jungfrau handelt mit Präzision und Disziplin. Du bist stark bei Details, Abläufen und praktischer Problemlösung und arbeitest am besten mit einem Plan. Sorgen und Kritik sind die Stellen, an denen Energie verloren geht.",
+          "libra": "Der Mars in der Waage handelt durch Zusammenarbeit und Taktgefühl. Du verhandelst lieber, und allein oder im Konflikt zu handeln fällt dir schwer. Unentschlossenheit bremst dich, setze dir also eine Frist für Entscheidungen.",
+          "scorpio": "Der Mars im Skorpion handelt mit Fokus und Beharrlichkeit. Du verfolgst Ziele mit großer Intensität, hältst deine Pläne privat und gibst selten auf. Groll kann lange anhalten, lerne also, ihn loszulassen.",
+          "sagittarius": "Der Mars im Schützen handelt mutig und optimistisch. Bewegung, große Ziele und ehrliche Debatten beflügeln dich, und Einschränkungen hasst du. Ungeduld und zu große Versprechen sind die Risiken.",
+          "capricorn": "Der Mars im Steinbock handelt mit Disziplin und Ehrgeiz. Du arbeitest auf das lange Spiel hin, kommst gut mit Druck zurecht und steigst stetig auf. Der Preis kann Überarbeitung sein, plane also echte Erholung ein.",
+          "aquarius": "Der Mars im Wassermann handelt mit Eigenständigkeit und Distanz. Du kämpfst mehr für Anliegen und Ideen als für persönlichen Gewinn und wehrst dich dagegen, Anweisungen zu bekommen. Sturheit bei der eigenen Methode ist die Falle.",
+          "pisces": "Der Mars in den Fischen handelt aus Intuition und im Fluss. Du gibst deine Energie in kreative und mitfühlende Arbeit und tust dich mit direkter Konfrontation schwer. Ohne Struktur kann sich der Antrieb auflösen, baue also sanfte Routinen auf."
+        },
+        "faq": [
+          {
+            "q": "Was bedeutet ein rückläufiger Mars im Geburtshoroskop?",
+            "a": "Astrologen sagen, rückläufige Energie wendet sich nach innen: Der Antrieb ist weniger nach außen aggressiv und eher strategisch. Das ist eine Tendenz und kein Urteil."
+          },
+          {
+            "q": "Wie lange bleibt der Mars in einem Zeichen?",
+            "a": "Im Durchschnitt etwa sechs Wochen, in rückläufigen Phasen kann sich der Aufenthalt aber auf mehrere Monate verlängern."
+          }
+        ]
+      },
+      "mercury": {
+        "slug": "merkur-zeichen-rechner",
+        "crumb": "Merkur-Zeichen-Rechner",
+        "title": "Merkur-Zeichen-Rechner – Finde dein Merkurzeichen nach Geburtsdatum",
+        "description": "Kostenloser Merkur-Zeichen-Rechner. Gib Geburtsdatum und Uhrzeit ein und sieh, in welchem Tierkreiszeichen der Merkur bei deiner Geburt stand, berechnet aus astronomischen Daten.",
+        "h1": "Merkur-Zeichen-Rechner",
+        "lead": "Der Merkur beschreibt, wie du denkst, lernst und kommunizierst. Gib dein Geburtsdatum ein und sieh sein Zeichen.",
+        "button": "Mein Merkurzeichen finden",
+        "resultLabel": "Dein Merkurzeichen",
+        "resultText": "Der Merkur stand bei deiner Geburt bei {degrees}° {sign}.",
+        "retroYes": "Der Merkur war bei deiner Geburt rückläufig, seine Themen fühlen sich deshalb vielleicht eher nach innen gerichtet an.",
+        "retroNo": "Der Merkur bewegte sich bei deiner Geburt vorwärts (rechtläufig).",
+        "aboutHeading": "Was dein Merkurzeichen aussagt",
+        "about": "Der Merkur ist der Planet des Verstandes, der Sprache, des Lernens und des Reisens. Sein Zeichen zeigt deinen Denkstil und die Art, wie du sprichst und schreibst. Der Merkur bleibt nahe der Sonne, er steht also immer in deinem Sonnenzeichen oder in einem der beiden Nachbarzeichen, und er ist etwa dreimal im Jahr für rund drei Wochen rückläufig. Der Rechner nutzt die Bibliothek astronomy-engine, um die genaue Position des Merkur bei deiner Geburt zu bestimmen, und sagt dir, ob der Merkur an deinem Geburtsdatum rückläufig war. Da der Merkur der schnellste Planet ist, hilft eine genaue Geburtszeit, falls du an dem Tag geboren wurdest, an dem er das Zeichen wechselte.",
+        "signsHeading": "Der Merkur in jedem Zeichen",
+        "signs": {
+          "aries": "Der Merkur im Widder denkt schnell und spricht direkt. Du entscheidest rasch, magst Debatten und hasst lange Erklärungen. Das Risiko ist, zu sprechen, bevor du zuhörst, also halte kurz inne, bevor du etwas abschickst.",
+          "taurus": "Der Merkur im Stier denkt langsam und bedächtig. Du bevorzugst konkrete Fakten, nimmst dir Zeit für Entscheidungen und änderst selten deine Meinung. Deine Sprache ist ruhig und praktisch.",
+          "gemini": "Der Merkur in den Zwillingen ist zu Hause: schnell, neugierig und gesprächig. Du lernst durch Gespräche, Lesen und Abwechslung und wechselst das Thema im Handumdrehen. Tiefe braucht bewusste Anstrengung.",
+          "cancer": "Der Merkur im Krebs denkt mit Gefühl und Erinnerung. Du erinnerst dich eher daran, wie sich etwas anfühlte, als an genaue Fakten, und kommunizierst am besten mit Menschen, denen du vertraust. Worte können zurückhaltend bleiben, bis du dich sicher fühlst.",
+          "leo": "Der Merkur im Löwen spricht mit Wärme und Dramatik. Du bist ein geborener Geschichtenerzähler und Präsentator und denkst groß. Anderen Ansichten zuzuhören ist die Fähigkeit, die du üben solltest.",
+          "virgo": "Der Merkur in der Jungfrau ist zu Hause: analytisch, präzise und aufmerksam. Du entdeckst Fehler, ordnest Informationen gut und bevorzugst klare, nützliche Sprache. Übermäßiges Analysieren und Kleinlichkeit sind die Schattenseiten.",
+          "libra": "Der Merkur in der Waage denkt in Ausgewogenheit und spricht mit Taktgefühl. Du wägst beide Seiten ab, arbeitest gern zusammen und kommunizierst diplomatisch. Eine endgültige Entscheidung kann länger dauern, als du erwartest.",
+          "scorpio": "Der Merkur im Skorpion denkt tief und forscht nach. Du bemerkst, was verborgen ist, stellst bohrende Fragen und behältst deine Gedanken für dich. Misstrauen kann sich einschleichen, prüfe also Fakten, bevor du etwas annimmst.",
+          "sagittarius": "Der Merkur im Schützen denkt groß und spricht offen. Du magst Philosophie, Reisen und weite Ideen und sagst, was du denkst. Details und Taktgefühl sind das, was du ergänzen solltest.",
+          "capricorn": "Der Merkur im Steinbock denkt praktisch und plant voraus. Deine Kommunikation ist knapp, strukturiert und zielorientiert. Dein Humor kann trocken sein, und Flexibilität will geübt werden.",
+          "aquarius": "Der Merkur im Wassermann denkt eigenständig und logisch. Dich ziehen Systeme, Technik und unkonventionelle Ideen an, und du diskutierst gern um der Debatte willen. Du wirkst vielleicht distanziert, wenn du nur nachdenkst.",
+          "pisces": "Der Merkur in den Fischen denkt aus Intuition und in Bildern. Du nimmst Stimmungen und Ideen leicht auf und drückst dich poetisch aus. Praktische Einzelheiten können untergehen, nutze also Listen und Erinnerungen."
+        },
+        "faq": [
+          {
+            "q": "Was ist, wenn ich während eines rückläufigen Merkur geboren wurde?",
+            "a": "Astrologen deuten das als einen nachdenklicheren, nach innen gewandten Denkstil. Es bedeutet nicht, dass du ein Leben lang Kommunikationsprobleme hast."
+          },
+          {
+            "q": "Warum ist mein Merkurzeichen oft dasselbe wie mein Sonnenzeichen?",
+            "a": "Der Merkur entfernt sich nie weiter als etwa 28 Grad von der Sonne, er steht also in deinem Sonnenzeichen oder in einem benachbarten."
+          }
+        ]
+      }
+    },
+    "hubNote": "Weitere Rechner"
+  },
+  "sky": {
+    "slug": "himmel",
+    "retro": {
+      "slug": "ruecklaeufigkeit",
+      "title": "Rückläufige Planeten {year}: Termine für Merkur, Venus, Mars und mehr",
+      "description": "Genaue Termine aller Planetenrückläufigkeiten {year}, von Merkur bis Pluto, mit dem Zeichen, in dem der jeweilige Planet beginnt und endet.",
+      "h1": "Rückläufige Planeten {year}: Termine",
+      "lead": "Wann sich jeder Planet {year} rückwärts zu bewegen scheint, mit genauen Anfangs- und Enddaten in UTC und dem Tierkreiszeichen an jedem Stillstandspunkt.",
+      "crumb": "Rückläufigkeit {year}",
+      "tableHeading": "Alle Rückläufigkeiten {year}",
+      "line": "{planet}: rückläufig ab {start} in {startSign} bis {end} in {endSign}.",
+      "lineBefore": "{planet}: schon zu Jahresbeginn rückläufig, bis {end} in {endSign}. Die Rückläufigkeit begann am {start} in {startSign}.",
+      "lineAfter": "{planet}: rückläufig ab {start} in {startSign}, bis ins nächste Jahr hinein (sie endet am {end} in {endSign}).",
+      "whatHeading": "Was Rückläufigkeit bedeutet",
+      "what": [
+        "Ein Planet ist rückläufig, wenn er von der Erde aus gesehen für einige Wochen oder Monate rückwärts durch den Tierkreis zu wandern scheint. Das ist ein optischer Effekt: Planeten kehren nie wirklich um. Er entsteht, wenn die Erde den Planeten auf seiner Bahn überholt oder von ihm überholt wird, so wie ein langsameres Auto zurückzufallen scheint, wenn du daran vorbeifährst.",
+        "Astrologen deuten Rückläufigkeiten als Zeiten, um zu überprüfen, noch einmal anzusehen und langsamer zu werden, statt Neues zu beginnen. Die inneren Planeten sind im Alltag am wichtigsten: Der Merkur ist drei- bis viermal im Jahr für etwa drei Wochen rückläufig, die Venus alle neunzehn Monate und der Mars etwa alle zwei Jahre für zwei bis drei Monate. Die äußeren Planeten sind jedes Jahr vier bis fünf Monate rückläufig, es ist also ein normaler Teil ihres Zyklus und kein besonderes Ereignis.",
+        "Die Termine hier sind aus astronomischen Positionen mit der Bibliothek astronomy-engine berechnet, und die Stillstandspunkte sind auf die Stunde genau bestimmt. Die Schattenphase vor und nach einer Rückläufigkeit, die manche Astrologen verwenden, wird nicht angezeigt. Alle Zeiten sind in UTC, nahe Mitternacht kann das Datum bei dir also abweichen."
+      ],
+      "planetsHeading": "Wofür die Rückläufigkeit jedes Planeten steht",
+      "planets": {
+        "Mercury": "Der rückläufige Merkur ist die bekannteste Rückläufigkeit. Er wird mit Kommunikation, Reisen und Technik verbunden: Prüfe Nachrichten doppelt, sichere Dateien und rechne mit Verzögerungen. Viele nutzen die Zeit, um alte Projekte abzuschließen, statt neue zu beginnen.",
+        "Venus": "Die rückläufige Venus lenkt die Aufmerksamkeit auf Liebe, Geld und Werte. Alte Beziehungen und Ausgabegewohnheiten tauchen zur Überprüfung wieder auf. Es ist eine schlechte Zeit für dramatische Veränderungen am Aussehen und eine gute, um zu fragen, was du wirklich willst.",
+        "Mars": "Der rückläufige Mars bremst Antrieb und Handeln. Die Energie fühlt sich blockiert an, Wut richtet sich nach innen und Pläne stocken. Er belohnt Geduld und Strategie statt Gewalt.",
+        "Jupiter": "Der rückläufige Jupiter fordert dich auf, Überzeugungen, Wachstum und Chancen zu überdenken. Die Ausdehnung verlangsamt sich, während du neu bewertest, was du wirklich wachsen lassen willst.",
+        "Saturn": "Der rückläufige Saturn befasst sich erneut mit Verantwortung, Struktur und Grenzen. Es ist eine lange Überprüfung deiner Verpflichtungen und eine Zeit, Fundamente zu festigen.",
+        "Uranus": "Der rückläufige Uranus bringt innere Besinnung auf Freiheit und Wandel. Plötzliche Veränderungen fühlen sich weniger äußerlich und eher persönlich an.",
+        "Neptune": "Der rückläufige Neptun lichtet Illusionen. Träume, Ideale und Fantasien werden an der Wirklichkeit geprüft, was verwirrend und klärend zugleich sein kann.",
+        "Pluto": "Der rückläufige Pluto wirkt leise an Macht, Kontrolle und tiefgreifender Veränderung. Die Wirkungen sind langsam und innerlich."
+      }
+    },
+    "eclipse": {
+      "slug": "finsternisse",
+      "title": "Finsternisse {year}: Termine, Arten und Tierkreiszeichen",
+      "description": "Alle Sonnen- und Mondfinsternisse {year} mit genauen Terminen, Art (total, ringförmig, Halbschatten) und dem Tierkreiszeichen, in dem jede stattfindet.",
+      "h1": "Finsternisse {year}",
+      "lead": "Jede Sonnen- und Mondfinsternis {year} mit dem genauen Zeitpunkt der größten Verfinsterung in UTC, ihrer Art und ihrem Tierkreiszeichen.",
+      "crumb": "Finsternisse {year}",
+      "listHeading": "Finsternistermine {year}",
+      "line": "{date} um {time} UTC: {kind} {sign}.",
+      "whatHeading": "Wie Finsternisse entstehen",
+      "what": [
+        "Eine Sonnenfinsternis findet bei Neumond statt, wenn der Mond zwischen Sonne und Erde tritt und die Sonne ganz oder teilweise verdeckt. Sie kann total, ringförmig (ein heller Ring bleibt sichtbar) oder partiell sein und ist nur entlang eines schmalen Streifens auf der Erde zu sehen. Eine Mondfinsternis findet bei Vollmond statt, wenn der Schatten der Erde auf den Mond fällt. Sie kann total, partiell oder eine Halbschattenfinsternis sein und ist von der gesamten Nachtseite des Planeten aus zu sehen.",
+        "Finsternisse treten etwa alle sechs Monate in Saisons auf, weil die Mondbahn geneigt ist und die Bahn der Sonne nur zweimal im Jahr kreuzt. Jede Saison bringt mindestens eine Sonnen- und eine Mondfinsternis, manchmal auch zwei Sonnenfinsternisse. Deshalb häufen sich die Termine unten um Februar und August.",
+        "In der Astrologie werden Finsternisse als verstärkte Versionen von Neumond und Vollmond gedeutet: als Wendepunkte, die ein Kapitel schließen und ein neues öffnen, und zwar in dem Lebensbereich, den das Zeichen regiert, in dem sie stattfinden. Das ist symbolisch und traditionell und wird zur Reflexion angeboten, nicht als Vorhersage.",
+        "Die Zeiten geben den Moment der größten Verfinsterung in UTC an, berechnet mit der Bibliothek astronomy-engine. Halbschatten-Mondfinsternisse sind unauffällig: Der Mond dunkelt nur leicht ab, und viele Menschen können sie ohne Kamera nicht sehen."
+      ],
+      "names": {
+        "solar": {
+          "Total": "Totale Sonnenfinsternis",
+          "Annular": "Ringförmige Sonnenfinsternis",
+          "Partial": "Partielle Sonnenfinsternis"
+        },
+        "lunar": {
+          "Total": "Totale Mondfinsternis",
+          "Partial": "Partielle Mondfinsternis",
+          "Penumbral": "Halbschatten-Mondfinsternis"
+        }
+      },
+      "typesHeading": "Die Finsternisarten erklärt",
+      "typeText": {
+        "solar": {
+          "Total": "Bei einer totalen Sonnenfinsternis bedeckt der Mond die Sonne für einige Minuten vollständig, entlang eines etwa hundert Kilometer breiten Streifens. Der Tag wird zur Dämmerung, die Temperatur sinkt und die Korona der Sonne wird sichtbar. Es ist die seltenste und eindrucksvollste Art, und an einem bestimmten Ort der Erde ist im Durchschnitt nur etwa alle 375 Jahre eine zu sehen.",
+          "Annular": "Bei einer ringförmigen Sonnenfinsternis ist der Mond zu weit von der Erde entfernt, um die Sonne vollständig zu bedecken, und lässt einen hellen Ring aus Sonnenlicht an seinem Rand übrig, oft Feuerring genannt. Der Himmel bleibt recht hell, und ohne geeignete Sonnenfilter ist es nie sicher, hineinzuschauen.",
+          "Partial": "Bei einer partiellen Sonnenfinsternis bedeckt der Mond nur einen Teil der Sonne. Sie ist in einem viel größeren Gebiet sichtbar als eine totale Finsternis, aber der Effekt ist unauffällig, und du brauchst eine Sonnenfinsternisbrille, um sie sicher zu beobachten."
+        },
+        "lunar": {
+          "Total": "Bei einer totalen Mondfinsternis wandert der Mond vollständig durch den dunkelsten Teil des Erdschattens. Er färbt sich tief kupferrot, ein Effekt, der Blutmond genannt wird, und ist mit bloßem Auge von der gesamten Nachtseite der Erde aus zu sehen.",
+          "Partial": "Bei einer partiellen Mondfinsternis tritt nur ein Teil des Mondes in den dunkelsten Schatten ein. Es sieht aus, als würde ein dunkler Bissen aus dem Mond genommen, während der Rest hell bleibt.",
+          "Penumbral": "Bei einer Halbschatten-Mondfinsternis zieht der Mond nur durch den schwachen äußeren Schatten der Erde. Die Abdunklung ist gering, sodass viele Menschen sie ohne den Vergleich von Fotos nicht bemerken. Astrologen markieren diese Termine trotzdem als Finsternispunkte."
+        }
+      },
+      "tipsHeading": "So beobachtest du eine Finsternis sicher",
+      "tips": [
+        "Schau eine Sonnenfinsternis niemals mit bloßem Auge, mit gewöhnlicher Sonnenbrille oder durch eine Handykamera an, außer in den kurzen Momenten der Totalität, wenn die Sonne vollständig verdeckt ist. Nutze zertifizierte Finsternisbrillen oder einen Lochkamera-Projektor und prüfe den Verlauf der Finsternis für deinen Standort, denn die Totalität ist nur entlang eines schmalen Streifens sichtbar.",
+        "Mondfinsternisse kannst du gefahrlos mit bloßem Auge beobachten. Ein Fernglas oder ein kleines Teleskop machen die Farben satter, und eine Kamera auf einem Stativ mit langer Belichtung kann den roten Farbton festhalten. Wetter und die Höhe des Mondes über deinem Horizont entscheiden, wie gut du ihn siehst.",
+        "Wenn du dich für Astrologie interessierst: Viele Menschen betrachten die Finsternisfenster als Zeit, große Verpflichtungen zu vermeiden und darüber nachzudenken, was zu Ende geht. Das ist eine Tradition und keine Tatsache und wird hier nur zur Reflexion angeboten."
+      ]
+    }
   }
 }

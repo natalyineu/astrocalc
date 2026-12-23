@@ -1,5 +1,8 @@
 {
-  "site": { "name": "AstroCalc", "tagline": "Ücretsiz astroloji hesaplayıcıları" },
+  "site": {
+    "name": "AstroCalc",
+    "tagline": "Ücretsiz astroloji hesaplayıcıları"
+  },
   "ui": {
     "home": "Ana sayfa",
     "about": "Hakkında",
@@ -30,11 +33,28 @@
     "life-path": "Numeroloji",
     "chinese-zodiac": "Çin"
   },
-  "elements": { "fire": "Ateş", "earth": "Toprak", "air": "Hava", "water": "Su" },
-  "modalities": { "cardinal": "Öncü", "fixed": "Sabit", "mutable": "Değişken" },
+  "elements": {
+    "fire": "Ateş",
+    "earth": "Toprak",
+    "air": "Hava",
+    "water": "Su"
+  },
+  "modalities": {
+    "cardinal": "Öncü",
+    "fixed": "Sabit",
+    "mutable": "Değişken"
+  },
   "planets": {
-    "mars": "Mars", "venus": "Venüs", "mercury": "Merkür", "moon": "Ay", "sun": "Güneş",
-    "jupiter": "Jüpiter", "saturn": "Satürn", "uranus": "Uranüs", "neptune": "Neptün", "pluto": "Plüton"
+    "mars": "Mars",
+    "venus": "Venüs",
+    "mercury": "Merkür",
+    "moon": "Ay",
+    "sun": "Güneş",
+    "jupiter": "Jüpiter",
+    "saturn": "Satürn",
+    "uranus": "Uranüs",
+    "neptune": "Neptün",
+    "pluto": "Plüton"
   },
   "home": {
     "title": "AstroCalc – Ücretsiz Astroloji Hesaplayıcıları: Burç, Ay Burcu ve Uyum",
@@ -63,9 +83,18 @@
       "invalidText": "Bu ayda o kadar gün yok.",
       "listHeading": "12 burç ve tarihleri",
       "faq": [
-        { "q": "Burcumu nasıl bulurum?", "a": "Burcun (güneş burcun) doğduğun tarihe bağlıdır. Yukarıya doğum ayını ve gününü gir, hesaplayıcı burcunu, elementini ve yönetici gezegenini göstersin." },
-        { "q": "Geçiş gününde doğduysam ne olur?", "a": "Bir burç değişiminin bir iki gün yakınında doğduysan, güneş burcunu doğum saatin ve yerin belirler. Emin olmak için doğum saatinle bir doğum haritası hesaplayıcısı kullan." },
-        { "q": "Güney yarımkürede burç tarihleri aynı mı?", "a": "Evet. Batı astrolojisi burç tarihlerini dünyanın her yerinde aynı şekilde kullanır." }
+        {
+          "q": "Burcumu nasıl bulurum?",
+          "a": "Burcun (güneş burcun) doğduğun tarihe bağlıdır. Yukarıya doğum ayını ve gününü gir, hesaplayıcı burcunu, elementini ve yönetici gezegenini göstersin."
+        },
+        {
+          "q": "Geçiş gününde doğduysam ne olur?",
+          "a": "Bir burç değişiminin bir iki gün yakınında doğduysan, güneş burcunu doğum saatin ve yerin belirler. Emin olmak için doğum saatinle bir doğum haritası hesaplayıcısı kullan."
+        },
+        {
+          "q": "Güney yarımkürede burç tarihleri aynı mı?",
+          "a": "Evet. Batı astrolojisi burç tarihlerini dünyanın her yerinde aynı şekilde kullanır."
+        }
       ]
     },
     "moon-sign": {
@@ -81,10 +110,22 @@
       "aboutHeading": "Ay burcun ne anlama gelir",
       "aboutText": "Güneş burcun temel kimliğini anlatırken, ay burcun iç dünyanı anlatır: duygularını nasıl işlediğini, seni neyin rahatlattığını ve kimseye gösteriş yapmadığın anlarda nasıl tepki verdiğini. Güneş burcu aynı olan iki kişi, ay burçları farklıysa çok farklı hissedebilir.",
       "faq": [
-        { "q": "Ay burcu nedir?", "a": "Ay burcun, doğduğun anda Ay'ın bulunduğu burçtur. Duygularla, içgüdülerle ve kendini güvende hissettiren şeylerle ilişkilendirilir." },
-        { "q": "Tam doğum saatime ihtiyacım var mı?", "a": "Ay yaklaşık iki buçuk günde bir burç değiştirir, bu yüzden çoğu zaman tarih yeterlidir. Ay'ın burç değiştirdiği bir günde doğduysan saat önemlidir." },
-        { "q": "Bu hesaplayıcı ne kadar doğru?", "a": "Ay'ın ekliptik boylamını astronomik efemeris hesaplarıyla bulur. Profesyonel astroloji yazılımlarının kullandığı veriyle aynıdır." },
-        { "q": "UTC farkım nedir?", "a": "Doğum yerinin o andaki saatiyle UTC arasındaki farktır. Örneğin New York kışın UTC−5, yazın UTC−4; Londra kışın UTC+0, yazın UTC+1 saatindedir." }
+        {
+          "q": "Ay burcu nedir?",
+          "a": "Ay burcun, doğduğun anda Ay'ın bulunduğu burçtur. Duygularla, içgüdülerle ve kendini güvende hissettiren şeylerle ilişkilendirilir."
+        },
+        {
+          "q": "Tam doğum saatime ihtiyacım var mı?",
+          "a": "Ay yaklaşık iki buçuk günde bir burç değiştirir, bu yüzden çoğu zaman tarih yeterlidir. Ay'ın burç değiştirdiği bir günde doğduysan saat önemlidir."
+        },
+        {
+          "q": "Bu hesaplayıcı ne kadar doğru?",
+          "a": "Ay'ın ekliptik boylamını astronomik efemeris hesaplarıyla bulur. Profesyonel astroloji yazılımlarının kullandığı veriyle aynıdır."
+        },
+        {
+          "q": "UTC farkım nedir?",
+          "a": "Doğum yerinin o andaki saatiyle UTC arasındaki farktır. Örneğin New York kışın UTC−5, yazın UTC−4; Londra kışın UTC+0, yazın UTC+1 saatindedir."
+        }
       ]
     },
     "compatibility": {
@@ -112,9 +153,18 @@
       "resultLabel": "Senin yaşam yolu sayın",
       "meaningsHeading": "Yaşam yolu sayılarının anlamları",
       "faq": [
-        { "q": "Yaşam yolu sayısı nasıl hesaplanır?", "a": "Doğum yılını, ayını ve gününü ayrı ayrı tek haneye indir, üçünü topla ve yine tek haneye indir. 11, 22 ve 33 usta sayılardır ve daha fazla indirgenmez." },
-        { "q": "Usta sayılar nedir?", "a": "11, 22 ve 33 usta sayıları, tek haneli karşılıklarından daha güçlü bir potansiyel ve daha büyük bir sınav taşıdığı kabul edilen sayılardır." },
-        { "q": "Numeroloji bilimsel olarak kanıtlanmış mı?", "a": "Hayır. Numeroloji, kendini tanıma ve eğlence için kullanılan bir inanç sistemidir, kehanet bilimi değildir." }
+        {
+          "q": "Yaşam yolu sayısı nasıl hesaplanır?",
+          "a": "Doğum yılını, ayını ve gününü ayrı ayrı tek haneye indir, üçünü topla ve yine tek haneye indir. 11, 22 ve 33 usta sayılardır ve daha fazla indirgenmez."
+        },
+        {
+          "q": "Usta sayılar nedir?",
+          "a": "11, 22 ve 33 usta sayıları, tek haneli karşılıklarından daha güçlü bir potansiyel ve daha büyük bir sınav taşıdığı kabul edilen sayılardır."
+        },
+        {
+          "q": "Numeroloji bilimsel olarak kanıtlanmış mı?",
+          "a": "Hayır. Numeroloji, kendini tanıma ve eğlence için kullanılan bir inanç sistemidir, kehanet bilimi değildir."
+        }
       ]
     },
     "chinese-zodiac": {
@@ -132,42 +182,331 @@
       "animalsHeading": "12 hayvan",
       "animalsText": "Hayvan döngüsü her 12 yılda bir tekrarlanır ve beş elementle birleşerek 60 yıllık bir döngü oluşturur. Yıl 1 Ocak'ta değil, Ay Yeni Yılı'nda değişir.",
       "faq": [
-        { "q": "Çin burcu hayvanım neden doğum yılımdan farklı çıkıyor?", "a": "Çin burcu yılı, Ocak sonu ile Şubat ortası arasında denk gelen Ay Yeni Yılı'nda başlar. Ondan önce doğduysan hayvanın bir önceki yılın hayvanıdır." },
-        { "q": "Çin burcu elementi nedir?", "a": "Her yıl ayrıca beş elementten birine sahiptir: Ağaç, Ateş, Toprak, Metal, Su. Her element iki yıl sürer ve böylece 60 yıllık bir döngü oluşur." }
+        {
+          "q": "Çin burcu hayvanım neden doğum yılımdan farklı çıkıyor?",
+          "a": "Çin burcu yılı, Ocak sonu ile Şubat ortası arasında denk gelen Ay Yeni Yılı'nda başlar. Ondan önce doğduysan hayvanın bir önceki yılın hayvanıdır."
+        },
+        {
+          "q": "Çin burcu elementi nedir?",
+          "a": "Her yıl ayrıca beş elementten birine sahiptir: Ağaç, Ateş, Toprak, Metal, Su. Her element iki yıl sürer ve böylece 60 yıllık bir döngü oluşur."
+        }
       ]
     }
   },
   "chinese": {
-    "animals": ["Fare", "Öküz", "Kaplan", "Tavşan", "Ejderha", "Yılan", "At", "Keçi", "Maymun", "Horoz", "Köpek", "Domuz"],
-    "elements": ["Ağaç", "Ateş", "Toprak", "Metal", "Su"]
+    "animals": [
+      "Fare",
+      "Öküz",
+      "Kaplan",
+      "Tavşan",
+      "Ejderha",
+      "Yılan",
+      "At",
+      "Keçi",
+      "Maymun",
+      "Horoz",
+      "Köpek",
+      "Domuz"
+    ],
+    "elements": [
+      "Ağaç",
+      "Ateş",
+      "Toprak",
+      "Metal",
+      "Su"
+    ]
   },
   "lifePath": {
-    "1": { "title": "Lider", "text": "Bağımsız, kararlı ve özgün. 1 numaralı yaşam yolundakiler işleri başlatır, kendi yargısına güvenir ve öz güveni iş birliğiyle dengelemeyi öğrenir." },
-    "2": { "title": "Barış Yapıcı", "text": "Duyarlı, diplomatik ve başkalarının ihtiyaçlarına açık. 2 numaralı yaşam yolu ilişkilerde parlar ve kendi ihtiyaçlarını dile getirmeyi öğrenir." },
-    "3": { "title": "İletişimci", "text": "İfade gücü yüksek, yaratıcı ve sosyal. 3 numaralı yaşam yolu neşe ve fikir getirir, birçok yeteneğine odaklanmayı öğrenir." },
-    "4": { "title": "Kurucu", "text": "Pratik, disiplinli ve güvenilir. 4 numaralı yaşam yolu kalıcı temeller kurar ve esnek kalmayı öğrenir." },
-    "5": { "title": "Maceracı", "text": "Özgürlüğüne düşkün, meraklı ve uyumlu. 5 numaralı yaşam yolu çeşitliliği sever, kafese kapatılmış hissetmeden bağlılığı öğrenir." },
-    "6": { "title": "Şefkatli Bakıcı", "text": "İlgili, sorumluluk sahibi ve topluluğa değer veren. 6 numaralı yaşam yolu başkalarına bakar ve herkesin yükünü taşımamayı öğrenir." },
-    "7": { "title": "Arayıcı", "text": "Analitik, içe dönük ve ruhani. 7 numaralı yaşam yolu gerçeği arar, güvenmeyi ve bağ kurmayı öğrenir." },
-    "8": { "title": "Güç Merkezi", "text": "Hırslı, stratejik ve sonuç odaklı. 8 numaralı yaşam yolu başarıya yönelir ve başarıyı değerlerle dengelemeyi öğrenir." },
-    "9": { "title": "İnsanseverlik", "text": "Şefkatli, idealist ve cömert. 9 numaralı yaşam yolu daha büyük bir amaca hizmet eder ve bırakmayı öğrenir." },
-    "11": { "title": "Vizyoner (usta sayı)", "text": "Sezgisel, ilham verici ve son derece duyarlı. 11 numaralı yaşam yolu güçlü bir iç vizyon taşır ve onu günlük hayata yerleştirmeyi öğrenir." },
-    "22": { "title": "Usta Kurucu (usta sayı)", "text": "Büyük hayalleri gerçeğe dönüştürme potansiyeli olan pratik bir vizyoner; bununla birlikte gelen baskıyı da taşır." },
-    "33": { "title": "Usta Öğretmen (usta sayı)", "text": "Özverili, iyileştirici ve başkalarını yükseltmeye adanmış. 33 numaralı yaşam yolu hizmet ederken kendine de bakmayı öğrenir." }
+    "1": {
+      "title": "Lider",
+      "text": "Bağımsız, kararlı ve özgün. 1 numaralı yaşam yolundakiler işleri başlatır, kendi yargısına güvenir ve öz güveni iş birliğiyle dengelemeyi öğrenir."
+    },
+    "2": {
+      "title": "Barış Yapıcı",
+      "text": "Duyarlı, diplomatik ve başkalarının ihtiyaçlarına açık. 2 numaralı yaşam yolu ilişkilerde parlar ve kendi ihtiyaçlarını dile getirmeyi öğrenir."
+    },
+    "3": {
+      "title": "İletişimci",
+      "text": "İfade gücü yüksek, yaratıcı ve sosyal. 3 numaralı yaşam yolu neşe ve fikir getirir, birçok yeteneğine odaklanmayı öğrenir."
+    },
+    "4": {
+      "title": "Kurucu",
+      "text": "Pratik, disiplinli ve güvenilir. 4 numaralı yaşam yolu kalıcı temeller kurar ve esnek kalmayı öğrenir."
+    },
+    "5": {
+      "title": "Maceracı",
+      "text": "Özgürlüğüne düşkün, meraklı ve uyumlu. 5 numaralı yaşam yolu çeşitliliği sever, kafese kapatılmış hissetmeden bağlılığı öğrenir."
+    },
+    "6": {
+      "title": "Şefkatli Bakıcı",
+      "text": "İlgili, sorumluluk sahibi ve topluluğa değer veren. 6 numaralı yaşam yolu başkalarına bakar ve herkesin yükünü taşımamayı öğrenir."
+    },
+    "7": {
+      "title": "Arayıcı",
+      "text": "Analitik, içe dönük ve ruhani. 7 numaralı yaşam yolu gerçeği arar, güvenmeyi ve bağ kurmayı öğrenir."
+    },
+    "8": {
+      "title": "Güç Merkezi",
+      "text": "Hırslı, stratejik ve sonuç odaklı. 8 numaralı yaşam yolu başarıya yönelir ve başarıyı değerlerle dengelemeyi öğrenir."
+    },
+    "9": {
+      "title": "İnsanseverlik",
+      "text": "Şefkatli, idealist ve cömert. 9 numaralı yaşam yolu daha büyük bir amaca hizmet eder ve bırakmayı öğrenir."
+    },
+    "11": {
+      "title": "Vizyoner (usta sayı)",
+      "text": "Sezgisel, ilham verici ve son derece duyarlı. 11 numaralı yaşam yolu güçlü bir iç vizyon taşır ve onu günlük hayata yerleştirmeyi öğrenir."
+    },
+    "22": {
+      "title": "Usta Kurucu (usta sayı)",
+      "text": "Büyük hayalleri gerçeğe dönüştürme potansiyeli olan pratik bir vizyoner; bununla birlikte gelen baskıyı da taşır."
+    },
+    "33": {
+      "title": "Usta Öğretmen (usta sayı)",
+      "text": "Özverili, iyileştirici ve başkalarını yükseltmeye adanmış. 33 numaralı yaşam yolu hizmet ederken kendine de bakmayı öğrenir."
+    }
   },
   "signs": {
-    "aries": { "name": "Koç", "slug": "koc", "keywords": ["cesur", "doğrudan", "enerjik"], "strengths": ["cesaret", "inisiyatif", "dürüstlük"], "challenges": ["sabırsızlık", "düşünmeden davranma", "çabuk öfkelenme"], "love": "Koç burcu kovalamacayı sever ve kontrol edilmeden kendine ayak uyduran bir partner ister." },
-    "taurus": { "name": "Boğa", "slug": "boga", "keywords": ["istikrarlı", "duyusal", "sadık"], "strengths": ["güvenilirlik", "sabır", "pratiklik"], "challenges": ["inatçılık", "değişime direnç", "sahiplenicilik"], "love": "Boğa burcu sevgisini tutarlılık, konfor ve fiziksel yakınlıkla gösterir." },
-    "gemini": { "name": "İkizler", "slug": "ikizler", "keywords": ["meraklı", "esprili", "uyumlu"], "strengths": ["iletişim", "çok yönlülük", "mizah"], "challenges": ["huzursuzluk", "tutarsızlık", "aşırı düşünme"], "love": "İkizler burcunun önce zihinsel bir bağa ihtiyacı vardır; sıkılmak onu kaybetmenin en kısa yoludur." },
-    "cancer": { "name": "Yengeç", "slug": "yengec", "keywords": ["şefkatli", "sezgisel", "koruyucu"], "strengths": ["empati", "sadakat", "duygusal derinlik"], "challenges": ["değişken ruh hali", "yapışkanlık", "geçmişe tutunma"], "love": "Yengeç burcu ilişkide bir yuva kurar ve duygusal olarak güvende hissetmeye ihtiyaç duyar." },
-    "leo": { "name": "Aslan", "slug": "aslan", "keywords": ["cömert", "gururlu", "sıcakkanlı"], "strengths": ["özgüven", "yaratıcılık", "büyük yüreklilik"], "challenges": ["ego", "ilgi ihtiyacı", "inatçı gurur"], "love": "Aslan burcu sevgisini yüksek sesle yaşar ve kendisini açıkça takdir eden bir partner ister." },
-    "virgo": { "name": "Başak", "slug": "basak", "keywords": ["analitik", "yardımsever", "titiz"], "strengths": ["ayrıntılara dikkat", "hizmet", "disiplin"], "challenges": ["mükemmeliyetçilik", "kendini eleştirme", "endişe"], "love": "Başak burcu sevgisini hizmet ederek ve sessizce dikkat ederek gösterir." },
-    "libra": { "name": "Terazi", "slug": "terazi", "keywords": ["diplomatik", "çekici", "adil"], "strengths": ["uyum", "zevk", "sosyal incelik"], "challenges": ["kararsızlık", "çatışmadan kaçınma", "herkesi memnun etme çabası"], "love": "Terazi burcu özünde romantiktir ve ilişki içinde çiçek açar." },
-    "scorpio": { "name": "Akrep", "slug": "akrep", "keywords": ["yoğun", "mahrem", "kararlı"], "strengths": ["sadakat", "algı gücü", "dayanıklılık"], "challenges": ["kıskançlık", "gizlilik", "kin tutma"], "love": "Akrep burcu ya derinlik ister ya hiçbir şey; güven yavaş yavaş kazanılır." },
-    "sagittarius": { "name": "Yay", "slug": "yay", "keywords": ["maceracı", "iyimser", "açık sözlü"], "strengths": ["coşku", "açıklık", "geniş perspektif"], "challenges": ["patavatsızlık", "bağlanma korkusu", "tutamayacağı sözler verme"], "love": "Yay burcunun özgürlüğe ve hayatta aynı zamanda yol arkadaşı olacak bir partnere ihtiyacı vardır." },
-    "capricorn": { "name": "Oğlak", "slug": "oglak", "keywords": ["hırslı", "disiplinli", "sorumluluk sahibi"], "strengths": ["azim", "strateji", "güvenilirlik"], "challenges": ["işkoliklik", "karamsarlık", "duygusal mesafe"], "love": "Oğlak burcu aşkı ciddiye alır ve bağlılığını uzun vadeli adımlarla gösterir." },
-    "aquarius": { "name": "Kova", "slug": "kova", "keywords": ["özgün", "bağımsız", "insancıl"], "strengths": ["yenilikçilik", "nesnellik", "ideallerine bağlılık"], "challenges": ["kopukluk", "isyankârlık", "duygusal mesafe"], "love": "Kova burcu ilişkinin içinde arkadaşlık ve düşünsel özgürlük ister." },
-    "pisces": { "name": "Balık", "slug": "balik", "keywords": ["hayalperest", "şefkatli", "sanatsal"], "strengths": ["hayal gücü", "merhamet", "uyum yeteneği"], "challenges": ["gerçeklerden kaçış", "sınır koyamama", "aşırı duyarlılık"], "love": "Balık burcu koşulsuz sever ve nazik, samimi bir partnere ihtiyaç duyar." }
+    "aries": {
+      "name": "Koç",
+      "slug": "koc",
+      "keywords": [
+        "cesur",
+        "doğrudan",
+        "enerjik"
+      ],
+      "strengths": [
+        "cesaret",
+        "inisiyatif",
+        "dürüstlük"
+      ],
+      "challenges": [
+        "sabırsızlık",
+        "düşünmeden davranma",
+        "çabuk öfkelenme"
+      ],
+      "love": "Koç burcu kovalamacayı sever ve kontrol edilmeden kendine ayak uyduran bir partner ister."
+    },
+    "taurus": {
+      "name": "Boğa",
+      "slug": "boga",
+      "keywords": [
+        "istikrarlı",
+        "duyusal",
+        "sadık"
+      ],
+      "strengths": [
+        "güvenilirlik",
+        "sabır",
+        "pratiklik"
+      ],
+      "challenges": [
+        "inatçılık",
+        "değişime direnç",
+        "sahiplenicilik"
+      ],
+      "love": "Boğa burcu sevgisini tutarlılık, konfor ve fiziksel yakınlıkla gösterir."
+    },
+    "gemini": {
+      "name": "İkizler",
+      "slug": "ikizler",
+      "keywords": [
+        "meraklı",
+        "esprili",
+        "uyumlu"
+      ],
+      "strengths": [
+        "iletişim",
+        "çok yönlülük",
+        "mizah"
+      ],
+      "challenges": [
+        "huzursuzluk",
+        "tutarsızlık",
+        "aşırı düşünme"
+      ],
+      "love": "İkizler burcunun önce zihinsel bir bağa ihtiyacı vardır; sıkılmak onu kaybetmenin en kısa yoludur."
+    },
+    "cancer": {
+      "name": "Yengeç",
+      "slug": "yengec",
+      "keywords": [
+        "şefkatli",
+        "sezgisel",
+        "koruyucu"
+      ],
+      "strengths": [
+        "empati",
+        "sadakat",
+        "duygusal derinlik"
+      ],
+      "challenges": [
+        "değişken ruh hali",
+        "yapışkanlık",
+        "geçmişe tutunma"
+      ],
+      "love": "Yengeç burcu ilişkide bir yuva kurar ve duygusal olarak güvende hissetmeye ihtiyaç duyar."
+    },
+    "leo": {
+      "name": "Aslan",
+      "slug": "aslan",
+      "keywords": [
+        "cömert",
+        "gururlu",
+        "sıcakkanlı"
+      ],
+      "strengths": [
+        "özgüven",
+        "yaratıcılık",
+        "büyük yüreklilik"
+      ],
+      "challenges": [
+        "ego",
+        "ilgi ihtiyacı",
+        "inatçı gurur"
+      ],
+      "love": "Aslan burcu sevgisini yüksek sesle yaşar ve kendisini açıkça takdir eden bir partner ister."
+    },
+    "virgo": {
+      "name": "Başak",
+      "slug": "basak",
+      "keywords": [
+        "analitik",
+        "yardımsever",
+        "titiz"
+      ],
+      "strengths": [
+        "ayrıntılara dikkat",
+        "hizmet",
+        "disiplin"
+      ],
+      "challenges": [
+        "mükemmeliyetçilik",
+        "kendini eleştirme",
+        "endişe"
+      ],
+      "love": "Başak burcu sevgisini hizmet ederek ve sessizce dikkat ederek gösterir."
+    },
+    "libra": {
+      "name": "Terazi",
+      "slug": "terazi",
+      "keywords": [
+        "diplomatik",
+        "çekici",
+        "adil"
+      ],
+      "strengths": [
+        "uyum",
+        "zevk",
+        "sosyal incelik"
+      ],
+      "challenges": [
+        "kararsızlık",
+        "çatışmadan kaçınma",
+        "herkesi memnun etme çabası"
+      ],
+      "love": "Terazi burcu özünde romantiktir ve ilişki içinde çiçek açar."
+    },
+    "scorpio": {
+      "name": "Akrep",
+      "slug": "akrep",
+      "keywords": [
+        "yoğun",
+        "mahrem",
+        "kararlı"
+      ],
+      "strengths": [
+        "sadakat",
+        "algı gücü",
+        "dayanıklılık"
+      ],
+      "challenges": [
+        "kıskançlık",
+        "gizlilik",
+        "kin tutma"
+      ],
+      "love": "Akrep burcu ya derinlik ister ya hiçbir şey; güven yavaş yavaş kazanılır."
+    },
+    "sagittarius": {
+      "name": "Yay",
+      "slug": "yay",
+      "keywords": [
+        "maceracı",
+        "iyimser",
+        "açık sözlü"
+      ],
+      "strengths": [
+        "coşku",
+        "açıklık",
+        "geniş perspektif"
+      ],
+      "challenges": [
+        "patavatsızlık",
+        "bağlanma korkusu",
+        "tutamayacağı sözler verme"
+      ],
+      "love": "Yay burcunun özgürlüğe ve hayatta aynı zamanda yol arkadaşı olacak bir partnere ihtiyacı vardır."
+    },
+    "capricorn": {
+      "name": "Oğlak",
+      "slug": "oglak",
+      "keywords": [
+        "hırslı",
+        "disiplinli",
+        "sorumluluk sahibi"
+      ],
+      "strengths": [
+        "azim",
+        "strateji",
+        "güvenilirlik"
+      ],
+      "challenges": [
+        "işkoliklik",
+        "karamsarlık",
+        "duygusal mesafe"
+      ],
+      "love": "Oğlak burcu aşkı ciddiye alır ve bağlılığını uzun vadeli adımlarla gösterir."
+    },
+    "aquarius": {
+      "name": "Kova",
+      "slug": "kova",
+      "keywords": [
+        "özgün",
+        "bağımsız",
+        "insancıl"
+      ],
+      "strengths": [
+        "yenilikçilik",
+        "nesnellik",
+        "ideallerine bağlılık"
+      ],
+      "challenges": [
+        "kopukluk",
+        "isyankârlık",
+        "duygusal mesafe"
+      ],
+      "love": "Kova burcu ilişkinin içinde arkadaşlık ve düşünsel özgürlük ister."
+    },
+    "pisces": {
+      "name": "Balık",
+      "slug": "balik",
+      "keywords": [
+        "hayalperest",
+        "şefkatli",
+        "sanatsal"
+      ],
+      "strengths": [
+        "hayal gücü",
+        "merhamet",
+        "uyum yeteneği"
+      ],
+      "challenges": [
+        "gerçeklerden kaçış",
+        "sınır koyamama",
+        "aşırı duyarlılık"
+      ],
+      "love": "Balık burcu koşulsuz sever ve nazik, samimi bir partnere ihtiyaç duyar."
+    }
   },
   "signPage": {
     "dir": "burclar",
@@ -181,8 +520,18 @@
   },
   "compat": {
     "connector": "ve",
-    "ratings": { "excellent": "Mükemmel uyum", "strong": "Güçlü uyum", "good": "Emekle iyi", "challenging": "Zorlu ama mümkün" },
-    "stats": { "love": "Aşk", "friendship": "Arkadaşlık", "communication": "İletişim", "trust": "Güven" },
+    "ratings": {
+      "excellent": "Mükemmel uyum",
+      "strong": "Güçlü uyum",
+      "good": "Emekle iyi",
+      "challenging": "Zorlu ama mümkün"
+    },
+    "stats": {
+      "love": "Aşk",
+      "friendship": "Arkadaşlık",
+      "communication": "İletişim",
+      "trust": "Güven"
+    },
     "pairTitle": "{a} ve {b} Uyumu: Aşk, Arkadaşlık ve Güven",
     "pairDescription": "{a} ve {b} uyumu %{score}. Aşk, arkadaşlık, iletişim ve güven puanlarını, {e1}–{e2} eşleşmesinin ne anlama geldiğini gör.",
     "pairH1": "{a} ve {b} Uyumu",
@@ -194,9 +543,18 @@
     "challengesHeading": "Dikkat edilecek zorluklar",
     "challengesLine": "{name}: {list}.",
     "faq": [
-      { "q": "{a} ve {b} uyumlu mu?", "a": "{a} ve {b} için uyum puanı %{score} ({rating}). {summary}" },
-      { "q": "{a} ve {b} için en büyük zorluk nedir?", "a": "{a} burcu şu konuda zorlanabilir: {ca}. {b} burcu ise şu konuda: {cb}. Bunları erken fark etmek ilişkiye yardımcı olur." },
-      { "q": "Uyum yalnızca güneş burçlarına mı bağlı?", "a": "Hayır. Ay burcu, Venüs burcu ve tam doğum haritaları çok daha fazla ayrıntı katar. Güneş burcu uyumu bir hüküm değil, eğlenceli bir başlangıç noktasıdır." }
+      {
+        "q": "{a} ve {b} uyumlu mu?",
+        "a": "{a} ve {b} için uyum puanı %{score} ({rating}). {summary}"
+      },
+      {
+        "q": "{a} ve {b} için en büyük zorluk nedir?",
+        "a": "{a} burcu şu konuda zorlanabilir: {ca}. {b} burcu ise şu konuda: {cb}. Bunları erken fark etmek ilişkiye yardımcı olur."
+      },
+      {
+        "q": "Uyum yalnızca güneş burçlarına mı bağlı?",
+        "a": "Hayır. Ay burcu, Venüs burcu ve tam doğum haritaları çok daha fazla ayrıntı katar. Güneş burcu uyumu bir hüküm değil, eğlenceli bir başlangıç noktasıdır."
+      }
     ],
     "elementPairs": {
       "fire-fire": "İki ateş burcu hızla ısı ve heyecan yaratır. İkisi de tutkulu ve kendine güvenlidir, bu yüzden ilişki enerjiyle yürür ama hiçbiri geri adım atmak istemez.",
@@ -226,9 +584,15 @@
       "description": "Ücretsiz astroloji hesaplayıcıları AstroCalc hakkında.",
       "h1": "Hakkında",
       "blocks": [
-        { "p": "AstroCalc ücretsiz astroloji hesaplayıcıları sunar: burç, ay burcu, uyum, numeroloji ve Çin burcu. Ay konumları astronomik efemeris verilerinden hesaplanır." },
-        { "p": "Astroloji ve numeroloji eğlence ve kendini tanıma amacıyla sunulur. Bilimsel tahmin değildir ve bu sitedeki hiçbir şey tıbbi, hukuki veya finansal tavsiye sayılmaz." },
-        { "p": "İletişim: rumiantsevanatali@gmail.com. AstroCalc, Nataliia Rumiantseva tarafından yazılmakta ve yönetilmektedir." }
+        {
+          "p": "AstroCalc ücretsiz astroloji hesaplayıcıları sunar: burç, ay burcu, uyum, numeroloji ve Çin burcu. Ay konumları astronomik efemeris verilerinden hesaplanır."
+        },
+        {
+          "p": "Astroloji ve numeroloji eğlence ve kendini tanıma amacıyla sunulur. Bilimsel tahmin değildir ve bu sitedeki hiçbir şey tıbbi, hukuki veya finansal tavsiye sayılmaz."
+        },
+        {
+          "p": "İletişim: rumiantsevanatali@gmail.com. AstroCalc, Nataliia Rumiantseva tarafından yazılmakta ve yönetilmektedir."
+        }
       ]
     },
     "privacy": {
@@ -237,11 +601,21 @@
       "description": "AstroCalc gizlilik politikası.",
       "h1": "Gizlilik Politikası",
       "blocks": [
-        { "p": "Hesaplayıcılara girdiğin doğum tarihleri ve saatleri tarayıcında işlenir; sunucularımıza gönderilmez ve orada saklanmaz." },
-        { "h2": "Reklam ve analiz" },
-        { "p": "Reklam göstermek ve trafiği ölçmek için Google dahil üçüncü taraf sağlayıcıları kullanabiliriz. Bu sağlayıcılar, bu siteyi ve diğer siteleri ziyaretlerine göre reklam sunmak için çerez kullanır. Kişiselleştirilmiş reklamları Google Reklam Ayarları'ndan kapatabilirsin." },
-        { "h2": "İletişim" },
-        { "p": "Bu politikayla ilgili sorular için: rumiantsevanatali@gmail.com" }
+        {
+          "p": "Hesaplayıcılara girdiğin doğum tarihleri ve saatleri tarayıcında işlenir; sunucularımıza gönderilmez ve orada saklanmaz."
+        },
+        {
+          "h2": "Reklam ve analiz"
+        },
+        {
+          "p": "Reklam göstermek ve trafiği ölçmek için Google dahil üçüncü taraf sağlayıcıları kullanabiliriz. Bu sağlayıcılar, bu siteyi ve diğer siteleri ziyaretlerine göre reklam sunmak için çerez kullanır. Kişiselleştirilmiş reklamları Google Reklam Ayarları'ndan kapatabilirsin."
+        },
+        {
+          "h2": "İletişim"
+        },
+        {
+          "p": "Bu politikayla ilgili sorular için: rumiantsevanatali@gmail.com"
+        }
       ]
     }
   },
@@ -376,6 +750,212 @@
       "capricorn": "Oğlak'taki Ay ciddi, disiplinli ve hedef odaklıdır. İş, düzen, uzun vadeli planlar ve sorumluluk almak için uygundur. Duygular dizginde tutulur, bu yüzden dinlenmeye ve sıcaklığa biraz yer aç.",
       "aquarius": "Kova'daki Ay kopuk, özgün ve sosyaldir. Gruplar, arkadaşlar, teknoloji ve yeni fikirler için uygundur. Duygular uzak hissedilebilir, bu yüzden anlaşılmayı beklemek yerine neye ihtiyacın olduğunu açıkça söyle.",
       "pisces": "Balık'taki Ay hayalperest, empatik ve geçirgendir. Dinlenme, müzik, hayal gücü ve sessiz düşünme için uygundur. Sınırlar kolayca bulanıklaşır, bu yüzden büyük mali ya da hukuki kararlardan kaçın ve enerjini koru."
+    }
+  },
+  "planetSign": {
+    "slug": "gezegen-burclari",
+    "planets": {
+      "venus": {
+        "slug": "venus-burcu-hesaplama",
+        "crumb": "Venüs burcu hesaplama",
+        "title": "Venüs Burcu Hesaplama – Doğum Tarihine Göre Venüs Burcunu Bul",
+        "description": "Ücretsiz Venüs burcu hesaplama. Doğum tarihini ve saatini gir, doğduğunda Venüs'ün hangi burçta olduğunu astronomik verilerle öğren.",
+        "h1": "Venüs Burcu Hesaplama",
+        "lead": "Venüs nasıl sevdiğini, neyi çekici bulduğunu ve sevgiyi nasıl verip aldığını anlatır. Burcunu görmek için doğum tarihini gir.",
+        "button": "Venüs burcumu bul",
+        "resultLabel": "Venüs burcun",
+        "resultText": "Doğduğunda Venüs {sign} burcunda {degrees}° konumundaydı.",
+        "retroYes": "Doğduğunda Venüs retroydu, bu yüzden temaları daha içe dönük hissedilebilir.",
+        "retroNo": "Doğduğunda Venüs ileri doğru (doğru yönde) hareket ediyordu.",
+        "aboutHeading": "Venüs burcun ne söyler",
+        "about": "Venüs aşkın, güzelliğin, değerlerin ve hazzın gezegenidir. Burcu romantik tarzını, partnerde aradığını ve sevgiyi nasıl paylaştığını gösterir. Yaklaşık dört haftada bir burç değiştirir, bu yüzden çoğu zaman Güneş burcundan farklıdır. Venüs Güneş'ten hiçbir zaman fazla uzaklaşmaz; yani her zaman ya Güneş burcundadır ya da yanındaki iki burçtan birinde. Hesaplayıcı, doğduğun andaki Venüs'ün tam konumunu bulmak için astronomy-engine kütüphanesini kullanır. Doğum saatini bilmiyorsan, çoğu tarih için öğlen yeterlidir. Venüs günde bir buçuk dereceden az hareket eder, bu yüzden burç ancak tam sınırı geçtiği gün doğduysan değişir.",
+        "signsHeading": "Her burçta Venüs",
+        "signs": {
+          "aries": "Koç burcunda Venüs enerjiyle ve dürüstlükle sever. Kovalamacayı seversin, hissettiğini söylersin ve yavaş oyunlardan çabuk sıkılırsın. Çekim anında olur, bu yüzden sana ayak uyduran ve doğrudanlığını saldırganlık sanmayan bir partnere ihtiyacın var.",
+          "taurus": "Boğa burcunda Venüs sadakatle ve duyularla sever. İlgini dokunuşla, güzel yemekle ve sabit bir varlıkla gösterirsin, kendi hızında ilerlersin. Güven senin için çok önemlidir ve bir kez bağlandığında bu bağ kalıcı olsun istersin.",
+          "gemini": "İkizler burcunda Venüs sözcüklerle ve merakla sever. Sohbet senin flört biçimindir; esprili ve zihni canlı bir partner seni büyük jestlerden daha çabuk kazanır. İlgini korumak için çeşitliliğe ihtiyacın var.",
+          "cancer": "Yengeç burcunda Venüs koruyarak ve hatırlayarak sever. Şefkati cömertçe verirsin ama açılmadan önce kendini güvende hissetmek istersin. Ev, ortak ritüeller ve duygusal sadakat sevgini gösterme biçimlerindir.",
+          "leo": "Aslan burcunda Venüs sıcaklıkla ve cömertlikle sever. Romantizmi, jestleri ve takdir edilmeyi seversin, karşılığında aynısını verirsin. Gurur işin bir parçasıdır, bu yüzden saygı ve övgü senin için önemlidir.",
+          "virgo": "Başak burcunda Venüs işe yarayan bir ilgiyle sever. Partnerinin neye ihtiyacı olduğunu fark eder ve sessizce karşılarsın; dram yerine dürüstlüğe, güvenilirliğe ve küçük günlük inceliklere değer verirsin. Kendini eleştirmek seni geri tutabilir.",
+          "libra": "Terazi burcunda Venüs çekicilikle ve adaletle sever. Uyum, güzellik ve gerçek bir ortaklık istersin ve huzuru korumak için çok çaba harcarsın. Zorlandığın nokta, çatışmayı gerektiğinden büyüyene kadar ertelemektir.",
+          "scorpio": "Akrep burcunda Venüs derinlikle ve yoğunlukla sever. Tam bir dürüstlük ve yüzeyin altına inen bir bağ istersin, gelip geçici ilişkiler sana kolay gelmez. Güven her şeydir ve sarsıldığında kıskançlık kendini gösterir.",
+          "sagittarius": "Yay burcunda Venüs özgürlükle ve mizahla sever. Macera, öğrenme ve açık sözlü sohbet için aynı zamanda yol arkadaşı olacak bir partner istersin. Bağlılık, büyümeye yer bıraktığında kolay gelir.",
+          "capricorn": "Oğlak burcunda Venüs bağlılıkla ve sabırla sever. Başta temkinlisin ve sevgini güvenilirlikle, emekle ve birlikte bir şey kurmakla gösterirsin. Sıcaklık zamanla büyür ve çok sağlam olur.",
+          "aquarius": "Kova burcunda Venüs arkadaşlıkla ve bağımsızlıkla sever. Özgün zihinlere ve alanına saygı duyanlara çekilirsin; sevgi çoğu zaman bir arkadaşlık olarak başlar. Duygusal mesafe soğukluk sanılabilir.",
+          "pisces": "Balık burcunda Venüs romantizmle ve merhametle sever. Kolayca idealleştirirsin, çok verirsin ve hassasiyete ve hayal gücüne karşılık verirsin. Sınırlar senin dersindir, bu yüzden iyi niyetini suistimal etmeyen partnerler seç."
+        },
+        "faq": [
+          {
+            "q": "Venüs burcum neden Güneş burcumdan farklı?",
+            "a": "Venüs Güneş'e yakın dolanır, bu yüzden ondan en fazla iki burç uzaktadır. Güneş burcunda, bir önceki burçta ya da bir sonraki burçta olabilir."
+          },
+          {
+            "q": "Doğum saatime ihtiyacım var mı?",
+            "a": "Genellikle hayır. Venüs yavaş hareket eder, bu yüzden doğum günün burç değiştirdiği güne denk gelmediyse tarih yeterlidir."
+          }
+        ]
+      },
+      "mars": {
+        "slug": "mars-burcu-hesaplama",
+        "crumb": "Mars burcu hesaplama",
+        "title": "Mars Burcu Hesaplama – Doğum Tarihine Göre Mars Burcunu Bul",
+        "description": "Ücretsiz Mars burcu hesaplama. Doğum tarihini ve saatini gir, doğduğunda Mars'ın hangi burçta olduğunu astronomik verilerle öğren.",
+        "h1": "Mars Burcu Hesaplama",
+        "lead": "Mars dürtünü, nasıl harekete geçtiğini, öfke ve arzuyla nasıl başa çıktığını anlatır. Burcunu görmek için doğum tarihini gir.",
+        "button": "Mars burcumu bul",
+        "resultLabel": "Mars burcun",
+        "resultText": "Doğduğunda Mars {sign} burcunda {degrees}° konumundaydı.",
+        "retroYes": "Doğduğunda Mars retroydu, bu yüzden temaları daha içe dönük hissedilebilir.",
+        "retroNo": "Doğduğunda Mars ileri doğru (doğru yönde) hareket ediyordu.",
+        "aboutHeading": "Mars burcun ne söyler",
+        "about": "Mars enerjinin, eylemin, hırsın ve arzunun gezegenidir. Burcu hedeflerinin peşinden nasıl gittiğini, nasıl mücadele ettiğini ve fiziksel dürtünün nasıl göründüğünü gösterir. Mars bir burçta ortalama altı hafta kalır, ancak retro dönemlerde çok daha uzun kalabilir. Hesaplayıcı, doğduğun andaki Mars'ın tam konumunu bulmak için astronomy-engine kütüphanesini kullanır. Doğum saatini bilmiyorsan, Mars günde bir dereceden az hareket ettiği için çoğu tarih için öğlen yeterlidir. Az sayıda insan, Mars'ın Dünya'dan bakıldığında geriye gidiyormuş gibi göründüğü bir retro anında doğar ve hesaplayıcı bu durum geçerliyse sana söyler.",
+        "signsHeading": "Her burçta Mars",
+        "signs": {
+          "aries": "Koç burcunda Mars önce davranır, sonra düşünür. Dürtün doğrudan, rekabetçi ve hızlıdır; öfke çabuk parlar ve çabuk geçer. Bunu spora ya da net bir bitiş çizgisi olan projelere yönlendir.",
+          "taurus": "Boğa burcunda Mars geç başlar ve zor durur. Düzenli çalışırsın, baskıya direnirsin ve zorlandığında inatçı olabilirsin. Öfke sessizce birikir, bu yüzden gerilimi fiziksel aktiviteyle boşalt.",
+          "gemini": "İkizler burcunda Mars konuşarak ve hareket ederek davranır. Birçok işi aynı anda yürütür, iyi tartışır ve sıkıldığında huzursuzlaşırsın. Enerji kolayca dağılır, bu yüzden birkaç öncelik seç ve onları bitir.",
+          "cancer": "Yengeç burcunda Mars dolaylı ve koruyucu davranır. En çok sevdiğin insanlar ve yuvan için savaşırsın, ruh halin enerjini belirler. Neyin yanlış olduğunu söyleyerek pasif saldırganlıktan kaçın.",
+          "leo": "Aslan burcunda Mars özgüvenle ve gösterişle davranır. Liderlik edersin, sahne alırsın ve emeğinin fark edilmesini istersin; işleri nadiren yarım bırakırsın. Öfkenin olağan tetikleyicisi incinen gururdur.",
+          "virgo": "Başak burcunda Mars hassasiyetle ve disiplinle davranır. Ayrıntıda, süreçte ve pratik problem çözmede başarılısın, en iyi bir planla çalışırsın. Enerji kaygıda ve eleştiride sızar.",
+          "libra": "Terazi burcunda Mars iş birliği ve incelik yoluyla davranır. Müzakere etmeyi tercih edersin, tek başına ya da çatışma içinde harekete geçmek zor gelir. Kararsızlık seni yavaşlatır, bu yüzden karar vermek için bir son tarih koy.",
+          "scorpio": "Akrep burcunda Mars odaklanarak ve ısrarla davranır. Hedeflerinin peşinden büyük bir yoğunlukla gider, planlarını gizli tutar ve nadiren vazgeçersin. Kin uzun sürebilir, bu yüzden bırakmayı öğren.",
+          "sagittarius": "Yay burcunda Mars cesurca ve iyimserlikle davranır. Hareket, büyük hedefler ve açık tartışma seni canlandırır, kısıtlanmaktan nefret edersin. Sabırsızlık ve fazla söz vermek riskleridir.",
+          "capricorn": "Oğlak burcunda Mars disiplinle ve hırsla davranır. Uzun vadeli oyun için çalışır, baskıyı iyi yönetir ve istikrarla yükselirsin. Bedeli aşırı çalışma olabilir, bu yüzden gerçek dinlenmeyi planla.",
+          "aquarius": "Kova burcunda Mars özgünlükle ve mesafeyle davranır. Kişisel çıkardan çok davalar ve fikirler için savaşırsın, sana ne yapacağının söylenmesine direnirsin. Tuzak, kendi yöntemin konusundaki inatçılıktır.",
+          "pisces": "Balık burcunda Mars sezgiyle ve akışla davranır. Enerjini yaratıcı ve merhamet dolu işlere verirsin, doğrudan yüzleşmekte zorlanabilirsin. Yapı olmazsa dürtü dağılabilir, bu yüzden nazik rutinler kur."
+        },
+        "faq": [
+          {
+            "q": "Mars retrosu doğum haritası için ne anlama gelir?",
+            "a": "Astrologlara göre retro enerji içe döner: dürtü dışa dönük olarak daha az saldırgan, daha stratejik olur. Bu bir eğilimdir, hüküm değil."
+          },
+          {
+            "q": "Mars bir burçta ne kadar kalır?",
+            "a": "Ortalama altı hafta kalır, ancak retro dönemler bu süreyi birkaç aya uzatabilir."
+          }
+        ]
+      },
+      "mercury": {
+        "slug": "merkur-burcu-hesaplama",
+        "crumb": "Merkür burcu hesaplama",
+        "title": "Merkür Burcu Hesaplama – Doğum Tarihine Göre Merkür Burcunu Bul",
+        "description": "Ücretsiz Merkür burcu hesaplama. Doğum tarihini ve saatini gir, doğduğunda Merkür'ün hangi burçta olduğunu astronomik verilerle öğren.",
+        "h1": "Merkür Burcu Hesaplama",
+        "lead": "Merkür nasıl düşündüğünü, öğrendiğini ve iletişim kurduğunu anlatır. Burcunu görmek için doğum tarihini gir.",
+        "button": "Merkür burcumu bul",
+        "resultLabel": "Merkür burcun",
+        "resultText": "Doğduğunda Merkür {sign} burcunda {degrees}° konumundaydı.",
+        "retroYes": "Doğduğunda Merkür retroydu, bu yüzden temaları daha içe dönük hissedilebilir.",
+        "retroNo": "Doğduğunda Merkür ileri doğru (doğru yönde) hareket ediyordu.",
+        "aboutHeading": "Merkür burcun ne söyler",
+        "about": "Merkür zihnin, konuşmanın, öğrenmenin ve seyahatin gezegenidir. Burcu düşünme tarzını ve nasıl konuşup yazdığını gösterir. Merkür Güneş'e yakın durur, bu yüzden her zaman Güneş burcunda ya da yanındaki iki burçtan birindedir; yılda yaklaşık üç kez, her seferinde üç hafta kadar retro olur. Hesaplayıcı, doğduğun andaki Merkür'ün tam konumunu bulmak için astronomy-engine kütüphanesini kullanır ve doğum tarihinde Merkür'ün retro olup olmadığını söyler. Merkür en hızlı gezegen olduğu için, burç değiştirdiği gün doğduysan kesin bir doğum saati işe yarar.",
+        "signsHeading": "Her burçta Merkür",
+        "signs": {
+          "aries": "Koç burcunda Merkür hızlı düşünür ve doğrudan konuşur. Çabuk karar verir, tartışmayı sever ve uzun açıklamalardan hoşlanmazsın. Risk, dinlemeden konuşmaktır, bu yüzden göndermeden önce bir an dur.",
+          "taurus": "Boğa burcunda Merkür yavaş ve ölçülü düşünür. Somut gerçekleri tercih eder, karar vermek için zaman alır ve nadiren fikrini değiştirirsin. Konuşman sakin ve pratiktir.",
+          "gemini": "İkizler burcunda Merkür evindedir: hızlı, meraklı ve konuşkandır. Sohbet, okuma ve çeşitlilik yoluyla öğrenir, konudan konuya göz açıp kapayana kadar geçebilirsin. Derinlik bilinçli bir çaba ister.",
+          "cancer": "Yengeç burcunda Merkür duyguyla ve hafızayla düşünür. Kesin gerçeklerden çok olayların nasıl hissettirdiğini hatırlarsın ve en iyi güvendiğin insanlarla iletişim kurarsın. Kendini güvende hissedene kadar sözlerin temkinli kalabilir.",
+          "leo": "Aslan burcunda Merkür sıcaklıkla ve dramatik bir üslupla konuşur. Doğal bir hikaye anlatıcısı ve sunucusun, büyük düşünürsün. Çalışman gereken beceri, başka görüşleri dinlemektir.",
+          "virgo": "Başak burcunda Merkür evindedir: analitik, kesin ve gözlemcidir. Hataları yakalar, bilgiyi iyi düzenler ve açık, işe yarar bir dili tercih edersin. Aşırı analiz ve kılı kırk yarmak olumsuz yanlarıdır.",
+          "libra": "Terazi burcunda Merkür dengeyle düşünür ve incelikle konuşur. İki tarafı da tartar, iş birliğinden hoşlanır ve diplomatik iletişim kurarsın. Son kararı vermek beklediğinden uzun sürebilir.",
+          "scorpio": "Akrep burcunda Merkür derin düşünür ve araştırır. Gizli olanı fark eder, yoklayıcı sorular sorar ve düşüncelerini kendine saklarsın. Şüphe sızabilir, bu yüzden varsaymadan önce gerçekleri kontrol et.",
+          "sagittarius": "Yay burcunda Merkür büyük düşünür ve açık konuşur. Felsefeyi, seyahati ve geniş fikirleri seversin, ne düşünüyorsan söylersin. Eklemen gereken şeyler ayrıntı ve inceliktir.",
+          "capricorn": "Oğlak burcunda Merkür pratik düşünür ve önceden planlar. İletişimin kısa, yapılandırılmış ve hedef odaklıdır. Mizahın kuru olabilir, esneklik ise pratik ister.",
+          "aquarius": "Kova burcunda Merkür özgün ve mantıklı düşünür. Sistemlere, teknolojiye ve alışılmadık fikirlere çekilirsin, tartışmayı tartışmanın kendisi için seversin. Sadece düşünürken kopuk görünebilirsin.",
+          "pisces": "Balık burcunda Merkür sezgiyle ve imgelerle düşünür. Ruh hallerini ve fikirleri kolayca içine çeker, kendini şiirsel ifade edersin. Pratik ayrıntılar gözden kaçabilir, bu yüzden listeler ve hatırlatıcılar kullan."
+        },
+        "faq": [
+          {
+            "q": "Merkür retrosunda doğduysam ne olur?",
+            "a": "Astrologlar bunu daha düşünceli, içe dönük bir düşünme tarzı olarak okur. Hayat boyu iletişim sorunları yaşayacağın anlamına gelmez."
+          },
+          {
+            "q": "Merkür burcum neden çoğu zaman Güneş burcumla aynı?",
+            "a": "Merkür Güneş'ten hiçbir zaman yaklaşık 28 dereceden fazla uzaklaşmaz, bu yüzden Güneş burcunda ya da yanındaki burçlardan birinde olur."
+          }
+        ]
+      }
+    },
+    "hubNote": "Diğer hesaplayıcılar"
+  },
+  "sky": {
+    "slug": "gokyuzu",
+    "retro": {
+      "slug": "retro-gezegenler",
+      "title": "Gezegen Retroları {year}: Merkür, Venüs, Mars ve Diğerleri",
+      "description": "{year} yılındaki her gezegen retrosunun tam tarihleri, Merkür'den Plüton'a, başlangıçta ve bitişte her gezegenin bulunduğu burçla birlikte.",
+      "h1": "Gezegen Retro Tarihleri {year}",
+      "lead": "{year} yılında her gezegenin geriye doğru hareket ediyormuş gibi göründüğü zamanlar; UTC olarak tam başlangıç ve bitiş tarihleri ve her duruş noktasındaki burçla birlikte.",
+      "crumb": "Retrolar {year}",
+      "tableHeading": "{year} yılındaki tüm retrolar",
+      "line": "{planet}: {start} tarihinden {end} tarihine kadar retro; başlangıçta {startSign}, bitişte {endSign} burcunda.",
+      "lineBefore": "{planet}: yılın başında zaten retro, {end} tarihine kadar ve {endSign} burcunda sürüyor. {start} tarihinde {startSign} burcunda başlamıştı.",
+      "lineAfter": "{planet}: {start} tarihinde {startSign} burcunda başlayan retro, gelecek yıla uzanıyor ({end} tarihinde {endSign} burcunda sona erer).",
+      "whatHeading": "Retro ne demek",
+      "what": [
+        "Bir gezegen, Dünya'dan bakıldığında birkaç hafta ya da ay boyunca zodyakta geriye doğru ilerliyormuş gibi göründüğünde retrodur. Bu bir optik etkidir: gezegenler hiçbir zaman geri dönmez. Dünya yörüngede gezegeni geçtiğinde ya da gezegen Dünya'yı geçtiğinde ortaya çıkar; yavaş bir arabayı sollarken onun geriye kayıyormuş gibi görünmesi gibi.",
+        "Astrologlar retro dönemlerini yeni bir şey başlatmaktan çok gözden geçirme, yeniden ele alma ve yavaşlama zamanı olarak okur. Günlük hayatta en çok iç gezegenler önemlidir: Merkür yılda yaklaşık üç ya da dört kez, her seferinde üç hafta kadar retro olur, Venüs on dokuz ayda bir, Mars ise yaklaşık iki yılda bir iki üç ay boyunca retro olur. Dış gezegenler her yılın dört beş ayını retro geçirir; yani bu onlar için bir olaydan çok döngünün normal bir parçasıdır.",
+        "Buradaki tarihler astronomy-engine kütüphanesiyle astronomik konumlardan hesaplanmıştır ve duruş noktaları en yakın saate kadar bulunmuştur. Bazı astrologların kullandığı, retronun öncesindeki ve sonrasındaki gölge dönemi gösterilmez. Tüm saatler UTC'dir, bu yüzden gece yarısına yakın zamanlarda tarih yaşadığın yerde farklı olabilir."
+      ],
+      "planetsHeading": "Her gezegenin retrosu neyi temsil eder",
+      "planets": {
+        "Mercury": "Merkür retrosu en bilinenidir. İletişim, seyahat ve teknolojiyle ilişkilendirilir: mesajları iki kez kontrol et, dosyalarını yedekle ve gecikmelere hazırlıklı ol. Birçok kişi bu dönemi yeni projeler başlatmak yerine eski projeleri bitirmek için kullanır.",
+        "Venus": "Venüs retrosu dikkati aşka, paraya ve değerlere çevirir. Eski ilişkiler ve harcama alışkanlıkları gözden geçirilmek üzere yeniden yüzeye çıkar. Dramatik değişimler için kötü, gerçekte ne istediğini sormak için iyi bir zamandır.",
+        "Mars": "Mars retrosu dürtüyü ve eylemi yavaşlatır. Enerji tıkanmış gibi hissedilir, öfke içe döner ve planlar durur. Güç yerine sabrı ve stratejiyi ödüllendirir.",
+        "Jupiter": "Jüpiter retrosu inançları, büyümeyi ve fırsatı yeniden düşünmeni ister. Gerçekte neyi büyütmek istediğini tartarken genişleme yavaşlar.",
+        "Saturn": "Satürn retrosu sorumluluğu, yapıyı ve sınırları yeniden ele alır. Taahhütlerin uzun bir gözden geçirilmesidir ve temelleri onarmanın zamanıdır.",
+        "Uranus": "Uranüs retrosu özgürlük ve değişim üzerine içsel bir düşünme getirir. Ani değişimler daha az dışarıdan, daha çok kişisel hissedilir.",
+        "Neptune": "Neptün retrosu yanılsamaları inceltir. Hayaller, idealler ve fanteziler gerçeklikle sınanır; bu hem şaşırtıcı hem aydınlatıcı olabilir.",
+        "Pluto": "Plüton retrosu güç, kontrol ve derin değişim üzerinde sessizce çalışır. Etkiler yavaş ve içseldir."
+      }
+    },
+    "eclipse": {
+      "slug": "tutulmalar",
+      "title": "Tutulmalar {year}: Tarihler, Türler ve Burçlar",
+      "description": "{year} yılındaki tüm Güneş ve Ay tutulmaları; kesin tarihleri, türü (tam, halkalı, yarı gölge) ve her birinin düştüğü burçla birlikte.",
+      "h1": "Tutulmalar {year}",
+      "lead": "{year} yılındaki her Güneş ve Ay tutulması; UTC olarak en büyük tutulma anı, türü ve burcuyla birlikte.",
+      "crumb": "Tutulmalar {year}",
+      "listHeading": "{year} yılında tutulma tarihleri",
+      "line": "{date}, saat {time} UTC: {sign} burcunda {kind}.",
+      "whatHeading": "Tutulmalar nasıl olur",
+      "what": [
+        "Güneş tutulması Yeni Ay'da, Ay Güneş ile Dünya arasından geçip Güneş'in tamamını ya da bir kısmını gizlediğinde olur. Tam, halkalı (parlak bir halka kalır) ya da kısmi olabilir ve yalnızca Dünya üzerinde dar bir şerit boyunca görülür. Ay tutulması ise Dolunay'da, Dünya'nın gölgesi Ay'ın üzerine düştüğünde olur. Tam, kısmi ya da yarı gölge tutulması olabilir ve gezegenin gece tarafının tamamından görülür.",
+        "Tutulmalar yaklaşık altı ayda bir dönemler halinde gelir, çünkü Ay'ın yörüngesi eğiktir ve Güneş'in yolunu yılda yalnızca iki kez keser. Her dönem en az bir Güneş ve bir Ay tutulması getirir, bazen iki Güneş tutulması da olur. Aşağıdaki tarihlerin şubat ve ağustos çevresinde toplanmasının nedeni budur.",
+        "Astrolojide tutulmalar Yeni Ay ve Dolunay'ın daha güçlü biçimleri olarak okunur: düştükleri burcun yönettiği yaşam alanında bir bölümü kapatıp yenisini açan dönüm noktaları. Bu sembolik ve geleneksel bir yorumdur, tahmin için değil düşünmek için sunulur.",
+        "Saatler, astronomy-engine kütüphanesiyle hesaplanan en büyük tutulma anıdır ve UTC'dir. Yarı gölge Ay tutulmaları incedir: Ay yalnızca hafifçe kararır ve birçok kişi kamera olmadan göremez."
+      ],
+      "names": {
+        "solar": {
+          "Total": "Tam Güneş tutulması",
+          "Annular": "Halkalı Güneş tutulması",
+          "Partial": "Kısmi Güneş tutulması"
+        },
+        "lunar": {
+          "Total": "Tam Ay tutulması",
+          "Partial": "Kısmi Ay tutulması",
+          "Penumbral": "Yarı gölge Ay tutulması"
+        }
+      },
+      "typesHeading": "Tutulma türleri açıklandı",
+      "typeText": {
+        "solar": {
+          "Total": "Tam Güneş tutulması, Ay'ın yüz kilometre kadar geniş bir şerit boyunca Güneş'i birkaç dakika tamamen örtmesiyle olur. Gündüz alacakaranlığa döner, sıcaklık düşer ve Güneş'in koronası görünür hale gelir. En nadir ve en çarpıcı türdür; Dünya üzerinde belirli bir nokta ortalama yaklaşık 375 yılda bir tam tutulma görür.",
+          "Annular": "Halkalı Güneş tutulması, Ay Dünya'dan Güneş'i tamamen örtemeyecek kadar uzak olduğunda olur ve kenarında çoğunlukla ateş halkası denen parlak bir güneş ışığı halkası bırakır. Gökyüzü oldukça aydınlık kalır ve uygun güneş filtreleri olmadan bakmak asla güvenli değildir.",
+          "Partial": "Kısmi Güneş tutulması, Ay'ın Güneş'in yalnızca bir kısmını örtmesiyle olur. Tam tutulmadan çok daha geniş bir alandan görülür, ancak etkisi incedir ve güvenle izlemek için Güneş tutulması gözlüğü gerekir."
+        },
+        "lunar": {
+          "Total": "Tam Ay tutulması, Ay'ın Dünya'nın gölgesinin en karanlık kısmından tamamen geçmesiyle olur. Ay koyu bakır kırmızısına döner; bu etkiye kanlı ay denir ve Dünya'nın gece tarafının tamamından çıplak gözle izlenebilir.",
+          "Partial": "Kısmi Ay tutulması, Ay'ın yalnızca bir kısmı en karanlık gölgeye girdiğinde olur. Ay'dan koyu bir parça ısırılmış gibi görünür, geri kalanı parlak kalır.",
+          "Penumbral": "Yarı gölge Ay tutulması, Ay'ın yalnızca Dünya'nın soluk dış gölgesinden geçmesiyle olur. Kararma hafiftir, bu yüzden birçok kişi fotoğrafları karşılaştırmadan fark edemez. Astrologlar yine de bu tarihleri tutulma noktaları olarak işaretler."
+        }
+      },
+      "tipsHeading": "Tutulmayı güvenle nasıl izlersin",
+      "tips": [
+        "Güneş tutulmasına, Güneş'in tamamen örtüldüğü kısa tamlık anları dışında, çıplak gözle, sıradan güneş gözlüğüyle ya da telefon kamerasıyla asla bakma. Sertifikalı tutulma gözlüğü ya da iğne deliği projektörü kullan ve bulunduğun yer için tutulmanın yolunu kontrol et, çünkü tamlık yalnızca dar bir şerit boyunca görülür.",
+        "Ay tutulmalarını çıplak gözle izlemek güvenlidir. Dürbün ya da küçük bir teleskop renkleri zenginleştirir, uzun pozlamayla tripoda yerleştirilmiş bir kamera kırmızı tonu yakalayabilir. Hava durumu ve Ay'ın ufkundan yüksekliği ne kadar iyi göreceğini belirler.",
+        "Astrolojiyi takip ediyorsan, birçok kişi tutulma dönemlerini büyük taahhütlerden kaçınmak ve sona eren şeyler üzerine düşünmek için bir zaman olarak görür. Bu bir gelenektir, bir gerçek değil; burada yalnızca düşünmek için sunulur."
+      ]
     }
   }
 }
