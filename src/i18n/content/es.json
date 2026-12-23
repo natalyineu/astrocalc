@@ -822,5 +822,35 @@
    "friendship": "Dos Piscis forman amigos compasivos e imaginativos que escuchan bien y rara vez juzgan. Disfrutan de los proyectos creativos, el cine, la música y las conversaciones largas y errantes, y lo dejarán todo para ayudarse a superar una mala semana. En el trabajo pueden producir ideas originales y humanas, y los clientes pueden sentirse cuidados. Las debilidades son la organización y los límites. Los plazos se deslizan, nadie quiere ser quien persiga, y las tareas que no son de nadie se quedan sin hacer. Ambos pueden evitar temas incómodos como el pago o el esfuerzo desigual, así que el resentimiento se siente pero no se expresa. El dinero puede ser difuso, con préstamos entre amigos que nadie anota. Les va mejor con alguien práctico a su lado.",
    "tips": "Anoten quién hace qué, incluidas las pequeñas tareas y los pagos, para que la fiabilidad no dependa del estado de ánimo. Practiquen decir un pequeño no y hacer una petición directa, ya que ambos tienden a insinuar y esperar. Mantengan algunas rutinas y amistades separadas, para evitar que el bajón de uno se convierta en el clima compartido. Una discusión típica es un silencio después de que uno se siente defraudado. Se desactiva nombrando la herida en un día, en una frase, y preguntando si el otro también lo ha notado. Planeen tiempo regular al aire libre o en una afición fija, y acuerden una señal de salida para cuando una conversación se esté volviendo demasiado pesada. Consulten el plan con un amigo práctico."
   }
- }
+ },
+ "method": [
+  {
+   "h": "Datos astronómicos",
+   "p": "Todas las posiciones de la Luna, el Sol y los planetas de este sitio se calculan, no se copian de una tabla. Usamos astronomy-engine, una biblioteca de código abierto (licencia MIT) que implementa algoritmos astronómicos estándar y coincide con las efemérides profesionales con una precisión de aproximadamente un minuto de arco, mucho más fina de lo que la astrología necesita. El cálculo se ejecuta en tu navegador en el caso de las calculadoras y en el momento de la compilación en el caso de los calendarios, de modo que no hay servidor, ni API de astrología de terceros, ni datos enviados a ningún sitio. Las fechas y las horas se manejan en UTC salvo que una página indique lo contrario."
+  },
+  {
+   "h": "Signo solar",
+   "p": "La calculadora del signo solar utiliza el zodiaco tropical, en el que el año se divide en doce signos de 30 grados que empiezan en el equinoccio de marzo. Cada signo abarca un intervalo de fechas, por ejemplo Aries va aproximadamente del 21 de marzo al 19 de abril. El instante exacto en que el Sol cambia de signo se desplaza hasta un día de un año a otro, así que quienes nacieron el primer o el último día de un signo (la cúspide) pueden recibir de otra fuente el signo vecino. Las páginas de cada signo para el año en curso indican los momentos reales de ingreso, calculados a partir de la posición del Sol."
+  },
+  {
+   "h": "Signo lunar y signos de los planetas",
+   "p": "El signo lunar es el signo del zodiaco que contiene la longitud eclíptica de la Luna, vista desde el centro de la Tierra, en el momento del nacimiento. La Luna atraviesa un signo más o menos cada dos días y medio, por lo que la hora de nacimiento y la zona horaria importan, y la calculadora te las pide. Las calculadoras de Venus, Marte y Mercurio funcionan igual para esos planetas. Un planeta se muestra como retrógrado cuando su longitud estaba disminuyendo, lo que comprobamos comparando su posición doce horas antes y doce horas después del momento elegido."
+  },
+  {
+   "h": "Puntuaciones de compatibilidad",
+   "p": "La compatibilidad compara únicamente dos signos solares. La puntuación parte de la relación entre los elementos: fuego con aire y tierra con agua empiezan altos, las parejas del mismo elemento empiezan algo más abajo y los elementos que no encajan empiezan en lo más bajo. Después se ajusta según el aspecto clásico, que depende de cuántos signos separan a los dos: conjunción, sextil, cuadratura, trígono, quincuncio u oposición. Los signos opuestos reciben una pequeña bonificación por complementarse, y dos signos fijos distintos pierden unos puntos por su terquedad. Las cifras de amor, amistad, comunicación y confianza usan los mismos datos con pequeños ajustes para cada categoría. No hay azar: los mismos dos signos siempre dan el mismo resultado, y cada página de pareja muestra los números utilizados. Estas reglas resumen la tradición clásica; no son un estudio estadístico de parejas reales, y la comparación de cartas natales completas diría mucho más."
+  },
+  {
+   "h": "Numerología y zodiaco chino",
+   "p": "El número del camino de vida suma por separado los dígitos del año, el mes y el día de nacimiento, reduce cada uno a una sola cifra y los vuelve a sumar, conservando sin reducir los números maestros 11, 22 y 33. El zodiaco chino no sigue el 1 de enero: el animal cambia con el Año Nuevo Lunar, que calculamos como la luna nueva que cae entre el 21 de enero y el 20 de febrero en hora de China (UTC+8). Por eso, quienes nacieron en enero o a principios de febrero se sitúan en el año del animal anterior cuando su fecha es previa a esa luna nueva."
+  },
+  {
+   "h": "Calendario lunar, retrogradaciones y eclipses",
+   "p": "El calendario lunar enumera el signo de la Luna a mediodía UTC de cada día, los momentos en que cambia de signo y las cuatro fases principales, todo calculado para el año que se muestra. Los periodos retrógrados se encuentran explorando la posición del planeta cada doce horas y afinando cada estación hasta la hora. Los eclipses proceden de la misma biblioteca, que localiza cada luna nueva y cada luna llena que se alinea con el Sol y la Tierra. Como estas fechas se calculan, puedes contrastarlas con la tabla de cualquier observatorio, y las publicamos en UTC."
+  },
+  {
+   "h": "Qué son los textos y qué no son",
+   "p": "Las descripciones de los signos, las lecturas de compatibilidad y los consejos se basan en la astrología occidental clásica y están escritos para la reflexión y el entretenimiento. La astrología no tiene ninguna evidencia científica de que prediga acontecimientos ni el carácter, y nada de lo que aquí aparece es asesoramiento médico, legal ni financiero. Intentamos que cada página diga algo concreto y útil en lugar de repetir la misma frase cambiando los nombres. Si encuentras un error, una fecha que te parezca incorrecta o una frase que induzca a confusión, escribe por favor a rumiantsevanatali@gmail.com. El sitio lo escribe y lo mantiene Nataliia Rumiantseva, y las correcciones se hacen en cuanto se confirman."
+  }
+ ]
 }

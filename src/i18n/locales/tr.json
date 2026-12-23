@@ -617,6 +617,17 @@
           "p": "Bu politikayla ilgili sorular için: rumiantsevanatali@gmail.com"
         }
       ]
+    },
+    "method": {
+      "slug": "metodoloji",
+      "title": "Metodoloji: AstroCalc verileri nasıl hesaplıyor, ne yapıyor",
+      "description": "AstroCalc'taki her hesaplayıcının, puanın ve tarihin hangi verilerden geldiğini ve tam olarak nasıl hesaplandığını bu sayfada bulabilirsin.",
+      "h1": "Metodoloji",
+      "blocks": [
+        {
+          "p": "Bu sayfa, AstroCalc'taki sayıların nereden geldiğini, her hesaplayıcının neyi yaptığını ve neyi yapmadığını anlatır; böylece sonuçları kendi başına değerlendirebilirsin."
+        }
+      ]
     }
   },
   "match": {

@@ -822,5 +822,35 @@
    "friendship": "Zwei Fische sind mitfühlende, fantasievolle Freunde, die gut zuhören und selten urteilen. Sie genießen kreative Projekte, Film, Musik und lange, schweifende Gespräche und lassen alles stehen und liegen, um einander durch eine schlechte Woche zu helfen. Bei der Arbeit können sie originelle, menschliche Ideen hervorbringen, und Kunden fühlen sich womöglich gut betreut. Die Schwächen sind Organisation und Grenzen. Fristen rutschen, keiner will derjenige sein, der hinterherläuft, und Aufgaben, die niemandem gehören, bleiben liegen. Beide meiden womöglich unangenehme Themen wie Bezahlung oder ungleichen Einsatz, sodass Groll gespürt statt ausgesprochen wird. Geld kann vage sein, mit Leihgaben unter Freunden, die niemand festhält. Am besten fahren sie mit jemandem Praktischem an der Seite.",
    "tips": "Schreibt auf, wer was tut, auch kleine Pflichten und Zahlungen, damit Verlässlichkeit nicht von der Laune abhängt. Übt, ein kleines Nein und eine direkte Bitte auszusprechen, denn beide neigen dazu, anzudeuten und zu hoffen. Behaltet einige getrennte Routinen und Freunde, damit die schlechte Stimmung des einen nicht zum gemeinsamen Wetter wird. Ein typischer Streit ist ein Schweigen, nachdem sich einer im Stich gelassen fühlt. Entschärfen lässt sich das, indem man die Verletzung binnen eines Tages in einem Satz benennt und fragt, ob der andere sie auch bemerkt hat. Plant regelmäßig Zeit im Freien oder bei einem festen Hobby ein und vereinbart ein Ausstiegssignal für den Fall, dass ein Gespräch zu schwer wird. Prüft den Plan mit einem praktischen Freund."
   }
- }
+ },
+ "method": [
+  {
+   "h": "Astronomische Daten",
+   "p": "Jede Position von Mond, Sonne und Planeten auf dieser Seite wird berechnet und nicht aus einer Tabelle abgeschrieben. Wir verwenden astronomy-engine, eine Open-Source-Bibliothek (MIT-Lizenz), die gängige astronomische Algorithmen umsetzt und mit professionellen Ephemeriden auf etwa eine Bogenminute übereinstimmt. Das ist weit genauer, als es die Astrologie je braucht. Bei den Rechnern läuft die Berechnung in deinem Browser, bei den Kalendern beim Erstellen der Seite. Es gibt also keinen Server, keine astrologische Schnittstelle eines Drittanbieters und keine Daten, die irgendwohin gesendet werden. Datum und Uhrzeit werden in UTC verarbeitet, sofern eine Seite nichts anderes angibt."
+  },
+  {
+   "h": "Sonnenzeichen",
+   "p": "Der Sonnenzeichen-Rechner nutzt den tropischen Tierkreis, in dem das Jahr in zwölf Zeichen zu je 30 Grad geteilt wird, die mit der Frühlings-Tagundnachtgleiche im März beginnen. Jedes Zeichen umfasst einen Datumsbereich, zum Beispiel der Widder etwa vom 21. März bis zum 19. April. Der genaue Zeitpunkt, an dem die Sonne das Zeichen wechselt, verschiebt sich von Jahr zu Jahr um bis zu einen Tag. Wer am ersten oder letzten Tag eines Zeichens geboren ist (an der Kuspe), bekommt deshalb bei einer anderen Quelle unter Umständen das Nachbarzeichen genannt. Die Zeichenseiten für das laufende Jahr nennen die tatsächlichen Eintrittszeitpunkte (Ingress), berechnet aus der Position der Sonne."
+  },
+  {
+   "h": "Mondzeichen und Planetenzeichen",
+   "p": "Das Mondzeichen ist das Tierkreiszeichen, in dem die ekliptikale Länge des Mondes zum Zeitpunkt der Geburt liegt, gesehen vom Erdmittelpunkt aus. Der Mond wechselt etwa alle zweieinhalb Tage das Zeichen, deshalb sind Geburtszeit und Zeitzone wichtig, und der Rechner fragt sie ab. Die Rechner für Venus, Mars und Merkur arbeiten für diese Planeten nach demselben Prinzip. Ein Planet wird als rückläufig (retrograd) angezeigt, wenn seine Länge abnahm. Das prüfen wir, indem wir seine Position zwölf Stunden vor und nach dem gewählten Zeitpunkt vergleichen."
+  },
+  {
+   "h": "Kompatibilitätswerte",
+   "p": "Die Kompatibilität vergleicht ausschließlich zwei Sonnenzeichen. Der Wert beginnt bei der Beziehung der Elemente: Feuer mit Luft und Erde mit Wasser starten hoch, Paare mit gleichem Element etwas niedriger, unpassende Elemente am niedrigsten. Danach wird er nach dem klassischen Aspekt angepasst, der davon abhängt, wie viele Zeichen die beiden auseinanderliegen: Konjunktion, Sextil, Quadrat, Trigon, Quincunx oder Opposition. Gegenüberliegende Zeichen erhalten einen kleinen Bonus, weil sie sich ergänzen, und zwei verschiedene fixe Zeichen verlieren wegen ihres Starrsinns ein paar Punkte. Die Werte für Liebe, Freundschaft, Kommunikation und Vertrauen verwenden dieselben Grundlagen mit kleinen Anpassungen je Kategorie. Zufall gibt es dabei nicht: Dieselben zwei Zeichen ergeben immer dasselbe Ergebnis, und jede Paarseite zeigt die verwendeten Zahlen. Diese Regeln fassen die klassische Tradition zusammen. Sie sind keine statistische Untersuchung echter Paare, und ein vollständiger Horoskopvergleich würde deutlich mehr aussagen."
+  },
+  {
+   "h": "Numerologie und das chinesische Tierkreiszeichen",
+   "p": "Die Lebenszahl entsteht, indem Geburtsjahr, -monat und -tag getrennt auf ihre Quersumme gebracht, jeweils auf eine einstellige Zahl reduziert und dann erneut addiert werden. Die Meisterzahlen 11, 22 und 33 bleiben dabei unreduziert. Das chinesische Tierkreiszeichen richtet sich nicht nach dem 1. Januar: Das Tier wechselt mit dem Mondneujahr, das wir als den Neumond zwischen dem 21. Januar und dem 20. Februar in chinesischer Zeit (UTC+8) berechnen. Wer im Januar oder Anfang Februar geboren ist, wird deshalb dem vorherigen Tierjahr zugeordnet, wenn sein Datum vor diesem Neumond liegt."
+  },
+  {
+   "h": "Mondkalender, Rückläufigkeiten und Finsternisse",
+   "p": "Der Mondkalender listet für jeden Tag das Zeichen des Mondes um 12 Uhr UTC auf, die Zeitpunkte seiner Zeichenwechsel und die vier Hauptphasen, jeweils für das angezeigte Jahr berechnet. Rückläufige Phasen finden wir, indem wir die Position des Planeten alle zwölf Stunden abtasten und jeden Stillstand (Station) auf die Stunde genau eingrenzen. Finsternisse stammen aus derselben Bibliothek, die jeden Neu- und Vollmond findet, bei dem Sonne, Mond und Erde in einer Linie stehen. Da diese Daten berechnet sind, kannst du sie mit der Tabelle jeder Sternwarte vergleichen, und wir veröffentlichen sie in UTC."
+  },
+  {
+   "h": "Was die Texte sind und was nicht",
+   "p": "Die Zeichenbeschreibungen, Kompatibilitätsdeutungen und Tipps stützen sich auf die klassische westliche Astrologie und sind zur Reflexion und Unterhaltung geschrieben. Für die Astrologie gibt es keinen wissenschaftlichen Beleg, dass sie Ereignisse oder Charakter vorhersagt, und nichts hier ist medizinische, rechtliche oder finanzielle Beratung. Wir bemühen uns, dass jede Seite etwas Konkretes und Nützliches sagt, statt denselben Satz mit anderen Namen zu wiederholen. Wenn du einen Fehler findest, ein Datum, das falsch aussieht, oder einen irreführenden Satz, schreib bitte an rumiantsevanatali@gmail.com. Die Seite wird von Nataliia Rumiantseva geschrieben und betreut, und Korrekturen erfolgen, sobald sie bestätigt sind."
+  }
+ ]
 }

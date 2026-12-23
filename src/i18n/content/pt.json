@@ -822,5 +822,35 @@
    "friendship": "Dois Peixes formam amigos compassivos e imaginativos, que escutam bem e raramente julgam. Gostam de projetos criativos, cinema, música e conversas longas e sinuosas, e largam tudo para ajudar um ao outro numa semana ruim. No trabalho, podem produzir ideias originais e humanas, e os clientes podem se sentir bem cuidados. As fraquezas são a organização e os limites. Os prazos escorregam, ninguém quer ser quem cobra, e as tarefas que não pertencem a ninguém ficam por fazer. Ambos podem evitar assuntos constrangedores, como pagamento ou esforço desigual, então o ressentimento é sentido e não dito. O dinheiro pode ser vago, com empréstimos entre amigos que ninguém registra. Vão melhor com alguém prático ao lado.",
    "tips": "Anotem quem faz o quê, incluindo pequenas tarefas e pagamentos, para que a confiabilidade não dependa do humor. Pratiquem dizer um pequeno não e fazer um pedido direto, já que ambos tendem a insinuar e esperar. Mantenham algumas rotinas e amigos separados, para que o humor baixo de um não vire o tempo de ambos. Uma discussão típica é um silêncio depois que um se sente decepcionado. Para desarmar, nomeiem a mágoa dentro de um dia, em uma frase, e perguntem se o outro também a percebeu. Planejem um tempo regular ao ar livre ou num hobby fixo, e combinem um sinal de saída para quando a conversa estiver pesada demais. Mostrem o plano a um amigo prático."
   }
- }
+ },
+ "method": [
+  {
+   "h": "Dados astronômicos",
+   "p": "Todas as posições da Lua, do Sol e dos planetas neste site são calculadas, e não copiadas de uma tabela. Usamos a astronomy-engine, uma biblioteca de código aberto (licença MIT) que implementa algoritmos astronômicos padrão e concorda com as efemérides profissionais até cerca de um minuto de arco, uma precisão muito maior do que qualquer astrologia exige. O cálculo roda no seu navegador, no caso das calculadoras, e durante a geração do site, no caso dos calendários. Por isso não existe servidor, nem API de astrologia de terceiros, nem envio de dados para lugar nenhum. Datas e horários são tratados em UTC, a menos que a página indique outra coisa."
+  },
+  {
+   "h": "Signo solar",
+   "p": "A calculadora de signo solar usa o zodíaco tropical, em que o ano é dividido em doze signos de 30 graus, começando no equinócio de março. Cada signo cobre um intervalo de datas, por exemplo Áries, de cerca de 21 de março a 19 de abril. O momento exato em que o Sol muda de signo varia até um dia de um ano para outro, então quem nasceu no primeiro ou no último dia de um signo (a cúspide) pode receber de outra fonte o signo vizinho. As páginas de signos do ano corrente trazem os momentos reais de ingresso, calculados a partir da posição do Sol."
+  },
+  {
+   "h": "Signo lunar e signos dos planetas",
+   "p": "O signo lunar é o signo do zodíaco que contém a longitude eclíptica da Lua, vista do centro da Terra, no momento do nascimento. A Lua atravessa um signo em aproximadamente dois dias e meio, por isso o horário de nascimento e o fuso horário importam, e a calculadora pede essas informações. As calculadoras de Vênus, Marte e Mercúrio funcionam do mesmo modo para esses planetas. Um planeta aparece como retrógrado quando sua longitude estava diminuindo, o que verificamos comparando a posição dele doze horas antes e doze horas depois do momento escolhido."
+  },
+  {
+   "h": "Pontuações de compatibilidade",
+   "p": "A compatibilidade compara apenas dois signos solares. A pontuação parte da relação entre os elementos: fogo com ar e terra com água começam altos, pares do mesmo elemento começam um pouco abaixo, e elementos incompatíveis começam mais baixo. Depois ela é ajustada pelo aspecto clássico, que depende de quantos signos separam os dois: conjunção, sextil, quadratura, trígono, quincúncio ou oposição. Signos opostos recebem um pequeno bônus por se complementarem, e dois signos fixos diferentes perdem alguns pontos por teimosia. Os valores de amor, amizade, comunicação e confiança usam os mesmos dados, com pequenos ajustes para cada categoria. Não há aleatoriedade: os mesmos dois signos sempre dão o mesmo resultado, e cada página de par mostra os números usados. Essas regras resumem a tradição clássica e não são um estudo estatístico com casais reais. Uma comparação completa de mapas diria muito mais."
+  },
+  {
+   "h": "Numerologia e zodíaco chinês",
+   "p": "O número do caminho de vida soma separadamente os dígitos do ano, do mês e do dia de nascimento, reduz cada resultado a um único dígito e soma tudo de novo, mantendo sem redução os números mestres 11, 22 e 33. O zodíaco chinês não segue o 1º de janeiro: o animal muda no Ano Novo Lunar, que calculamos como a lua nova entre 21 de janeiro e 20 de fevereiro no horário da China (UTC+8). Por isso, quem nasceu em janeiro ou no início de fevereiro é colocado no ano do animal anterior quando a data cai antes dessa lua nova."
+  },
+  {
+   "h": "Calendário lunar, retrogradações e eclipses",
+   "p": "O calendário lunar lista o signo da Lua ao meio-dia UTC de cada dia, os momentos em que ela muda de signo e as quatro fases principais, tudo calculado para o ano exibido. Os períodos de retrogradação são encontrados varrendo a posição do planeta a cada doze horas e refinando cada estação até a hora exata. Os eclipses vêm da mesma biblioteca, que identifica cada lua nova e cheia alinhada com o Sol e a Terra. Como essas datas são calculadas, você pode conferi-las em qualquer tabela de observatório, e nós as publicamos em UTC."
+  },
+  {
+   "h": "O que os textos são e o que não são",
+   "p": "As descrições dos signos, as leituras de compatibilidade e as dicas se baseiam na astrologia ocidental clássica e foram escritas para reflexão e entretenimento. A astrologia não tem comprovação científica de que preveja acontecimentos ou o caráter de alguém, e nada aqui constitui aconselhamento médico, jurídico ou financeiro. Procuramos fazer com que cada página diga algo específico e útil, em vez de repetir a mesma frase trocando os nomes. Se você encontrar um erro, uma data que pareça errada ou uma frase que induza ao engano, escreva para rumiantsevanatali@gmail.com. O site é escrito e mantido por Nataliia Rumiantseva, e as correções são feitas assim que confirmadas."
+  }
+ ]
 }

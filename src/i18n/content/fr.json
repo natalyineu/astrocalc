@@ -822,5 +822,35 @@
    "friendship": "Deux Poissons font des amis compatissants et imaginatifs qui écoutent bien et jugent rarement. Ils aiment les projets créatifs, le cinéma, la musique et les longues conversations vagabondes, et lâcheront tout pour s'aider à traverser une mauvaise semaine. Au travail, ils peuvent produire des idées originales et humaines, et les clients peuvent se sentir pris en charge. Les faiblesses sont l'organisation et les limites. Les échéances glissent, personne ne veut être celui qui relance, et les tâches qui n'appartiennent à personne restent faites par personne. Tous deux peuvent éviter les sujets gênants comme la rémunération ou l'inégalité d'effort, si bien que la rancœur est ressentie plutôt qu'exprimée. L'argent peut rester flou, avec des prêts entre amis que personne ne note. Ils s'en sortent mieux avec quelqu'un de pratique à leurs côtés.",
    "tips": "Notez qui fait quoi, y compris les petites corvées et les paiements, pour que la fiabilité ne dépende pas de l'humeur. Exercez-vous à dire un petit non et à formuler une demande directe, car tous deux ont tendance à faire des allusions et à espérer. Gardez quelques routines et amis séparés, pour que l'humeur sombre de l'un ne devienne pas le temps qu'il fait pour les deux. Une dispute typique est un silence après que l'un s'est senti déçu. Désamorcez-la en nommant la blessure dans la journée, en une phrase, et en demandant si l'autre l'a ressentie aussi. Prévoyez du temps régulier en plein air ou autour d'un loisir fixe, et convenez d'un signal de sortie quand une conversation devient trop lourde. Vérifiez le plan auprès d'un ami pratique."
   }
- }
+ },
+ "method": [
+  {
+   "h": "Données astronomiques",
+   "p": "Chaque position de la Lune, du Soleil et des planètes sur ce site est calculée, et non recopiée dans un tableau. Nous utilisons astronomy-engine, une bibliothèque open source (licence MIT) qui met en œuvre des algorithmes astronomiques standard et concorde avec les éphémérides professionnelles à environ une minute d'arc près, ce qui est bien plus précis que ce dont l'astrologie a besoin. Le calcul s'effectue dans votre navigateur pour les calculateurs et lors de la construction du site pour les calendriers : il n'y a donc ni serveur, ni API d'astrologie tierce, ni donnée envoyée où que ce soit. Les dates et les heures sont traitées en UTC, sauf indication contraire sur la page."
+  },
+  {
+   "h": "Signe solaire",
+   "p": "Le calculateur de signe solaire utilise le zodiaque tropical, dans lequel l'année est divisée en douze signes de 30 degrés qui commencent à l'équinoxe de mars. Chaque signe couvre une plage de dates, par exemple le Bélier du 21 mars au 19 avril environ. Le moment exact où le Soleil change de signe se décale jusqu'à un jour d'une année à l'autre : les personnes nées le premier ou le dernier jour d'un signe (la cuspide) peuvent donc se voir attribuer le signe voisin par une autre source. Les pages des signes pour l'année en cours indiquent les véritables moments d'ingression, calculés à partir de la position du Soleil."
+  },
+  {
+   "h": "Signe lunaire et signes des planètes",
+   "p": "Le signe lunaire est le signe du zodiaque qui contient la longitude écliptique de la Lune, vue depuis le centre de la Terre, au moment de la naissance. La Lune change de signe environ tous les deux jours et demi : l'heure de naissance et le fuseau horaire comptent donc, et le calculateur vous les demande. Les calculateurs de Vénus, de Mars et de Mercure fonctionnent de la même manière pour ces planètes. Une planète est indiquée comme rétrograde lorsque sa longitude diminuait, ce que nous vérifions en comparant sa position douze heures avant et douze heures après l'instant choisi."
+  },
+  {
+   "h": "Scores de compatibilité",
+   "p": "La compatibilité compare uniquement deux signes solaires. Le score part de la relation entre les éléments : le feu avec l'air et la terre avec l'eau démarrent haut, les paires du même élément démarrent un peu plus bas, et les éléments mal assortis démarrent le plus bas. Il est ensuite ajusté selon l'aspect classique, qui dépend du nombre de signes séparant les deux : conjonction, sextile, carré, trigone, quinconce ou opposition. Les signes opposés reçoivent un petit bonus parce qu'ils se complètent, et deux signes fixes différents perdent quelques points pour cause d'entêtement. Les chiffres d'amour, d'amitié, de communication et de confiance utilisent les mêmes données avec de légers ajustements pour chaque catégorie. Il n'y a aucun hasard : les deux mêmes signes donnent toujours le même résultat, et chaque page de paire affiche les chiffres utilisés. Ces règles résument la tradition classique ; ce n'est pas une étude statistique de vrais couples, et une comparaison complète de thèmes en dirait beaucoup plus."
+  },
+  {
+   "h": "Numérologie et horoscope chinois",
+   "p": "Le chemin de vie additionne séparément les chiffres de l'année, du mois et du jour de naissance, réduit chacun à un seul chiffre, puis les additionne de nouveau, en conservant les nombres maîtres 11, 22 et 33 sans les réduire. L'horoscope chinois ne suit pas le 1er janvier : l'animal change au Nouvel An lunaire, que nous calculons comme la nouvelle lune survenant entre le 21 janvier et le 20 février à l'heure de Chine (UTC+8). Les personnes nées en janvier ou début février sont donc rattachées à l'année de l'animal précédent lorsque leur date précède cette nouvelle lune."
+  },
+  {
+   "h": "Calendrier lunaire, rétrogradations et éclipses",
+   "p": "Le calendrier lunaire indique le signe de la Lune à midi UTC pour chaque jour, les moments où elle change de signe et les quatre phases principales, le tout calculé pour l'année affichée. Les périodes de rétrogradation sont trouvées en examinant la position de la planète toutes les douze heures, puis en affinant chaque station à l'heure près. Les éclipses proviennent de la même bibliothèque, qui repère chaque nouvelle et pleine lune alignée avec le Soleil et la Terre. Comme ces dates sont calculées, vous pouvez les comparer avec le tableau de n'importe quel observatoire, et nous les publions en UTC."
+  },
+  {
+   "h": "Ce que sont les textes, et ce qu'ils ne sont pas",
+   "p": "Les descriptions des signes, les lectures de compatibilité et les conseils s'appuient sur l'astrologie occidentale classique et sont rédigés pour la réflexion et le divertissement. L'astrologie n'a aucune preuve scientifique de sa capacité à prédire des événements ou le caractère, et rien ici ne constitue un conseil médical, juridique ou financier. Nous essayons de faire dire à chaque page quelque chose de précis et d'utile plutôt que de répéter la même phrase avec des noms différents. Si vous trouvez une erreur, une date qui semble fausse ou une phrase trompeuse, écrivez à rumiantsevanatali@gmail.com. Le site est rédigé et tenu à jour par Nataliia Rumiantseva, et les corrections sont apportées dès qu'elles sont confirmées."
+  }
+ ]
 }

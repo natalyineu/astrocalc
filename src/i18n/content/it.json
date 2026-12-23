@@ -822,5 +822,35 @@
    "friendship": "Due Pesci sono amici compassionevoli e fantasiosi, che ascoltano bene e raramente giudicano. Amano i progetti creativi, il cinema, la musica e le lunghe conversazioni vagabonde, e lasceranno tutto per aiutarsi ad attraversare una brutta settimana. Al lavoro possono produrre idee originali e umane, e i clienti possono sentirsi accuditi. Le debolezze sono l'organizzazione e i confini. Le scadenze scivolano, nessuno vuole essere quello che sollecita, e i compiti che non appartengono a nessuno restano non fatti. Entrambi possono evitare argomenti scomodi come la paga o lo sforzo diseguale, quindi il risentimento viene provato più che espresso. Il denaro può essere vago, con prestiti fra amici che nessuno registra. Funzionano meglio con una persona pratica al fianco.",
    "tips": "Scrivete chi fa cosa, comprese le piccole faccende e i pagamenti, così l'affidabilità non dipende dall'umore. Esercitatevi a dire un piccolo no e una richiesta diretta, dato che entrambi tendono ad alludere e a sperare. Mantenete alcune routine e amicizie separate, per evitare che l'umore basso di uno diventi il tempo di entrambi. Un litigio tipico è un silenzio dopo che uno si sente deluso. Per disinnescarlo, date un nome alla ferita entro un giorno, in una frase, e chiedete se anche l'altro l'ha notata. Pianificate un tempo regolare all'aperto o dedicato a un hobby fisso, e concordate un segnale di uscita per quando una conversazione si fa troppo pesante. Verificate il piano con un amico pratico."
   }
- }
+ },
+ "method": [
+  {
+   "h": "Dati astronomici",
+   "p": "Ogni posizione della Luna, del Sole e dei pianeti su questo sito è calcolata, non copiata da una tabella. Usiamo astronomy-engine, una libreria open source (licenza MIT) che implementa algoritmi astronomici standard e concorda con le effemeridi professionali entro circa un minuto d'arco, un'approssimazione molto più fine di quanto serva all'astrologia. Il calcolo avviene nel tuo browser per i calcolatori e al momento della compilazione per i calendari, quindi non c'è nessun server, nessuna API astrologica di terze parti e nessun dato inviato altrove. Date e orari sono gestiti in UTC, salvo diversa indicazione nella pagina."
+  },
+  {
+   "h": "Segno solare",
+   "p": "Il calcolatore del segno solare usa lo zodiaco tropicale, in cui l'anno è diviso in dodici segni di 30 gradi che iniziano all'equinozio di marzo. Ogni segno copre un intervallo di date, per esempio l'Ariete va circa dal 21 marzo al 19 aprile. Il momento esatto in cui il Sole cambia segno si sposta fino a un giorno da un anno all'altro, perciò chi è nato il primo o l'ultimo giorno di un segno (la cuspide) può sentirsi indicare da un'altra fonte il segno vicino. Le pagine dei segni per l'anno in corso riportano gli ingressi reali, calcolati dalla posizione del Sole."
+  },
+  {
+   "h": "Segno lunare e segni dei pianeti",
+   "p": "Il segno lunare è il segno zodiacale che contiene la longitudine eclittica della Luna, vista dal centro della Terra, nel momento della nascita. La Luna attraversa un segno più o meno ogni due giorni e mezzo, quindi l'ora di nascita e il fuso orario contano, e il calcolatore te li chiede. I calcolatori di Venere, Marte e Mercurio funzionano allo stesso modo per quei pianeti. Un pianeta è indicato come retrogrado quando la sua longitudine era in diminuzione, cosa che verifichiamo confrontando la sua posizione dodici ore prima e dodici ore dopo il momento scelto."
+  },
+  {
+   "h": "Punteggi di compatibilità",
+   "p": "La compatibilità confronta soltanto due segni solari. Il punteggio parte dal rapporto tra gli elementi: fuoco con aria e terra con acqua partono alti, le coppie con lo stesso elemento partono un po' più in basso e gli elementi non affini partono più in basso di tutti. Poi viene corretto in base all'aspetto classico, che dipende da quanti segni separano i due: congiunzione, sestile, quadrato, trigono, quinconce od opposizione. I segni opposti ricevono un piccolo bonus perché si completano a vicenda, mentre due segni fissi diversi perdono qualche punto per via dell'ostinazione. I valori di amore, amicizia, comunicazione e fiducia usano gli stessi dati con piccoli aggiustamenti per ogni categoria. Non c'è nulla di casuale: gli stessi due segni danno sempre lo stesso risultato, e ogni pagina di coppia mostra i numeri usati. Queste regole riassumono la tradizione classica; non sono uno studio statistico su coppie reali, e un confronto completo dei temi natali direbbe molto di più."
+  },
+  {
+   "h": "Numerologia e zodiaco cinese",
+   "p": "Il numero del cammino di vita somma separatamente le cifre dell'anno, del mese e del giorno di nascita, riduce ciascun risultato a una sola cifra e le somma di nuovo, lasciando intatti i numeri maestri 11, 22 e 33. Lo zodiaco cinese non segue il 1° gennaio: l'animale cambia al Capodanno lunare, che calcoliamo come la luna nuova compresa tra il 21 gennaio e il 20 febbraio nell'ora della Cina (UTC+8). Chi è nato a gennaio o all'inizio di febbraio viene quindi collocato nell'anno dell'animale precedente se la sua data cade prima di quella luna nuova."
+  },
+  {
+   "h": "Calendario lunare, retrogradazioni ed eclissi",
+   "p": "Il calendario lunare elenca il segno della Luna a mezzogiorno UTC per ogni giorno, i momenti in cui cambia segno e le quattro fasi principali, tutto calcolato per l'anno mostrato. I periodi di retrogradazione si trovano scandagliando la posizione del pianeta ogni dodici ore e affinando ogni stazione fino all'ora. Le eclissi provengono dalla stessa libreria, che individua ogni luna nuova e piena allineata con il Sole e la Terra. Poiché queste date sono calcolate, puoi confrontarle con la tabella di qualsiasi osservatorio, e le pubblichiamo in UTC."
+  },
+  {
+   "h": "Che cosa sono i testi e che cosa non sono",
+   "p": "Le descrizioni dei segni, le letture di compatibilità e i consigli si ispirano all'astrologia occidentale classica e sono scritti per la riflessione e l'intrattenimento. L'astrologia non ha alcuna prova scientifica di saper prevedere eventi o carattere, e nulla qui costituisce un consiglio medico, legale o finanziario. Cerchiamo di far dire a ogni pagina qualcosa di specifico e utile, invece di ripetere la stessa frase cambiando i nomi. Se trovi un errore, una data che ti sembra sbagliata o una frase che induce in errore, scrivi a rumiantsevanatali@gmail.com. Il sito è scritto e mantenuto da Nataliia Rumiantseva, e le correzioni vengono fatte appena sono confermate."
+  }
+ ]
 }

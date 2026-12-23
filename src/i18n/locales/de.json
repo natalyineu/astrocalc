@@ -617,6 +617,17 @@
           "p": "Fragen zu dieser Erklärung: rumiantsevanatali@gmail.com"
         }
       ]
+    },
+    "method": {
+      "slug": "methodik",
+      "title": "Methodik: So berechnet AstroCalc Zeichen und Daten",
+      "description": "Woher die Daten stammen und wie jeder Rechner, jeder Wert und jedes Datum auf AstroCalc berechnet wird, nachvollziehbar erklärt.",
+      "h1": "Methodik",
+      "blocks": [
+        {
+          "p": "Diese Seite erklärt, woher die Zahlen auf AstroCalc stammen, was jeder Rechner leistet und was nicht, damit du die Ergebnisse selbst einschätzen kannst."
+        }
+      ]
     }
   },
   "match": {

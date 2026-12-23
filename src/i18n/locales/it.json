@@ -617,6 +617,17 @@
           "p": "Domande su questa informativa: rumiantsevanatali@gmail.com"
         }
       ]
+    },
+    "method": {
+      "slug": "metodologia",
+      "title": "Metodologia: come calcola AstroCalc i dati astrologici",
+      "description": "Da dove provengono i dati e come vengono calcolati ogni calcolatore, punteggio e data di AstroCalc, in modo chiaro e verificabile.",
+      "h1": "Metodologia",
+      "blocks": [
+        {
+          "p": "Questa pagina spiega da dove arrivano i numeri di AstroCalc, che cosa fa ciascun calcolatore e che cosa non fa, così puoi valutare tu stesso i risultati."
+        }
+      ]
     }
   },
   "match": {

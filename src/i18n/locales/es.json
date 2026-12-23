@@ -617,6 +617,17 @@
           "p": "Preguntas sobre esta política: rumiantsevanatali@gmail.com"
         }
       ]
+    },
+    "method": {
+      "slug": "metodologia",
+      "title": "Metodología: cómo calcula AstroCalc cada resultado",
+      "description": "De dónde proceden los datos y cómo se calculan todas las calculadoras, puntuaciones y fechas de AstroCalc, explicado paso a paso.",
+      "h1": "Metodología",
+      "blocks": [
+        {
+          "p": "Esta página explica de dónde salen los números de AstroCalc, qué hace cada calculadora y qué no hace, para que puedas juzgar los resultados por ti mismo."
+        }
+      ]
     }
   },
   "match": {
