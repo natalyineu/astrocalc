@@ -1021,5 +1021,19 @@
     "lineWhole": "{planet}在整個 {year} 年都位在{sign}。",
     "none": "{year} 年間，火星、木星、土星、天王星、海王星與冥王星都不會進入{sign}。",
     "note": "火星移動較快，逆行時可能在同一星座出現兩次，外行星則會停留數月或數年。"
+  },
+  "pairRank": {
+    "heading": "{a}與{b}在所有星座配對中的排名",
+    "rank": "這組配對的綜合分數為 {score}%，在 {total} 種星座組合中排名第 {rank}。每一組配對都依照同一套公開規則計分，因此你可以直接比較任意兩個頁面。",
+    "areas": "這組配對最強的面向是{best}({bestValue}%)，最弱的是{worst}({worstValue}%)。建議先從較弱的面向下功夫，因為小小的習慣調整在那裡最能帶來改變。",
+    "areasEven": "四個面向都是 {value}%，沒有哪一項特別強或特別弱。",
+    "partners": "依分數來看，{sign}最合拍的三個星座是{list}。",
+    "item": "{name}({score}%)"
+  },
+  "signPartners": {
+    "heading": "{sign}最合與最需磨合的配對",
+    "best": "以綜合分數來看，{sign}與{list}最為合拍。",
+    "hardest": "對{sign}來說，最需要用心經營的組合是{list}。分數較低不代表關係不好，只是需要更多的調整與磨合。",
+    "item": "{name}({score}%)"
   }
 }

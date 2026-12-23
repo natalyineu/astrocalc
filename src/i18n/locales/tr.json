@@ -1021,5 +1021,19 @@
     "lineWhole": "{planet}, {year} boyunca tüm yıl {sign} burcundadır.",
     "none": "Mars, Jüpiter, Satürn, Uranüs, Neptün ve Plüton'dan hiçbiri {year} yılında {sign} burcunda zaman geçirmez.",
     "note": "Mars hızlı hareket eder ve geri harekete geçtiğinde aynı burçta iki kez görünebilir; dış gezegenler ise aylarca ya da yıllarca kalır."
+  },
+  "pairRank": {
+    "heading": "Tüm çiftler arasında {a} ve {b} eşleşmesinin yeri",
+    "rank": "%{score} genel puanla bu eşleşme, {total} burç kombinasyonu arasında {rank}. sırada yer alıyor. Sıralama her çift için aynı yayımlanmış kurallara dayanır, bu yüzden istediğin iki sayfayı doğrudan karşılaştırabilirsin.",
+    "areas": "Bu çiftin en güçlü alanı {best} (%{bestValue}), en zayıf alanı ise {worst} (%{worstValue}). Önce zayıf alana odaklan, çünkü küçük alışkanlıklar en çok orada fark yaratır.",
+    "areasEven": "Dört alanın hepsi %{value} düzeyinde, yani öne çıkan güçlü ya da zayıf bir alan yok.",
+    "partners": "Puana göre {sign} için en iyi üç partner: {list}.",
+    "item": "{name} (%{score})"
+  },
+  "signPartners": {
+    "heading": "{sign} için en iyi ve en zorlu eşleşmeler",
+    "best": "Genel puana göre {sign} en iyi şu burçlarla eşleşir: {list}.",
+    "hardest": "{sign} için en zorlayıcı kombinasyonlar şunlar: {list}. Düşük puan kötü bir ilişki anlamına gelmez, yalnızca daha fazla uyum gerektiğini gösterir.",
+    "item": "{name} (%{score})"
   }
 }

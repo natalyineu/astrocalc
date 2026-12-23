@@ -1021,5 +1021,19 @@
     "lineWhole": "{planet} steht das ganze Jahr {year} im Zeichen {sign}.",
     "none": "Weder Mars noch Jupiter, Saturn, Uranus, Neptun oder Pluto halten sich im Jahr {year} im Zeichen {sign} auf.",
     "note": "Mars bewegt sich schnell und kann in einem Zeichen zweimal auftauchen, wenn er rückläufig wird, während die äußeren Planeten Monate oder Jahre bleiben."
+  },
+  "pairRank": {
+    "heading": "So schneiden {a} und {b} im Vergleich aller Paare ab",
+    "rank": "Mit einem Gesamtwert von {score}% belegt diese Kombination Platz {rank} von {total} Zeichenkombinationen. Die Rangfolge beruht für jedes Paar auf denselben veröffentlichten Regeln, sodass du zwei beliebige Seiten direkt vergleichen kannst.",
+    "areas": "Der stärkste Bereich dieses Paares ist {best} ({bestValue}%), der schwächste {worst} ({worstValue}%). Kümmere dich zuerst um den schwächeren Bereich, denn dort verändern kleine Gewohnheiten am meisten.",
+    "areasEven": "Alle vier Bereiche liegen bei {value}%, daher sticht kein Bereich als stärker oder schwächer hervor.",
+    "partners": "Die drei besten Partner für {sign} sind nach Wertung: {list}.",
+    "item": "{name} ({score}%)"
+  },
+  "signPartners": {
+    "heading": "Die besten und schwierigsten Kombinationen für {sign}",
+    "best": "Nach Gesamtwert passt {sign} am besten zu: {list}.",
+    "hardest": "Am anspruchsvollsten sind für {sign} diese Kombinationen: {list}. Ein niedrigerer Wert bedeutet keine schlechte Beziehung, nur dass mehr gegenseitige Anpassung nötig ist.",
+    "item": "{name} ({score}%)"
   }
 }

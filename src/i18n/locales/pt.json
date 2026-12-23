@@ -1021,5 +1021,19 @@
     "lineWhole": "{planet} fica em {sign} durante todo {year}.",
     "none": "Nenhum entre Marte, Júpiter, Saturno, Urano, Netuno e Plutão passa por {sign} durante {year}.",
     "note": "Marte se move depressa e pode aparecer duas vezes no mesmo signo quando fica retrógrado, enquanto os planetas externos permanecem por meses ou anos."
+  },
+  "pairRank": {
+    "heading": "Onde {a} e {b} se posicionam entre todos os pares",
+    "rank": "Com uma pontuação geral de {score}%, esta combinação ocupa a posição {rank} entre {total} combinações de signos. O ranking segue as mesmas regras publicadas para todos os pares, então você pode comparar duas páginas quaisquer diretamente.",
+    "areas": "A área mais forte deste par é {best} ({bestValue}%) e a mais fraca é {worst} ({worstValue}%). Comece pela área mais fraca, porque é nela que pequenos hábitos fazem mais diferença.",
+    "areasEven": "As quatro áreas estão em {value}%, então nenhuma se destaca como mais forte ou mais fraca.",
+    "partners": "Os três melhores parceiros para {sign}, pela pontuação, são {list}.",
+    "item": "{name} ({score}%)"
+  },
+  "signPartners": {
+    "heading": "Melhores e mais difíceis combinações para {sign}",
+    "best": "Pela pontuação geral, {sign} combina melhor com {list}.",
+    "hardest": "As combinações mais exigentes para {sign} são {list}. Uma pontuação mais baixa não significa uma relação ruim, apenas que é preciso mais ajuste.",
+    "item": "{name} ({score}%)"
   }
 }

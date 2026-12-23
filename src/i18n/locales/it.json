@@ -1021,5 +1021,19 @@
     "lineWhole": "{planet} è in {sign} per tutto il {year}.",
     "none": "Né Marte, né Giove, né Saturno, né Urano, né Nettuno, né Plutone trascorrono del tempo in {sign} nel {year}.",
     "note": "Marte si muove in fretta e può comparire due volte nello stesso segno quando diventa retrogrado, mentre i pianeti esterni restano per mesi o anni."
+  },
+  "pairRank": {
+    "heading": "Dove si colloca la coppia {a} e {b} tra tutte le combinazioni",
+    "rank": "Con un punteggio complessivo del {score}%, questa coppia è al numero {rank} su {total} combinazioni di segni. Le posizioni si basano per ogni coppia sulle stesse regole pubblicate, quindi puoi confrontare direttamente due pagine qualsiasi.",
+    "areas": "L'area più forte di questa coppia è {best} ({bestValue}%) e la più debole è {worst} ({worstValue}%). Parti dall'area più debole, perché è lì che le piccole abitudini cambiano di più.",
+    "areasEven": "Tutte e quattro le aree sono al {value}%, quindi nessuna spicca come più forte o più debole.",
+    "partners": "I tre migliori partner per {sign} in base al punteggio sono {list}.",
+    "item": "{name} ({score}%)"
+  },
+  "signPartners": {
+    "heading": "Le intese migliori e più difficili per {sign}",
+    "best": "In base al punteggio complessivo, {sign} si abbina meglio con {list}.",
+    "hardest": "Le combinazioni più impegnative per {sign} sono {list}. Un punteggio più basso non indica una brutta relazione, solo che serve più adattamento.",
+    "item": "{name} ({score}%)"
   }
 }

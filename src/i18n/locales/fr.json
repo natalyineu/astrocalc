@@ -1021,5 +1021,19 @@
     "lineWhole": "{planet} est en {sign} pendant toute l'année {year}.",
     "none": "Ni Mars, ni Jupiter, ni Saturne, ni Uranus, ni Neptune, ni Pluton ne passent par {sign} en {year}.",
     "note": "Mars se déplace vite et peut apparaître deux fois dans un même signe lorsqu'elle devient rétrograde, tandis que les planètes extérieures y restent des mois, voire des années."
+  },
+  "pairRank": {
+    "heading": "Où se situent {a} et {b} parmi toutes les associations",
+    "rank": "Avec un score global de {score} %, cette association se classe au rang {rank} sur {total} combinaisons de signes. Le classement repose sur les mêmes règles publiées pour chaque duo, ce qui permet de comparer directement n'importe quelles pages.",
+    "areas": "Le point le plus fort de ce duo est {best} ({bestValue} %) et le plus faible est {worst} ({worstValue} %). Commencez par travailler le point faible, car ce sont de petites habitudes qui y changent le plus les choses.",
+    "areasEven": "Les quatre domaines sont à {value} %, aucun ne se détache donc comme plus fort ou plus faible.",
+    "partners": "Les trois meilleurs partenaires du signe {sign}, selon le score, sont {list}.",
+    "item": "{name} ({score} %)"
+  },
+  "signPartners": {
+    "heading": "Les meilleures et les plus difficiles associations du signe {sign}",
+    "best": "Selon le score global, le signe {sign} s'accorde le mieux avec {list}.",
+    "hardest": "Les combinaisons les plus exigeantes pour le signe {sign} sont {list}. Un score plus bas ne signifie pas une mauvaise relation, seulement qu'il faut davantage d'ajustements.",
+    "item": "{name} ({score} %)"
   }
 }
