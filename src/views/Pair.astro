@@ -76,5 +76,9 @@ const extraParts = (c.parts.opposite ? fmt(pf.extraOpposite, { n: c.parts.opposi
   )}
   <Sections items={extra} />
   <Faq heading={t.ui.faq} items={faq} />
+  <p>
+    <a href={pageUrl(locale, `sign:${aId}`)}>{A.symbol} {A.name}: {t.ui.readProfile}</a>
+    {!same && <> · <a href={pageUrl(locale, `sign:${bId}`)}>{B.symbol} {B.name}: {t.ui.readProfile}</a></>}
+  </p>
   <p><a href={pageUrl(locale, 'tool:compatibility')}>{t.ui.checkAnother}</a></p>
 </Base>
