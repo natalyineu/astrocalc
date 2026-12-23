@@ -957,5 +957,58 @@
         "Astrolojiyi takip ediyorsan, birçok kişi tutulma dönemlerini büyük taahhütlerden kaçınmak ve sona eren şeyler üzerine düşünmek için bir zaman olarak görür. Bu bir gelenektir, bir gerçek değil; burada yalnızca düşünmek için sunulur."
       ]
     }
+  },
+  "pairFacts": {
+    "heading": "{a} ve {b} zodyak çemberinde nasıl konumlanır",
+    "distance": "{a} ve {b} zodyak üzerinde birbirinden {deg} derece uzaktadır; astrologlar buna {aspect} açısı der.",
+    "distanceSame": "İki kişi de {a} burcunda olduğu için aralarındaki açı {aspect} açısıdır: aynı enerji, iki katına çıkmış halde.",
+    "aspectsHeading": "Bu açı ne anlama gelir",
+    "aspects": {
+      "conjunction": {
+        "name": "kavuşum",
+        "text": "Kavuşum, aynı burçta olan iki kişiyi bir araya getirir. Dünyaya aynı şekilde tepki verdikleri için birbirlerini anında anlarlar; bu hem rahatlık hem de risktir: ortak güçler büyür, ortak kör noktalar da öyle. Her iki tarafın da ayrı ilgi alanlarını koruması en iyi sonucu verir."
+      },
+      "semisextile": {
+        "name": "yarım sekstil",
+        "text": "Komşu burçlar yalnızca bir adım uzaktadır ve birbirleriyle çok az ortak noktaları vardır: elementleri de nitelikleri de farklıdır. İlişki başta biraz uyumsuz hissettirir ve buradaki ders merakdır. Her partnerde diğerinde olmayan bir şey vardır; ilişki, karşısındakini kendi gibi düşünmeye zorlamayı bıraktıklarında gelişir."
+      },
+      "sextile": {
+        "name": "sekstil",
+        "text": "Sekstil, iki adım uzaktaki burçları bağlar; bunlar uyumlu element ailelerine aittir (ateş ile hava, toprak ile su). Kolay ve dostane bir açıdır: sohbet akar, ilgi alanları örtüşür ve ikisi de dramsız biçimde birbirini destekler. Çaba ister, çünkü uyum bir olasılıktır, hazır bir şey değildir."
+      },
+      "square": {
+        "name": "kare",
+        "text": "Kare, üç adım uzaktaki burçları bağlar; bunlar aynı niteliği paylaşır ama aynı elemente sahip değildir. Sürtüşme açısıdır: iki taraf işlerin farklı şekilde yapılmasını aynı yoğunlukla ister. Saygıyla yönetildiğinde bu gerilim çekim ve gelişim yaratır, yönetilmediğinde tekrar eden tartışmalar doğurur."
+      },
+      "trine": {
+        "name": "üçgen",
+        "text": "Üçgen, dört adım uzaktaki burçları bağlar; bunlar her zaman aynı elementi paylaşır. Astrolojideki en akıcı açıdır: benzer içgüdüler, ortak bir duygu dili ve kolay bir ritim. Risk, rahatlığın tembelliğe dönüşmesidir; bu yüzden bilerek yeni zorluklar eklemek işe yarar."
+      },
+      "quincunx": {
+        "name": "kuinkunks",
+        "text": "Kuinkunks, beş adım uzaktaki burçları bağlar; bunlar ne elementi ne de niteliği paylaşır. Uyum ayarı gerektiren bir açıdır: ikili rutinler, alışkanlıklar ve öncelikler üzerinde sürekli pazarlık etmek zorundadır. Bu eşleşmelerdeki insanlar çoğu zaman neden işlediğini tam olarak açıklayamadıklarını söyler; cevap esnekliktir."
+      },
+      "opposition": {
+        "name": "karşıtlık",
+        "text": "Karşıtlık, altı adım uzaktaki, çemberin tam karşısındaki burçları bağlar. Aynı niteliği paylaşırlar ve elementleri uyumludur; böylece her biri diğerinde eksik olan özelliği taşır. Çekim güçlüdür, kutuplaşma eğilimi de öyle; bu yüzden dürüst bir denge kurmak ilişkinin asıl görevidir."
+      }
+    },
+    "breakdownHeading": "Bu çiftin puanı nasıl oluşuyor",
+    "breakdown": "Puan elementlerden başlar: {e1} ile {e2} eşleşmesi {base} verir. Açı ({aspect}) bunu {aspectDelta} kadar değiştirir. {extra}Sonuç 20 ile 98 arasında sınırlandırılır ve %{score} olarak çıkar. Aşk, dostluk, iletişim ve güven değerleri aynı verileri küçük kategori ayarlarıyla kullanır; yani rastgelelik yoktur: aynı iki burç her zaman aynı sonucu verir.",
+    "extraOpposite": "Karşıt burçlar, tamamlayıcı eksen için {n} bonus ekler. ",
+    "extraFixed": "Birbirinden farklı iki sabit burç, inatçılık nedeniyle puanı {n} düşürür. ",
+    "rulersLine": "{a} burcunun yöneticisi {ra}, {b} burcunun yöneticisi {rb}."
+  },
+  "signYear": {
+    "heading": "{year} yılında {sign}",
+    "intro": "{year} yılında Güneş'in ve yavaş gezegenlerin {sign} burcunda nerede olduğunu, astronomik konumlardan hesaplanmış olarak burada bulabilirsin. Astrologlara göre bir gezegen bir burçtan geçerken, o burçla bağlantılı yaşam alanı herkes için öne çıkar; o burçta doğanlar için ise daha güçlü hissedilir. Tüm tarihler UTC'dir.",
+    "sunLine": "Güneş, {from} ile {to} arasında {sign} burcundadır.",
+    "planetsHeading": "{year} yılında {sign} burcundan geçen gezegenler",
+    "line": "{planet}, {from} ile {to} arasında {sign} burcundadır.",
+    "lineBefore": "{planet}, {year} başında zaten {sign} burcundadır ve {to} tarihine kadar orada kalır.",
+    "lineAfter": "{planet}, {from} tarihinden itibaren {sign} burcundadır ve {year} sonunu aşana kadar orada kalır.",
+    "lineWhole": "{planet}, {year} boyunca tüm yıl {sign} burcundadır.",
+    "none": "Mars, Jüpiter, Satürn, Uranüs, Neptün ve Plüton'dan hiçbiri {year} yılında {sign} burcunda zaman geçirmez.",
+    "note": "Mars hızlı hareket eder ve geri harekete geçtiğinde aynı burçta iki kez görünebilir; dış gezegenler ise aylarca ya da yıllarca kalır."
   }
 }

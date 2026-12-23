@@ -957,5 +957,58 @@
         "Se você segue a astrologia, muita gente trata as janelas de eclipse como uma época para evitar grandes compromissos e refletir sobre o que está terminando. Isso é uma tradição, não um fato, e é oferecido aqui apenas para reflexão."
       ]
     }
+  },
+  "pairFacts": {
+    "heading": "Como {a} e {b} se posicionam na roda zodiacal",
+    "distance": "{a} e {b} estão a {deg} graus de distância no zodíaco, o que os astrólogos chamam de aspecto de {aspect}.",
+    "distanceSame": "As duas pessoas têm o mesmo signo, {a}, então o aspecto entre elas é de {aspect}: a mesma energia, em dobro.",
+    "aspectsHeading": "O que este aspecto significa",
+    "aspects": {
+      "conjunction": {
+        "name": "conjunção",
+        "text": "A conjunção une duas pessoas do mesmo signo. Elas se entendem de imediato, porque reagem ao mundo do mesmo jeito, e isso é ao mesmo tempo o conforto e o risco: os pontos fortes em comum crescem, mas os pontos cegos também. Funciona melhor quando cada um mantém alguns interesses próprios."
+      },
+      "semisextile": {
+        "name": "semissextil",
+        "text": "Signos vizinhos estão a apenas um passo de distância e têm pouco em comum: elementos diferentes e modalidades diferentes. No começo a relação parece um pouco fora de compasso, e a lição é a curiosidade. Cada parceiro tem algo que falta ao outro, e a relação cresce quando ambos deixam de tentar fazer o outro pensar do mesmo jeito."
+      },
+      "sextile": {
+        "name": "sextil",
+        "text": "O sextil liga signos a dois passos de distância, que pertencem a famílias de elementos compatíveis (fogo com ar, terra com água). É um aspecto fácil e amigável: a conversa flui, os interesses se cruzam e os dois se apoiam sem drama. Ele recompensa o esforço, porque a harmonia é uma possibilidade e não algo garantido."
+      },
+      "square": {
+        "name": "quadratura",
+        "text": "A quadratura liga signos a três passos de distância, que têm a mesma modalidade, mas não o mesmo elemento. É o aspecto do atrito: os dois querem as coisas feitas de maneiras diferentes e com a mesma intensidade. Essa tensão gera atração e crescimento quando é tratada com respeito, e discussões repetidas quando não é."
+      },
+      "trine": {
+        "name": "trígono",
+        "text": "O trígono liga signos a quatro passos de distância, que sempre compartilham o mesmo elemento. É o aspecto mais fluido da astrologia: instintos parecidos, uma linguagem comum de sentimentos e um ritmo fácil. O risco é o conforto virar acomodação, por isso ajuda incluir desafios de propósito."
+      },
+      "quincunx": {
+        "name": "quincúncio",
+        "text": "O quincúncio liga signos a cinco passos de distância, que não compartilham nem elemento nem modalidade. É um aspecto de ajuste: os dois precisam negociar o tempo todo rotinas, hábitos e prioridades. Quem vive uma relação assim costuma dizer que não sabe bem explicar por que funciona, e a resposta é flexibilidade."
+      },
+      "opposition": {
+        "name": "oposição",
+        "text": "A oposição liga signos a seis passos de distância, bem de frente um para o outro na roda. Eles têm a mesma modalidade e elementos compatíveis, então cada um carrega a qualidade que falta ao outro. A atração é forte, assim como a tendência à polarização, o que faz do equilíbrio honesto a tarefa central dessa combinação."
+      }
+    },
+    "breakdownHeading": "Como a pontuação deste par é calculada",
+    "breakdown": "A pontuação parte dos elementos: {e1} com {e2} resulta em {base}. O aspecto ({aspect}) a ajusta em {aspectDelta}. {extra}O resultado é limitado a uma faixa de 20 a 98 e chega a {score}%. Os números de amor, amizade, comunicação e confiança usam os mesmos dados com pequenos ajustes por categoria, então não há acaso: os mesmos dois signos sempre dão o mesmo resultado.",
+    "extraOpposite": "Signos opostos somam um bônus de eixo complementar de {n}. ",
+    "extraFixed": "Dois signos fixos diferentes reduzem a pontuação em {n} por teimosia. ",
+    "rulersLine": "{a} é regido por {ra} e {b} é regido por {rb}."
+  },
+  "signYear": {
+    "heading": "{sign} em {year}",
+    "intro": "Veja onde estão o Sol e os planetas mais lentos em {sign} durante {year}, calculados a partir de posições astronômicas. Os astrólogos dizem que, quando um planeta passa por um signo, a área da vida ligada a esse signo ganha destaque para todos, e com mais força para quem nasceu sob ele. Todas as datas estão em UTC.",
+    "sunLine": "O Sol está em {sign} de {from} a {to}.",
+    "planetsHeading": "Planetas que passam por {sign} em {year}",
+    "line": "{planet} está em {sign} de {from} a {to}.",
+    "lineBefore": "{planet} já está em {sign} no início de {year} e permanece até {to}.",
+    "lineAfter": "{planet} está em {sign} a partir de {from} e continua lá depois do fim de {year}.",
+    "lineWhole": "{planet} fica em {sign} durante todo {year}.",
+    "none": "Nenhum entre Marte, Júpiter, Saturno, Urano, Netuno e Plutão passa por {sign} durante {year}.",
+    "note": "Marte se move depressa e pode aparecer duas vezes no mesmo signo quando fica retrógrado, enquanto os planetas externos permanecem por meses ou anos."
   }
 }

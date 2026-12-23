@@ -957,5 +957,58 @@
         "Se segui l'astrologia, molte persone considerano le finestre delle eclissi un momento per evitare grandi impegni e riflettere su ciò che sta finendo. È una tradizione, non un fatto, e qui è proposta solo come spunto di riflessione."
       ]
     }
+  },
+  "pairFacts": {
+    "heading": "Come si collocano {a} e {b} sulla ruota zodiacale",
+    "distance": "{a} e {b} distano {deg} gradi sullo zodiaco, quello che gli astrologi chiamano aspetto di {aspect}.",
+    "distanceSame": "Entrambi hanno il segno {a}, quindi l'aspetto tra loro è di {aspect}: la stessa energia, raddoppiata.",
+    "aspectsHeading": "Che cosa significa questo aspetto",
+    "aspects": {
+      "conjunction": {
+        "name": "congiunzione",
+        "text": "La congiunzione unisce due persone dello stesso segno. Si capiscono al volo perché reagiscono al mondo allo stesso modo, e questo è insieme il conforto e il rischio: i punti di forza condivisi crescono, ma anche i punti ciechi condivisi. Funziona meglio quando ciascuno conserva qualche interesse tutto suo."
+      },
+      "semisextile": {
+        "name": "semisestile",
+        "text": "I segni vicini distano un solo passo e hanno poco in comune: elementi diversi e modalità diverse. All'inizio l'intesa sembra un po' fuori passo, e la lezione è la curiosità. Ognuno ha qualcosa che manca all'altro, e la relazione cresce quando si smette di voler far pensare l'altro nel proprio modo."
+      },
+      "sextile": {
+        "name": "sestile",
+        "text": "Il sestile collega segni a due passi di distanza, che appartengono a famiglie di elementi compatibili (fuoco con aria, terra con acqua). È un aspetto facile e amichevole: la conversazione scorre, gli interessi si sovrappongono e i due si sostengono senza drammi. Premia l'impegno, perché l'armonia è una possibilità e non una garanzia."
+      },
+      "square": {
+        "name": "quadratura",
+        "text": "La quadratura collega segni a tre passi di distanza, che hanno la stessa modalità ma non lo stesso elemento. È l'aspetto dell'attrito: i due vogliono fare le cose in modi diversi con la stessa intensità. Questa tensione crea attrazione e crescita se viene gestita con rispetto, e litigi ripetuti se non lo è."
+      },
+      "trine": {
+        "name": "trigono",
+        "text": "Il trigono collega segni a quattro passi di distanza, che condividono sempre lo stesso elemento. È l'aspetto più fluido dell'astrologia: istinti simili, un linguaggio emotivo comune e un ritmo naturale. Il rischio è che la comodità diventi autocompiacimento, quindi conviene aggiungere sfide di proposito."
+      },
+      "quincunx": {
+        "name": "quinconce",
+        "text": "Il quinconce collega segni a cinque passi di distanza, che non condividono né l'elemento né la modalità. È un aspetto di adattamento: i due devono rinegoziare di continuo routine, abitudini e priorità. Chi vive queste coppie dice spesso di non saper spiegare bene perché funzioni, e la risposta è la flessibilità."
+      },
+      "opposition": {
+        "name": "opposizione",
+        "text": "L'opposizione collega segni a sei passi di distanza, esattamente di fronte sulla ruota. Condividono la modalità e i loro elementi sono compatibili, così ciascuno porta la qualità che all'altro manca. L'attrazione è forte, così come la tendenza a polarizzarsi, per questo l'equilibrio onesto è il compito centrale della coppia."
+      }
+    },
+    "breakdownHeading": "Come viene costruito il punteggio di questa coppia",
+    "breakdown": "Il punteggio parte dagli elementi: {e1} con {e2} dà {base}. L'aspetto ({aspect}) lo modifica di {aspectDelta}. {extra}Il risultato è limitato a un intervallo da 20 a 98 e arriva a {score}%. I valori per amore, amicizia, comunicazione e fiducia usano gli stessi dati con piccoli aggiustamenti per categoria, quindi non c'è alcuna casualità: gli stessi due segni danno sempre lo stesso risultato.",
+    "extraOpposite": "I segni opposti aggiungono un bonus di asse complementare pari a {n}. ",
+    "extraFixed": "Due segni fissi diversi riducono il punteggio di {n} per via dell'ostinazione. ",
+    "rulersLine": "{a} è governato da {ra} e {b} è governato da {rb}."
+  },
+  "signYear": {
+    "heading": "{sign} nel {year}",
+    "intro": "Ecco dove si trovano il Sole e i pianeti più lenti in {sign} nel {year}, calcolati a partire dalle posizioni astronomiche. Gli astrologi dicono che, quando un pianeta attraversa un segno, l'area della vita legata a quel segno viene messa in risalto per tutti, e ancora di più per chi è nato sotto quel segno. Tutte le date sono in UTC.",
+    "sunLine": "Il Sole è in {sign} dal {from} al {to}.",
+    "planetsHeading": "Pianeti in transito in {sign} nel {year}",
+    "line": "{planet} è in {sign} dal {from} al {to}.",
+    "lineBefore": "{planet} è già in {sign} all'inizio del {year} e vi resta fino al {to}.",
+    "lineAfter": "{planet} è in {sign} dal {from} e vi rimane oltre la fine del {year}.",
+    "lineWhole": "{planet} è in {sign} per tutto il {year}.",
+    "none": "Né Marte, né Giove, né Saturno, né Urano, né Nettuno, né Plutone trascorrono del tempo in {sign} nel {year}.",
+    "note": "Marte si muove in fretta e può comparire due volte nello stesso segno quando diventa retrogrado, mentre i pianeti esterni restano per mesi o anni."
   }
 }

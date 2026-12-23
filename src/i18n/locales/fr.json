@@ -957,5 +957,58 @@
         "Si vous suivez l'astrologie, beaucoup de personnes considèrent les fenêtres d'éclipse comme un moment pour éviter les grands engagements et réfléchir à ce qui se termine. C'est une tradition, pas un fait, et elle est proposée ici pour la réflexion uniquement."
       ]
     }
+  },
+  "pairFacts": {
+    "heading": "Comment {a} et {b} se placent sur la roue du zodiaque",
+    "distance": "{a} et {b} sont séparés de {deg} degrés sur le zodiaque, ce que les astrologues appellent l'aspect {aspect}.",
+    "distanceSame": "Les deux personnes partagent le signe {a} : l'aspect entre elles est donc de type {aspect}, c'est-à-dire la même énergie, doublée.",
+    "aspectsHeading": "Ce que signifie cet aspect",
+    "aspects": {
+      "conjunction": {
+        "name": "conjonction",
+        "text": "Une conjonction réunit deux personnes du même signe. Elles se comprennent instantanément parce qu'elles réagissent au monde de la même manière, ce qui fait à la fois le confort et le risque de ce lien : les forces communes se renforcent, mais les angles morts communs aussi. Cela fonctionne mieux quand chacun garde quelques centres d'intérêt à part."
+      },
+      "semisextile": {
+        "name": "semi-sextile",
+        "text": "Des signes voisins ne sont distants que d'un cran et ont peu de choses en commun : l'élément et la modalité diffèrent. Au début, la relation semble légèrement décalée, et la leçon à tirer est la curiosité. Chaque partenaire possède ce qui manque à l'autre, et le couple progresse quand on cesse de vouloir que l'autre pense de la même façon."
+      },
+      "sextile": {
+        "name": "sextile",
+        "text": "Un sextile relie des signes distants de deux crans, qui appartiennent à des familles d'éléments compatibles (feu avec air, terre avec eau). C'est un aspect facile et amical : la conversation coule, les centres d'intérêt se recoupent et chacun soutient l'autre sans drame. Il récompense l'effort, car l'harmonie est une possibilité et non un acquis."
+      },
+      "square": {
+        "name": "carré",
+        "text": "Un carré relie des signes distants de trois crans, qui partagent la même modalité mais pas le même élément. C'est l'aspect de la friction : les deux veulent faire les choses différemment, avec la même intensité. Cette tension crée de l'attirance et de la croissance quand elle est gérée avec respect, et des disputes à répétition quand elle ne l'est pas."
+      },
+      "trine": {
+        "name": "trigone",
+        "text": "Un trigone relie des signes distants de quatre crans, qui partagent toujours le même élément. C'est l'aspect le plus fluide de l'astrologie : des instincts proches, un langage commun des sentiments et un rythme facile. Le risque est que le confort tourne à la complaisance, d'où l'intérêt de s'imposer volontairement quelques défis."
+      },
+      "quincunx": {
+        "name": "quinconce",
+        "text": "Un quinconce relie des signes distants de cinq crans, qui ne partagent ni l'élément ni la modalité. C'est un aspect d'ajustement : les deux personnes doivent sans cesse négocier leurs routines, leurs habitudes et leurs priorités. Dans ces couples, on dit souvent ne pas vraiment savoir expliquer pourquoi cela marche, et la réponse tient à la souplesse."
+      },
+      "opposition": {
+        "name": "opposition",
+        "text": "Une opposition relie des signes distants de six crans, exactement face à face sur la roue. Ils partagent une modalité et leurs éléments sont compatibles, si bien que chacun porte la qualité qui manque à l'autre. L'attraction est forte, tout comme la tendance à se polariser, ce qui fait de l'équilibre sincère la tâche centrale de ce duo."
+      }
+    },
+    "breakdownHeading": "Comment le score de ce duo est construit",
+    "breakdown": "Le score part des éléments : {e1} avec {e2} donne {base}. L'aspect ({aspect}) l'ajuste de {aspectDelta}. {extra}Le résultat est limité à une fourchette de 20 à 98 et s'établit à {score} %. Les chiffres pour l'amour, l'amitié, la communication et la confiance reposent sur les mêmes données avec de petits ajustements par catégorie, il n'y a donc aucun hasard : les deux mêmes signes donnent toujours le même résultat.",
+    "extraOpposite": "Des signes opposés ajoutent un bonus d'axe complémentaire de {n}. ",
+    "extraFixed": "Deux signes fixes différents réduisent le score de {n} pour cause d'entêtement. ",
+    "rulersLine": "{a} est gouverné par {ra} et {b} est gouverné par {rb}."
+  },
+  "signYear": {
+    "heading": "{sign} en {year}",
+    "intro": "Voici où se trouvent le Soleil et les planètes lentes en {sign} pendant {year}, calculés à partir de positions astronomiques. Les astrologues expliquent que lorsqu'une planète traverse un signe, le domaine de vie associé à ce signe est mis en avant pour tout le monde, et plus fortement pour les personnes nées sous ce signe. Toutes les dates sont en UTC.",
+    "sunLine": "Le Soleil est en {sign} du {from} au {to}.",
+    "planetsHeading": "Planètes en transit en {sign} en {year}",
+    "line": "{planet} est en {sign} du {from} au {to}.",
+    "lineBefore": "{planet} est déjà en {sign} au début de {year} et y reste jusqu'au {to}.",
+    "lineAfter": "{planet} est en {sign} à partir du {from} et y reste au-delà de la fin de {year}.",
+    "lineWhole": "{planet} est en {sign} pendant toute l'année {year}.",
+    "none": "Ni Mars, ni Jupiter, ni Saturne, ni Uranus, ni Neptune, ni Pluton ne passent par {sign} en {year}.",
+    "note": "Mars se déplace vite et peut apparaître deux fois dans un même signe lorsqu'elle devient rétrograde, tandis que les planètes extérieures y restent des mois, voire des années."
   }
 }

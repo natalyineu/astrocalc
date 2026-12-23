@@ -21,4 +21,23 @@ for (const code of codes) {
   issues.slice(0, 10).forEach((i) => console.log('   -', i));
   if (issues.length) bad = true;
 }
+
+// Long-form content (src/i18n/content/<code>.json) must mirror en.json: same keys, same list lengths, same placeholders.
+const CONTENT_DIR = LOCALES_DIR.replace(/locales$/, 'content');
+const readContent = (c) => JSON.parse(fs.readFileSync(`${CONTENT_DIR}/${c}.json`, 'utf8'));
+const enC = flatten(readContent('en'));
+for (const f of fs.readdirSync(CONTENT_DIR)) {
+  const code = f.replace('.json', '');
+  if (code === 'en') continue;
+  const flat = flatten(readContent(code));
+  const issues = [];
+  for (const k of Object.keys(enC)) if (!(k in flat) || flat[k] === '') issues.push(`missing ${k}`);
+  for (const [k, v] of Object.entries(flat)) {
+    if (!(k in enC)) issues.push(`unknown key ${k}`);
+    else if (placeholders(v) !== placeholders(enC[k])) issues.push(`placeholder mismatch ${k}`);
+  }
+  console.log(`content/${code}: ${issues.length} issues`);
+  issues.slice(0, 10).forEach((i) => console.log('   -', i));
+  if (issues.length) bad = true;
+}
 process.exit(bad ? 1 : 0);

@@ -957,5 +957,58 @@
         "Wenn du dich für Astrologie interessierst: Viele Menschen betrachten die Finsternisfenster als Zeit, große Verpflichtungen zu vermeiden und darüber nachzudenken, was zu Ende geht. Das ist eine Tradition und keine Tatsache und wird hier nur zur Reflexion angeboten."
       ]
     }
+  },
+  "pairFacts": {
+    "heading": "Wie {a} und {b} auf dem Tierkreisrad zueinander stehen",
+    "distance": "{a} und {b} liegen auf dem Tierkreis {deg} Grad auseinander. Astrologen nennen das den Aspekt {aspect}.",
+    "distanceSame": "Ihr beide habt das Zeichen {a}, deshalb lautet der Aspekt zwischen euch {aspect}: dieselbe Energie, doppelt vorhanden.",
+    "aspectsHeading": "Was dieser Aspekt bedeutet",
+    "aspects": {
+      "conjunction": {
+        "name": "Konjunktion",
+        "text": "Eine Konjunktion verbindet zwei Menschen mit demselben Zeichen. Sie verstehen sich sofort, weil sie auf die Welt auf die gleiche Weise reagieren. Das ist zugleich der Trost und das Risiko: Gemeinsame Stärken wachsen, aber gemeinsame blinde Flecken auch. Am besten funktioniert es, wenn jeder einige eigene Interessen behält."
+      },
+      "semisextile": {
+        "name": "Halbsextil",
+        "text": "Benachbarte Zeichen liegen nur einen Schritt auseinander und haben wenig gemeinsam: andere Elemente und andere Qualitäten. Die Verbindung fühlt sich anfangs leicht aus dem Takt an, und die Lektion heißt Neugier. Jeder Partner hat etwas, das dem anderen fehlt, und die Beziehung wächst, sobald beide aufhören, den anderen zum gleichen Denken bringen zu wollen."
+      },
+      "sextile": {
+        "name": "Sextil",
+        "text": "Ein Sextil verbindet Zeichen, die zwei Schritte auseinander liegen und zu einer verträglichen Elementfamilie gehören (Feuer mit Luft, Erde mit Wasser). Es ist ein leichter, freundlicher Aspekt: Gespräche fließen, Interessen überschneiden sich, und beide unterstützen sich ohne Drama. Er belohnt Einsatz, denn die Harmonie ist eine Möglichkeit und keine Selbstverständlichkeit."
+      },
+      "square": {
+        "name": "Quadrat",
+        "text": "Ein Quadrat verbindet Zeichen, die drei Schritte auseinander liegen und dieselbe Qualität, aber nicht dasselbe Element haben. Es ist der Aspekt der Reibung: Beide wollen Dinge mit gleicher Intensität auf unterschiedliche Weise erledigen. Diese Spannung erzeugt Anziehung und Wachstum, wenn man respektvoll damit umgeht, und wiederkehrende Streitereien, wenn nicht."
+      },
+      "trine": {
+        "name": "Trigon",
+        "text": "Ein Trigon verbindet Zeichen, die vier Schritte auseinander liegen und immer dasselbe Element teilen. Es ist der fließendste Aspekt der Astrologie: ähnliche Instinkte, eine gemeinsame Gefühlssprache und ein leichter Rhythmus. Das Risiko ist, dass Bequemlichkeit zu Selbstzufriedenheit wird, deshalb hilft es, bewusst Herausforderungen einzubauen."
+      },
+      "quincunx": {
+        "name": "Quinkunx",
+        "text": "Ein Quinkunx verbindet Zeichen, die fünf Schritte auseinander liegen und weder Element noch Qualität teilen. Es ist ein Aspekt der Anpassung: Beide müssen Routinen, Gewohnheiten und Prioritäten immer wieder aushandeln. Menschen in solchen Paarungen sagen oft, sie könnten nicht genau erklären, warum es funktioniert, und die Antwort lautet Flexibilität."
+      },
+      "opposition": {
+        "name": "Opposition",
+        "text": "Eine Opposition verbindet Zeichen, die sechs Schritte auseinander liegen, also genau gegenüber auf dem Rad. Sie teilen eine Qualität, und ihre Elemente passen zusammen, sodass jeder die Eigenschaft mitbringt, die dem anderen fehlt. Die Anziehung ist stark, ebenso die Neigung zur Polarisierung, weshalb ehrliches Gleichgewicht die zentrale Aufgabe dieser Paarung ist."
+      }
+    },
+    "breakdownHeading": "Wie der Wert für dieses Paar entsteht",
+    "breakdown": "Der Wert beginnt bei den Elementen: {e1} mit {e2} ergibt {base}. Der Aspekt ({aspect}) verändert ihn um {aspectDelta}. {extra}Das Ergebnis wird auf einen Bereich von 20 bis 98 begrenzt und beträgt {score} %. Die Werte für Liebe, Freundschaft, Kommunikation und Vertrauen nutzen dieselben Eingaben mit kleinen Anpassungen je Kategorie, es gibt also keinen Zufall: Dieselben zwei Zeichen liefern immer dasselbe Ergebnis.",
+    "extraOpposite": "Gegenüberliegende Zeichen erhalten einen Bonus für die ergänzende Achse von {n}. ",
+    "extraFixed": "Zwei verschiedene fixe Zeichen senken den Wert wegen Sturheit um {n}. ",
+    "rulersLine": "{a} wird von {ra} beherrscht und {b} von {rb}."
+  },
+  "signYear": {
+    "heading": "{sign} im Jahr {year}",
+    "intro": "Hier siehst du, wo die Sonne und die langsameren Planeten im Jahr {year} im Zeichen {sign} stehen, berechnet aus astronomischen Positionen. Astrologen sagen: Wenn ein Planet durch ein Zeichen zieht, wird der mit diesem Zeichen verbundene Lebensbereich für alle betont, und stärker für Menschen, die darunter geboren sind. Alle Daten gelten in UTC.",
+    "sunLine": "Die Sonne steht von {from} bis {to} im Zeichen {sign}.",
+    "planetsHeading": "Planeten im Zeichen {sign} im Jahr {year}",
+    "line": "{planet} steht von {from} bis {to} im Zeichen {sign}.",
+    "lineBefore": "{planet} steht zu Beginn des Jahres {year} bereits im Zeichen {sign} und bleibt dort bis {to}.",
+    "lineAfter": "{planet} steht ab {from} im Zeichen {sign} und bleibt dort über das Ende des Jahres {year} hinaus.",
+    "lineWhole": "{planet} steht das ganze Jahr {year} im Zeichen {sign}.",
+    "none": "Weder Mars noch Jupiter, Saturn, Uranus, Neptun oder Pluto halten sich im Jahr {year} im Zeichen {sign} auf.",
+    "note": "Mars bewegt sich schnell und kann in einem Zeichen zweimal auftauchen, wenn er rückläufig wird, während die äußeren Planeten Monate oder Jahre bleiben."
   }
 }
