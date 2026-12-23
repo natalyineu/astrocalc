@@ -5,6 +5,9 @@ import { getT, getLong, fmt, list, signInfo, allSigns } from '../lib/content';
 import Sections from '../components/Sections.astro';
 import { pageUrl } from '../lib/routes';
 import { SIGN_IDS } from '../data/core';
+import { hasOwn, localeMeta } from '../i18n';
+import { sunStays, planetStays } from '../lib/ingress';
+import { SKY_YEARS } from '../lib/sky';
 const { locale, page } = Astro.props;
 const t = getT(locale);
 const s = signInfo(locale, page.props.sign);
@@ -17,6 +20,21 @@ const tiles = SIGN_IDS.map((other) => {
   const o = signInfo(locale, other);
   return { url: pageUrl(locale, `pair:${x}:${y}`), title: fmt(t.signPage.pairTile, { a: s.name, b: o.name }), sub: fmt(t.signPage.pairTileSub, { symbol: o.symbol }) };
 });
+const yearOn = hasOwn(locale, 'signYear');
+const Y = SKY_YEARS[0];
+let yr: any = null;
+if (yearOn) {
+  const sy = t.signYear;
+  const df = new Intl.DateTimeFormat(localeMeta(locale).tag, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+  const sun = sunStays(Y)[s.id];
+  const stays = planetStays(Y)[s.id];
+  const whole = (x: any) => x.before && x.after;
+  yr = {
+    sun: fmt(sy.sunLine, { sign: s.name, from: df.format(sun.from), to: df.format(sun.to) }),
+    lines: stays.map((x) => fmt(whole(x) ? sy.lineWhole : x.before ? sy.lineBefore : x.after ? sy.lineAfter : sy.line,
+      { planet: t.planets[x.body.toLowerCase()], sign: s.name, from: df.format(x.from), to: df.format(x.to), year: Y })),
+  };
+}
 ---
 <Base locale={locale} pageId={page.id} title={fmt(t.signPage.title, vars)} description={fmt(t.signPage.description, vars)}>
   <p class="crumbs"><a href={pageUrl(locale, 'home')}>{t.ui.home}</a> › {s.name}</p>
@@ -31,6 +49,16 @@ const tiles = SIGN_IDS.map((other) => {
   <h2>{fmt(t.signPage.inLove, vars)}</h2>
   <p>{s.love}</p>
   <Sections items={more} />
+  {yr && (
+    <>
+      <h2>{fmt(t.signYear.heading, { sign: s.name, year: Y })}</h2>
+      <p>{fmt(t.signYear.intro, { sign: s.name, year: Y })}</p>
+      <p>{yr.sun}</p>
+      <h3>{fmt(t.signYear.planetsHeading, { sign: s.name, year: Y })}</h3>
+      {yr.lines.length > 0 ? <ul>{yr.lines.map((l: string) => <li>{l}</li>)}</ul> : <p>{fmt(t.signYear.none, { sign: s.name, year: Y })}</p>}
+      <p class="muted">{t.signYear.note}</p>
+    </>
+  )}
   <h2>{fmt(t.signPage.compatHeading, vars)}</h2>
   <div class="grid">
     {tiles.map((x) => <a class="tile" href={x.url}><strong>{x.title}</strong><span>{x.sub}</span></a>)}

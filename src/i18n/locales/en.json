@@ -957,5 +957,58 @@
         "If you follow astrology, many people treat the eclipse windows as a time to avoid big commitments and to reflect on what is ending. That is a tradition, not a fact, and it is offered here for reflection only."
       ]
     }
+  },
+  "pairFacts": {
+    "heading": "How {a} and {b} sit on the zodiac wheel",
+    "distance": "{a} and {b} are {deg} degrees apart on the zodiac, which astrologers call the {aspect} aspect.",
+    "distanceSame": "Both people share the sign {a}, so the aspect between them is a {aspect}: the same energy, doubled.",
+    "aspectsHeading": "What this aspect means",
+    "aspects": {
+      "conjunction": {
+        "name": "conjunction",
+        "text": "A conjunction joins two people with the same sign. They understand each other instantly because they react to the world in the same way, and that is both the comfort and the risk: shared strengths grow strong, but so do shared blind spots. It works best when each person keeps some separate interests."
+      },
+      "semisextile": {
+        "name": "semi-sextile",
+        "text": "Neighbouring signs are only one step apart and have little in common: different elements and different modalities. The match feels slightly out of step at first, and the lesson is curiosity. Each partner has something the other lacks, and the relationship grows when they stop trying to make the other think the same way."
+      },
+      "sextile": {
+        "name": "sextile",
+        "text": "A sextile links signs two steps apart, which share a compatible element family (fire with air, earth with water). It is an easy, friendly aspect: conversation flows, interests overlap and the two support each other without drama. It rewards effort, since the harmony is a possibility and not a given."
+      },
+      "square": {
+        "name": "square",
+        "text": "A square links signs three steps apart, which share the same modality but not the same element. It is the aspect of friction: the two want things done in different ways with the same intensity. That tension creates attraction and growth when handled with respect, and repeated arguments when it is not."
+      },
+      "trine": {
+        "name": "trine",
+        "text": "A trine links signs four steps apart, which always share the same element. It is the most flowing aspect in astrology: similar instincts, a shared language of feeling and an easy rhythm. The risk is comfort turning into complacency, so it helps to add challenges on purpose."
+      },
+      "quincunx": {
+        "name": "quincunx",
+        "text": "A quincunx links signs five steps apart, which share neither element nor modality. It is an aspect of adjustment: the two have to keep negotiating routines, habits and priorities. People in these pairings often say they cannot quite explain why it works, and the answer is flexibility."
+      },
+      "opposition": {
+        "name": "opposition",
+        "text": "An opposition links signs six steps apart, directly across the wheel. They share a modality and their elements are compatible, so each carries the quality the other is missing. The pull is strong and so is the tendency to polarise, which makes honest balance the central task of the pairing."
+      }
+    },
+    "breakdownHeading": "How the score for this pair is built",
+    "breakdown": "The score starts from the elements: {e1} with {e2} gives {base}. The aspect ({aspect}) adjusts it by {aspectDelta}. {extra}The result is limited to a range of 20 to 98 and comes to {score}%. The numbers for love, friendship, communication and trust use the same inputs with small category adjustments, so there is no randomness: the same two signs always give the same result.",
+    "extraOpposite": "Opposite signs add a complementary-axis bonus of {n}. ",
+    "extraFixed": "Two different fixed signs reduce the score by {n} for stubbornness. ",
+    "rulersLine": "{a} is ruled by {ra} and {b} is ruled by {rb}."
+  },
+  "signYear": {
+    "heading": "{sign} in {year}",
+    "intro": "Here is where the Sun and the slower planets are in {sign} during {year}, calculated from astronomical positions. Astrologers say that when a planet moves through a sign, the area of life linked to that sign is emphasised for everyone, and more strongly for people born under it. All dates are UTC.",
+    "sunLine": "The Sun is in {sign} from {from} to {to}.",
+    "planetsHeading": "Planets passing through {sign} in {year}",
+    "line": "{planet} is in {sign} from {from} to {to}.",
+    "lineBefore": "{planet} is already in {sign} at the start of {year} and stays until {to}.",
+    "lineAfter": "{planet} is in {sign} from {from} and remains there past the end of {year}.",
+    "lineWhole": "{planet} is in {sign} for the whole of {year}.",
+    "none": "None of Mars, Jupiter, Saturn, Uranus, Neptune or Pluto spends time in {sign} during {year}.",
+    "note": "Mars moves quickly and may appear twice in one sign when it turns retrograde, while the outer planets stay for months or years."
   }
 }

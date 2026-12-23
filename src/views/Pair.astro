@@ -6,6 +6,7 @@ import { getT, getLong, fmt, list, signInfo } from '../lib/content';
 import Sections from '../components/Sections.astro';
 import { compatibility } from '../lib/compat';
 import { pageUrl } from '../lib/routes';
+import { hasOwn } from '../i18n';
 const { locale, page } = Astro.props;
 const t = getT(locale);
 const { a: aId, b: bId } = page.props;
@@ -27,6 +28,13 @@ const long = getLong(locale);
 const own = long?.pairs?.[`${aId}-${bId}`];
 const hd = long?.headings;
 const extra = own && hd ? (['love', 'friendship', 'tips'] as const).map((k) => ({ h: fmt(hd[same ? `${k}Same` : k], v), p: own[k] })) : undefined;
+const factsOn = hasOwn(locale, 'pairFacts');
+const pf = t.pairFacts;
+const aspectIds = ['conjunction', 'semisextile', 'sextile', 'square', 'quincunx', 'trine', 'opposition'];
+const aspectId = ['conjunction', 'semisextile', 'sextile', 'square', 'trine', 'quincunx', 'opposition'][c.steps];
+const aspect = pf.aspects[aspectId];
+const signed = (n: number) => (n > 0 ? `+${n}` : String(n));
+const extraParts = (c.parts.opposite ? fmt(pf.extraOpposite, { n: c.parts.opposite }) : '') + (c.parts.fixed ? fmt(pf.extraFixed, { n: Math.abs(c.parts.fixed) }) : '');
 ---
 <Base locale={locale} pageId={page.id} title={title} description={fmt(t.compat.pairDescription, v)}>
   <p class="crumbs">
@@ -55,6 +63,17 @@ const extra = own && hd ? (['love', 'friendship', 'tips'] as const).map((k) => (
   {!same && <><h2>{fmt(t.compat.bringsHeading, { name: B.name })}</h2><p>{brings(B)}</p></>}
   <h2>{t.compat.challengesHeading}</h2>
   <p>{challenges(A)} {!same && challenges(B)}</p>
+  {factsOn && (
+    <>
+      <h2>{fmt(pf.heading, v)}</h2>
+      <p>{same ? fmt(pf.distanceSame, { ...v, aspect: aspect.name }) : fmt(pf.distance, { ...v, deg: c.steps * 30, aspect: aspect.name })}</p>
+      {!same && <p>{fmt(pf.rulersLine, { a: A.name, b: B.name, ra: A.ruler, rb: B.ruler })}</p>}
+      <h3>{pf.aspectsHeading}</h3>
+      <p>{aspect.text}</p>
+      <h3>{pf.breakdownHeading}</h3>
+      <p>{fmt(pf.breakdown, { e1: A.element, e2: B.element, base: c.parts.base, aspect: aspect.name, aspectDelta: signed(c.parts.aspect), extra: extraParts, score: c.overall })}</p>
+    </>
+  )}
   <Sections items={extra} />
   <Faq heading={t.ui.faq} items={faq} />
   <p><a href={pageUrl(locale, 'tool:compatibility')}>{t.ui.checkAnother}</a></p>

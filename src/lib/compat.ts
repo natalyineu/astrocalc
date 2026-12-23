@@ -14,6 +14,7 @@ export interface Compat {
   overall: number; love: number; passion: number; friendship: number; communication: number; trust: number;
   rating: 'excellent' | 'strong' | 'good' | 'challenging';
   elementKey: string; modalityKey: string; opposite: boolean;
+  steps: number; parts: { base: number; opposite: number; fixed: number; aspect: number };
 }
 
 /** Language-neutral scores; text comes from the locale files via the keys returned. */
@@ -22,7 +23,8 @@ export function compatibility(a: SignId, b: SignId): Compat {
   const ca = SIGN_CORE[a], cb = SIGN_CORE[b];
   const elementKey = pairKey(ca.element, cb.element);
   const modalityKey = pairKey(ca.modality, cb.modality);
-  let base = ELEMENT_BASE[elementKey];
+  const elementStart = ELEMENT_BASE[elementKey];
+  let base = elementStart;
   const opposite = Math.abs(SIGN_IDS.indexOf(a) - SIGN_IDS.indexOf(b)) === 6;
   if (opposite) base += 8; // opposites attract
   if (modalityKey === 'fixed-fixed' && a !== b) base -= 3;
@@ -44,6 +46,7 @@ export function compatibility(a: SignId, b: SignId): Compat {
     communication: clamp(base + Math.round(asp / 2) + (ca.element === 'air' && cb.element === 'air' ? 4 : 0) + count('mutable') * 2),
     trust: clamp(base + asp + count('fixed') * 2 - (count('cardinal') === 2 ? 3 : 0)),
     rating: overall >= 85 ? 'excellent' : overall >= 72 ? 'strong' : overall >= 58 ? 'good' : 'challenging',
-    elementKey, modalityKey, opposite,
+    elementKey, modalityKey, opposite, steps,
+    parts: { base: elementStart, opposite: opposite ? 8 : 0, fixed: modalityKey === 'fixed-fixed' && a !== b ? -3 : 0, aspect: asp },
   };
 }
