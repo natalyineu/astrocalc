@@ -50,3 +50,18 @@ export function compatibility(a: SignId, b: SignId): Compat {
     parts: { base: elementStart, opposite: opposite ? 8 : 0, fixed: modalityKey === 'fixed-fixed' && a !== b ? -3 : 0, aspect: asp },
   };
 }
+
+/** All 78 distinct sign pairs ranked by overall score (ties broken by pair order, so the ranking is stable). */
+export function pairRanking(): { a: SignId; b: SignId; overall: number }[] {
+  const out: { a: SignId; b: SignId; overall: number }[] = [];
+  SIGN_IDS.forEach((a, i) => SIGN_IDS.slice(i).forEach((b) => out.push({ a, b, overall: compatibility(a, b).overall })));
+  return out.sort((p, q) => q.overall - p.overall);
+}
+
+/** Best and toughest partners for one sign (other signs only, three each). */
+export function partnersOf(sign: SignId): { best: { id: SignId; score: number }[]; hardest: { id: SignId; score: number }[] } {
+  const all = SIGN_IDS.filter((s) => s !== sign).map((id, i) => ({ id, score: compatibility(sign, id).overall, i }));
+  const desc = [...all].sort((p, q) => q.score - p.score || p.i - q.i);
+  const asc = [...all].sort((p, q) => p.score - q.score || p.i - q.i);
+  return { best: desc.slice(0, 3).map(({ id, score }) => ({ id, score })), hardest: asc.slice(0, 3).map(({ id, score }) => ({ id, score })) };
+}

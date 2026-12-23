@@ -1021,5 +1021,19 @@
     "lineWhole": "{planet} is in {sign} for the whole of {year}.",
     "none": "None of Mars, Jupiter, Saturn, Uranus, Neptune or Pluto spends time in {sign} during {year}.",
     "note": "Mars moves quickly and may appear twice in one sign when it turns retrograde, while the outer planets stay for months or years."
+  },
+  "pairRank": {
+    "heading": "Where {a} and {b} stand among all pairs",
+    "rank": "With an overall score of {score}%, this pairing ranks number {rank} out of {total} sign combinations. Ranks are based on the same published rules for every pair, so you can compare any two pages directly.",
+    "areas": "The strongest area for this pair is {best} ({bestValue}%) and the weakest is {worst} ({worstValue}%). Put your effort into the weaker area first, because that is where small habits change the most.",
+    "areasEven": "All four areas sit at {value}%, so no single area stands out as stronger or weaker.",
+    "partners": "The three best partners for {sign} by score are {list}.",
+    "item": "{name} ({score}%)"
+  },
+  "signPartners": {
+    "heading": "Best and toughest matches for {sign}",
+    "best": "By overall score, {sign} pairs best with {list}.",
+    "hardest": "The most demanding combinations for {sign} are {list}. A lower score does not mean a bad relationship, only that more adjustment is needed.",
+    "item": "{name} ({score}%)"
   }
 }

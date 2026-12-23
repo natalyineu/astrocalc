@@ -7,6 +7,7 @@ import { pageUrl } from '../lib/routes';
 import { SIGN_IDS } from '../data/core';
 import { hasOwn, localeMeta } from '../i18n';
 import { sunStays, planetStays } from '../lib/ingress';
+import { partnersOf } from '../lib/compat';
 import { SKY_YEARS } from '../lib/sky';
 const { locale, page } = Astro.props;
 const t = getT(locale);
@@ -35,6 +36,14 @@ if (yearOn) {
       { planet: t.planets[x.body.toLowerCase()], sign: s.name, from: df.format(x.from), to: df.format(x.to), year: Y })),
   };
 }
+const partOn = hasOwn(locale, 'signPartners');
+let pt: any = null;
+if (partOn) {
+  const sp = t.signPartners;
+  const pp = partnersOf(s.id);
+  const fm = (xs: { id: any; score: number }[]) => list(locale, xs.map((x) => fmt(sp.item, { name: signInfo(locale, x.id).name, score: x.score })));
+  pt = { best: fmt(sp.best, { sign: s.name, list: fm(pp.best) }), hardest: fmt(sp.hardest, { sign: s.name, list: fm(pp.hardest) }) };
+}
 ---
 <Base locale={locale} pageId={page.id} title={fmt(t.signPage.title, vars)} description={fmt(t.signPage.description, vars)}>
   <p class="crumbs"><a href={pageUrl(locale, 'home')}>{t.ui.home}</a> › {s.name}</p>
@@ -59,6 +68,7 @@ if (yearOn) {
       <p class="muted">{t.signYear.note}</p>
     </>
   )}
+  {pt && (<><h2>{fmt(t.signPartners.heading, { sign: s.name })}</h2><p>{pt.best}</p><p>{pt.hardest}</p></>)}
   <h2>{fmt(t.signPage.compatHeading, vars)}</h2>
   <div class="grid">
     {tiles.map((x) => <a class="tile" href={x.url}><strong>{x.title}</strong><span>{x.sub}</span></a>)}

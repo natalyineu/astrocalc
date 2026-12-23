@@ -4,7 +4,7 @@ import AdSlot from '../components/AdSlot.astro';
 import Faq from '../components/Faq.astro';
 import { getT, getLong, fmt, list, signInfo } from '../lib/content';
 import Sections from '../components/Sections.astro';
-import { compatibility } from '../lib/compat';
+import { compatibility, pairRanking, partnersOf } from '../lib/compat';
 import { pageUrl } from '../lib/routes';
 import { hasOwn } from '../i18n';
 const { locale, page } = Astro.props;
@@ -35,6 +35,23 @@ const aspectId = ['conjunction', 'semisextile', 'sextile', 'square', 'trine', 'q
 const aspect = pf.aspects[aspectId];
 const signed = (n: number) => (n > 0 ? `+${n}` : String(n));
 const extraParts = (c.parts.opposite ? fmt(pf.extraOpposite, { n: c.parts.opposite }) : '') + (c.parts.fixed ? fmt(pf.extraFixed, { n: Math.abs(c.parts.fixed) }) : '');
+const rankOn = hasOwn(locale, 'pairRank');
+let rk: any = null;
+if (rankOn) {
+  const pr = t.pairRank;
+  const ranking = pairRanking();
+  const rank = ranking.findIndex((r) => (r.a === aId && r.b === bId) || (r.a === bId && r.b === aId)) + 1;
+  const vals = stats.map((x) => x);
+  const hi = vals.reduce((m, x) => (x.value > m.value ? x : m), vals[0]);
+  const lo = vals.reduce((m, x) => (x.value < m.value ? x : m), vals[0]);
+  const item = (id: any, score: number) => fmt(pr.item, { name: signInfo(locale, id).name, score });
+  const mine = (id: any) => list(locale, partnersOf(id).best.map((x) => item(x.id, x.score)));
+  rk = {
+    rank: fmt(pr.rank, { score: c.overall, rank, total: ranking.length }),
+    areas: hi.value === lo.value ? fmt(pr.areasEven, { value: hi.value }) : fmt(pr.areas, { best: hi.label, bestValue: hi.value, worst: lo.label, worstValue: lo.value }),
+    partners: [aId, ...(same ? [] : [bId])].map((id) => fmt(pr.partners, { sign: signInfo(locale, id).name, list: mine(id) })),
+  };
+}
 ---
 <Base locale={locale} pageId={page.id} title={title} description={fmt(t.compat.pairDescription, v)}>
   <p class="crumbs">
@@ -72,6 +89,14 @@ const extraParts = (c.parts.opposite ? fmt(pf.extraOpposite, { n: c.parts.opposi
       <p>{aspect.text}</p>
       <h3>{pf.breakdownHeading}</h3>
       <p>{fmt(pf.breakdown, { e1: A.element, e2: B.element, base: c.parts.base, aspect: aspect.name, aspectDelta: signed(c.parts.aspect), extra: extraParts, score: c.overall })}</p>
+    </>
+  )}
+  {rk && (
+    <>
+      <h2>{fmt(t.pairRank.heading, v)}</h2>
+      <p>{rk.rank}</p>
+      <p>{rk.areas}</p>
+      {rk.partners.map((x: string) => <p>{x}</p>)}
     </>
   )}
   <Sections items={extra} />
