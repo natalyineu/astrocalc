@@ -17,7 +17,7 @@ export function sunStays(year: number): Record<SignId, { from: Date; to: Date }>
 }
 
 export interface PlanetStay { body: PlanetBody; from: Date; to: Date; before: boolean; after: boolean }
-export const STAY_BODIES: PlanetBody[] = ['Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Pluto'];
+export const STAY_BODIES: PlanetBody[] = ['Venus', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune', 'Pluto'];
 
 /** For each sign, the periods during the year when a slower planet is in it (day resolution). */
 export function planetStays(year: number): Record<SignId, PlanetStay[]> {
