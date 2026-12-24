@@ -1073,9 +1073,9 @@
     "title": "Compatibilidade de {a} e {b} no zodíaco chinês: amor, trabalho e amizade",
     "description": "Compatibilidade de {a} e {b} no zodíaco chinês: {relation}, com pontuação de {score}%. O que cada animal traz, como se saem no amor, no trabalho e na amizade, e os anos de nascimento.",
     "h1": "{a} e {b}: compatibilidade no zodíaco chinês",
-    "h1Same": "{a} com {a}: compatibilidade no zodíaco chinês",
+    "h1Same": "Dupla de {a}: compatibilidade no zodíaco chinês",
     "lead": "{a} e {b} formam, segundo a tradição chinesa, {relation}. Compatibilidade geral: {score}% ({rating}).",
-    "leadSame": "{a} com {a} é uma combinação do mesmo animal, que a tradição trata como {relation}. Compatibilidade geral: {score}% ({rating}).",
+    "leadSame": "Uma dupla de {a} forma uma combinação do mesmo animal, que a tradição trata como {relation}. Compatibilidade geral: {score}% ({rating}).",
     "statsHeading": "Pontuações de compatibilidade",
     "stats": {
       "love": "Amor",
@@ -1192,9 +1192,9 @@
       "love": "{a} e {b} no amor",
       "work": "{a} e {b} no trabalho e na amizade",
       "tips": "Como fazer {a} e {b} darem certo",
-      "loveSame": "{a} com {a} no amor",
-      "workSame": "{a} com {a} no trabalho e na amizade",
-      "tipsSame": "Como fazer {a} com {a} darem certo"
+      "loveSame": "Dupla de {a} no amor",
+      "workSame": "Dupla de {a} no trabalho e na amizade",
+      "tipsSame": "Como fazer uma dupla de {a} dar certo"
     },
     "connector": "e"
   }

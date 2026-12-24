@@ -1073,7 +1073,7 @@
     "title": "Compatibilidad de {a} y {b} en el zodiaco chino: amor, trabajo y amistad",
     "description": "Compatibilidad de {a} y {b} en el zodiaco chino: {relation}, con una puntuación del {score}%. Qué aporta cada animal, cómo les va en el amor, el trabajo y la amistad, y los años de nacimiento.",
     "h1": "{a} y {b}: compatibilidad en el zodiaco chino",
-    "h1Same": "{a} y {a}: compatibilidad en el zodiaco chino",
+    "h1Same": "Dos {a}: compatibilidad en el zodiaco chino",
     "lead": "{a} y {b} forman una pareja que la tradición china llama {relation}. Compatibilidad general: {score}% ({rating}).",
     "leadSame": "Dos personas del mismo animal, {a}, comparten signo, algo que la tradición considera {relation}. Compatibilidad general: {score}% ({rating}).",
     "statsHeading": "Puntuaciones de compatibilidad",
@@ -1192,8 +1192,8 @@
       "love": "{a} y {b} en el amor",
       "work": "{a} y {b} en el trabajo y como amigos",
       "tips": "Cómo hacer que {a} y {b} funcionen",
-      "loveSame": "{a} y {a} en el amor",
-      "workSame": "{a} y {a} en el trabajo y como amigos",
+      "loveSame": "Dos {a} en el amor",
+      "workSame": "Dos {a} en el trabajo y como amigos",
       "tipsSame": "Cómo hacer que dos personas del signo {a} funcionen"
     },
     "connector": "y"
