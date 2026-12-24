@@ -2,6 +2,7 @@ import { enabledLocales, getT, localeMeta, hasOwn } from '../i18n';
 import { MOON_YEARS } from './moonCal';
 import { SKY_YEARS } from './sky';
 import { CN_IDS } from './cn';
+import { LP_IDS } from './lp';
 import { SIGN_IDS, TOOL_IDS, STATIC_PAGE_IDS } from '../data/core';
 
 export interface Page {
@@ -57,6 +58,16 @@ export function allPages(): Page[] {
         for (let j = i; j < CN_IDS.length; j++) {
           const a = CN_IDS[i], b = CN_IDS[j];
           add(`cn:${a}:${b}`, 'cnpair', `${cp.slug}/${cp.animals[i].slug}-${cp.connector}-${cp.animals[j].slug}`, { a, b });
+        }
+      }
+    }
+    if (hasOwn(code, 'lpPair')) {
+      const lp = t.lpPair;
+      add('lp:hub', 'lphub', lp.hub.slug);
+      for (let i = 0; i < LP_IDS.length; i++) {
+        for (let j = i; j < LP_IDS.length; j++) {
+          const a = LP_IDS[i], b = LP_IDS[j];
+          add(`lp:${a}:${b}`, 'lppair', `${lp.slug}/${a}-${lp.connector}-${b}`, { a, b });
         }
       }
     }

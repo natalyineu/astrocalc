@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import AdSlot from '../components/AdSlot.astro';
+import Faq from '../components/Faq.astro';
+import Sections from '../components/Sections.astro';
+import { getT, getLong, fmt, list } from '../lib/content';
+import { pageUrl } from '../lib/routes';
+import { LP_IDS, lpCompat, lpRanking } from '../lib/lp';
+const { locale, page } = Astro.props;
+const t = getT(locale);
+const lp = t.lpPair;
+const { a, b } = page.props;
+const same = a === b;
+const c = lpCompat(a, b);
+const rel = lp.relations[c.relation];
+const rating = t.compat.ratings[c.rating];
+const ta = t.lifePath[String(a)], tb = t.lifePath[String(b)];
+const tr = t.lifePath[String(c.relNumber)];
+const v = { a, b, relation: rel.name, score: c.overall, rating, love: c.love, work: c.work, trust: c.trust, rn: c.relNumber, rt: tr.title };
+const hd = lp.headings;
+const own = getLong(locale)?.lpPairs?.[`${a}-${b}`];
+const extra = own ? (['love', 'work', 'tips'] as const).filter((k) => own[k]).map((k) => ({ h: fmt(hd[same ? `${k}Same` : k], v), p: own[k] })) : undefined;
+const ranking = lpRanking();
+const best = (id: number) => list(locale, ranking.filter((r) => (r.a === id || r.b === id) && r.a !== r.b).slice(0, 3).map((r) => fmt(lp.item, { name: String(r.a === id ? r.b : r.a), score: r.overall })));
+const faq = lp.faq.map((f: { q: string; a: string }) => ({ q: fmt(f.q, v), a: fmt(f.a, v) }));
+const stats = (['love', 'work', 'trust'] as const).map((k) => ({ label: lp.stats[k], value: c[k] }));
+const delta = c.parts.master > 0 ? `+${c.parts.master}` : String(c.parts.master);
+const prof = (n: number) => ({ n, title: t.lifePath[String(n)].title, text: lp.numbers[LP_IDS.indexOf(n as any)].profile });
+const pa = prof(a), pb = prof(b);
+---
+<Base locale={locale} pageId={page.id} title={fmt(lp.title, v)} description={fmt(lp.description, v)}>
+  <p class="crumbs">
+    <a href={pageUrl(locale, 'home')}>{t.ui.home}</a> ›
+    <a href={pageUrl(locale, 'tool:life-path')}>{t.tools['life-path'].crumb}</a> ›
+    <a href={pageUrl(locale, 'lp:hub')}>{lp.hub.crumb}</a> › {a} / {b}
+  </p>
+  <h1>{fmt(same ? lp.h1Same : lp.h1, v)}</h1>
+  <p class="lead">{fmt(same ? lp.leadSame : lp.lead, v)}</p>
+  <div class="card">
+    <div class="big">{c.overall}%</div>
+    <div class="meter"><i style={`width:${c.overall}%`}></i></div>
+    {stats.map((s) => (
+      <div class="stat">
+        <span>{s.label}</span>
+        <div class="meter"><i style={`width:${s.value}%`}></i></div>
+        <strong>{s.value}%</strong>
+      </div>
+    ))}
+  </div>
+  <AdSlot slot={import.meta.env.PUBLIC_AD_SLOT_CONTENT} />
+  <h2>{fmt(lp.relationHeading, v)}</h2>
+  <p>{rel.text}</p>
+  <h2>{fmt(lp.profileHeading, { a: pa.n, title: pa.title })}</h2>
+  <p>{pa.text}</p>
+  {!same && (<><h2>{fmt(lp.profileHeading, { a: pb.n, title: pb.title })}</h2><p>{pb.text}</p></>)}
+  <h2>{fmt(lp.relNumberHeading, v)}</h2>
+  <p>{fmt(lp.relNumberLine, { a, b, rn: c.relNumber, rt: tr.title, rtext: tr.text })}</p>
+  <h2>{lp.breakdownHeading}</h2>
+  <p>{fmt(lp.breakdown, { relation: rel.name, base: c.parts.base, masterDelta: delta, score: c.overall })}</p>
+  <Sections items={extra} />
+  <p>{fmt(lp.partnersLine, { a, list: best(a) })}{!same && ' ' + fmt(lp.partnersLine, { a: b, list: best(b) })}</p>
+  <Faq heading={lp.faqHeading} items={faq} />
+  <p><a href={pageUrl(locale, 'lp:hub')}>{lp.seeAllLine}</a></p>
+</Base>

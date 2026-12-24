@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getT } from '../lib/content';
+import { pageUrl } from '../lib/routes';
+import { LP_IDS, lpCompat } from '../lib/lp';
+const { locale, page } = Astro.props;
+const t = getT(locale);
+const lp = t.lpPair;
+const h = lp.hub;
+const url = (i: number, j: number) => { const [x, y] = i <= j ? [i, j] : [j, i]; return pageUrl(locale, `lp:${LP_IDS[x]}:${LP_IDS[y]}`); };
+---
+<Base locale={locale} pageId={page.id} title={h.title} description={h.description}>
+  <p class="crumbs">
+    <a href={pageUrl(locale, 'home')}>{t.ui.home}</a> ›
+    <a href={pageUrl(locale, 'tool:life-path')}>{t.tools['life-path'].crumb}</a> › {h.crumb}
+  </p>
+  <h1>{h.h1}</h1>
+  <p class="lead">{h.lead}</p>
+  <AdSlot slot={import.meta.env.PUBLIC_AD_SLOT_CONTENT} />
+  <div style="overflow-x:auto">
+    <table>
+      <thead><tr><th></th>{LP_IDS.map((n) => <th>{n}</th>)}</tr></thead>
+      <tbody>
+        {LP_IDS.map((a, i) => (
+          <tr>
+            <th>{a}</th>
+            {LP_IDS.map((b, j) => <td><a href={url(i, j)}>{lpCompat(a, b).overall}%</a></td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">{h.matrixNote}</p>
+  {h.sections.map((x: { h: string; p: string }) => (<><h2>{x.h}</h2><p>{x.p}</p></>))}
+</Base>

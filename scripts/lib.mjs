@@ -33,5 +33,5 @@ export function unflatten(flat, shape, prefix = '') {
 export const placeholders = (s) => (s.match(/\{\w+\}/g) || []).sort().join(',');
 
 /** Keys whose value is a URL slug: must be lowercase ASCII, digits and hyphens. */
-export const isSlugKey = (k) => /(^|\.)slug$/.test(k) || k === 'signPage.dir' || k === 'compat.connector' || k === 'cnPair.connector';
+export const isSlugKey = (k) => /(^|\.)slug$/.test(k) || k === 'signPage.dir' || k === 'compat.connector' || k === 'cnPair.connector' || k === 'lpPair.connector';
 export const slugOk = (s) => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(s);

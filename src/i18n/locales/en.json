@@ -1197,5 +1197,147 @@
       "tipsSame": "Making two {a} work"
     },
     "connector": "and"
+  },
+  "lpPair": {
+    "slug": "life-path-number-compatibility",
+    "connector": "and",
+    "hub": {
+      "slug": "life-path-number-compatibility-chart",
+      "title": "Life Path Number Compatibility Chart: All 78 Pairs",
+      "description": "A full life path number compatibility chart for 1 to 9 and the master numbers 11, 22 and 33, with a score for each pairing and guides to love, work and friendship.",
+      "h1": "Life Path Number Compatibility Chart",
+      "lead": "Choose two life path numbers to see how they get on. Each cell shows the compatibility score, calculated from the traditional groups of the numbers and the effect of master numbers.",
+      "matrixNote": "Read across a row for one number, or down a column for another. Scores are the same in both directions.",
+      "crumb": "Life path compatibility",
+      "sections": [
+        {
+          "h": "What life path compatibility measures",
+          "p": "Your life path number is found by reducing your full birth date to a single digit, or to one of the master numbers 11, 22 and 33. In numerology it describes your basic temperament and the lessons you tend to meet. Compatibility compares the characters of two numbers: whether they share a pace, whether they balance each other, and where they are likely to clash. The chart above gives a score for each pairing of the twelve numbers."
+        },
+        {
+          "h": "The three groups of numbers",
+          "p": "A traditional way to read the numbers is in three groups. The numbers 1, 5 and 7 are independent seekers who value freedom and ideas. The numbers 2, 4 and 8 are builders who value structure, loyalty and results. The numbers 3, 6 and 9 are givers who value people, beauty and meaning. Two numbers from the same group usually get along easily, and numbers from different groups bring different gifts."
+        },
+        {
+          "h": "Master numbers in relationships",
+          "p": "The master numbers 11, 22 and 33 are treated as intensified versions of 2, 4 and 6. A master number often feels more driven, more sensitive and more pressured than its root, and this can make relationships richer and also more demanding. Our scores treat a master number as slightly more difficult to match, except with its own root number, where the shared character makes for a close bond."
+        },
+        {
+          "h": "The relationship number",
+          "p": "Adding two life path numbers and reducing the total gives a relationship number that describes the character of the pair as a unit. For example, a 3 and a 4 add up to 7, so their shared theme is reflection and learning, while a 1 and a 1 add up to 2, the theme of partnership. Each pair page shows this number and what it suggests."
+        },
+        {
+          "h": "How to use the chart",
+          "p": "Treat the scores as a way to start a conversation, not as a prediction. People with a low score can have excellent relationships if they understand each other's differences, and people with a high score can still struggle if they stop communicating. Open the page for a pairing to read how the two numbers behave in love, at work and as friends, and what the relationship number says about them."
+        }
+      ]
+    },
+    "title": "Life Path {a} and {b} Compatibility: Love, Work and Friendship",
+    "description": "Life path {a} and {b} compatibility in numerology: {relation}, a score of {score}%. What each number brings, how they fare in love, work and friendship, and their relationship number.",
+    "h1": "Life Path {a} and {b}: Compatibility",
+    "h1Same": "Two Life Path {a}s: Compatibility",
+    "lead": "Life path {a} and life path {b} form what numerology calls {relation}. Overall compatibility: {score}% ({rating}).",
+    "leadSame": "Two people with life path {a} share the same number, which numerology treats as {relation}. Overall compatibility: {score}% ({rating}).",
+    "stats": {
+      "love": "Love",
+      "work": "Work and friendship",
+      "trust": "Trust"
+    },
+    "profileHeading": "Life path {a}: {title}",
+    "relationHeading": "Relationship type: {relation}",
+    "relNumberHeading": "The relationship number is {rn}",
+    "relNumberLine": "Adding {a} and {b} and reducing the result gives {rn}, the number of {rt}. In numerology this describes the character of the pair as a unit: {rtext}",
+    "breakdownHeading": "How the score is built",
+    "breakdown": "The score starts from the relationship type, {relation}, which gives a base of {base}. Master numbers adjust it by {masterDelta}, and the total is limited to a range of 20 to 98. This gives {score}%. The love, work and trust figures use the same inputs with small adjustments, and there is no randomness, so the same two numbers always give the same result.",
+    "faqHeading": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Are life path {a} and {b} compatible?",
+        "a": "Numerology describes them as {relation}, with an overall score of {score}% ({rating}). Compatibility shows tendencies, not destiny, and a full birth chart, personal history and choices matter more than one number."
+      },
+      {
+        "q": "Can life path {a} and {b} have a good marriage?",
+        "a": "Yes. The score shows how easy the match is likely to feel, not whether it can succeed. With a love score of {love}%, the key for these two numbers is understanding each other's pace and speaking openly."
+      },
+      {
+        "q": "How do life path {a} and {b} work together?",
+        "a": "The work and friendship score is {work}%. Whatever the number, partnerships go best when each person has a clear role and credit is shared openly."
+      }
+    ],
+    "partnersLine": "The three best matches for life path {a} are {list}.",
+    "item": "life path {name} ({score}%)",
+    "seeAllLine": "See the full life path compatibility chart",
+    "headings": {
+      "love": "Life path {a} and {b} in love",
+      "work": "Life path {a} and {b} at work and as friends",
+      "tips": "Making life path {a} and {b} work",
+      "loveSame": "Two life path {a}s in love",
+      "workSame": "Two life path {a}s at work and as friends",
+      "tipsSame": "Making two life path {a}s work"
+    },
+    "relations": {
+      "same": {
+        "name": "a mirror pairing (the same number)",
+        "text": "When two people share a life path number they understand each other's motives almost instantly, because each is looking at the other's strengths and weaknesses from the inside. That brings sympathy and loyalty, and it also brings the same blind spots: where one struggles, the other is likely to struggle too. The relationship works best when each person uses the other as a mirror for growth rather than a place to hide."
+      },
+      "masterRoot": {
+        "name": "a master number and its root",
+        "text": "A master number (11, 22 or 33) and its root (2, 4 or 6) share the same underlying character, but the master number lives it with greater intensity. The root partner often feels calmer and more practical, while the master partner feels more driven and more sensitive. This is a close and supportive match: the root number can steady the master number, and the master number can inspire the root."
+      },
+      "sameGroup": {
+        "name": "a harmonious group pairing",
+        "text": "Numerology traditionally sorts the numbers into three groups of three: 1, 5 and 7 are the independent seekers, 2, 4 and 8 are the builders who value structure, and 3, 6 and 9 are the people-oriented givers. Two numbers from the same group tend to share a pace, a set of priorities and a way of solving problems, so the relationship feels natural and needs little explanation. The caution is that shared habits can also mean shared weaknesses."
+      },
+      "complement": {
+        "name": "a complementary pairing",
+        "text": "Here a builder number (2, 4 or 8) meets a giver number (3, 6 or 9). The builders offer structure, patience and follow-through, and the givers offer warmth, imagination and emotional openness. Each supplies something the other finds hard to produce alone. The relationship feels balanced when the practical partner appreciates the feelings of the expressive one, and the expressive partner values the stability on offer."
+      },
+      "spark": {
+        "name": "a lively, contrasting pairing",
+        "text": "A seeker number (1, 5 or 7) meets a giver number (3, 6 or 9). The pairing is energetic and often exciting, because the seeker's independence and curiosity meet the giver's warmth and sociability. The strain appears when the seeker wants space and the giver wants closeness. With honest talk about freedom and attention, the pair can be very stimulating."
+      },
+      "tension": {
+        "name": "a challenging, growth-oriented pairing",
+        "text": "A seeker number (1, 5 or 7) meets a builder number (2, 4 or 8). The seeker wants change and independence, while the builder wants stability and plans, so the two can pull in opposite directions about pace, risk and routine. The pairing is the hardest on paper, but the differences also teach the most: the seeker learns reliability, and the builder learns flexibility. Patience and clear agreements matter here."
+      }
+    },
+    "numbers": [
+      {
+        "profile": "Life path 1 is the path of the initiator. People with this number are independent, original and driven to lead, and they usually prefer to try their own way before asking for directions. They are at their best when they have room to start things and a partner who respects their decisions. The lesson of the number is to share control and to listen as well as lead."
+      },
+      {
+        "profile": "Life path 2 is the path of the partner. People with this number are sensitive, patient and gifted at reading what others feel, which makes them natural mediators and loyal companions. They thrive in close one-to-one bonds. The lesson of the number is to speak up for their own needs instead of keeping the peace at any cost."
+      },
+      {
+        "profile": "Life path 3 is the path of the communicator. People with this number are expressive, funny and creative, and they bring colour to any room. They need an audience for their ideas and a partner who enjoys their company. The lesson of the number is to focus their scattered talents and to face difficult feelings instead of joking them away."
+      },
+      {
+        "profile": "Life path 4 is the path of the builder. People with this number are practical, disciplined and reliable, and they take promises seriously. They like routine, clear plans and visible results. The lesson of the number is to stay flexible, to accept that not everything can be controlled, and to make room for rest and play."
+      },
+      {
+        "profile": "Life path 5 is the path of the adventurer. People with this number are curious, adaptable and restless, and they need change, travel and fresh experiences to feel alive. They are charming and quick learners. The lesson of the number is to commit without feeling caged and to finish what they start."
+      },
+      {
+        "profile": "Life path 6 is the path of the nurturer. People with this number are warm, responsible and devoted to family and community, and they are happiest when they are caring for someone. They have strong standards for home and beauty. The lesson of the number is to avoid taking on everyone's burdens and to accept help in return."
+      },
+      {
+        "profile": "Life path 7 is the path of the seeker. People with this number are analytical, private and drawn to questions of meaning, and they need time alone to think. They trust evidence and instinct more than opinion. The lesson of the number is to open up, to trust other people and to let partners close without testing them."
+      },
+      {
+        "profile": "Life path 8 is the path of the powerhouse. People with this number are ambitious, strategic and good with money and authority, and they set high standards for themselves and others. They want results and respect. The lesson of the number is to balance success with warmth, and to value people above status."
+      },
+      {
+        "profile": "Life path 9 is the path of the humanitarian. People with this number are compassionate, idealistic and generous, and they often feel responsible for a larger picture than their own life. They are tolerant and wise beyond their years. The lesson of the number is to let go of old attachments and to receive as well as give."
+      },
+      {
+        "profile": "Life path 11 is the first master number, the path of the visionary. People with this number are intuitive, inspiring and highly sensitive, and they often feel things before others do. They carry strong inner ideals and can be nervous and self-critical. The lesson of the number is to ground its vision in daily life and to protect its energy."
+      },
+      {
+        "profile": "Life path 22 is the master builder. People with this number combine practical skill with large vision and can turn big dreams into lasting structures, from businesses to communities. They also feel the pressure of high expectations. The lesson of the number is to use that power patiently and to avoid perfectionism and burnout."
+      },
+      {
+        "profile": "Life path 33 is the master teacher, the rarest of the master numbers. People with this number are selfless, healing and devoted to uplifting others, often through teaching, care or the arts. They can neglect their own needs. The lesson of the number is to care for themselves with the same devotion that they give away."
+      }
+    ]
   }
 }
