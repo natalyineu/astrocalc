@@ -1197,5 +1197,147 @@
       "tipsSame": "Réussir la relation entre deux personnes du signe {a}"
     },
     "connector": "et"
+  },
+  "lpPair": {
+    "slug": "compatibilite-chemin-de-vie",
+    "connector": "et",
+    "hub": {
+      "slug": "tableau-compatibilite-chemin-de-vie",
+      "title": "Tableau de compatibilité des chemins de vie : les 78 couples",
+      "description": "Un tableau complet de compatibilité des chemins de vie de 1 à 9 et des nombres maîtres 11, 22 et 33, avec un score pour chaque couple et des guides sur l'amour, le travail et l'amitié.",
+      "h1": "Tableau de compatibilité des chemins de vie",
+      "lead": "Choisissez deux chemins de vie pour voir comment ils s'accordent. Chaque case indique le score de compatibilité, calculé d'après les groupes traditionnels de nombres et l'effet des nombres maîtres.",
+      "matrixNote": "Lisez une ligne pour un nombre, ou une colonne pour un autre. Les scores sont identiques dans les deux sens.",
+      "crumb": "Compatibilité des chemins de vie",
+      "sections": [
+        {
+          "h": "Ce que mesure la compatibilité des chemins de vie",
+          "p": "Votre chemin de vie s'obtient en réduisant votre date de naissance complète à un seul chiffre, ou à l'un des nombres maîtres 11, 22 et 33. En numérologie, il décrit votre tempérament de base et les leçons que vous rencontrez le plus souvent. La compatibilité compare le caractère de deux nombres : partagent-ils le même rythme, se complètent-ils, et où risquent-ils de s'opposer ? Le tableau ci-dessus donne un score pour chaque association des douze nombres."
+        },
+        {
+          "h": "Les trois groupes de nombres",
+          "p": "Une lecture traditionnelle répartit les nombres en trois groupes. Les nombres 1, 5 et 7 sont les chercheurs indépendants, attachés à la liberté et aux idées. Les nombres 2, 4 et 8 sont les bâtisseurs, qui valorisent la structure, la loyauté et les résultats. Les nombres 3, 6 et 9 sont les donneurs, attachés aux gens, à la beauté et au sens. Deux nombres du même groupe s'entendent généralement sans effort, tandis que des nombres de groupes différents apportent des qualités différentes."
+        },
+        {
+          "h": "Les nombres maîtres en couple",
+          "p": "Les nombres maîtres 11, 22 et 33 sont considérés comme des versions amplifiées de 2, 4 et 6. Un nombre maître se sent souvent plus exigeant, plus sensible et plus sous pression que sa racine, ce qui peut enrichir la relation comme la rendre plus difficile. Nos scores jugent un nombre maître un peu plus délicat à associer, sauf avec son propre nombre racine, où le caractère commun crée un lien étroit."
+        },
+        {
+          "h": "Le nombre de la relation",
+          "p": "Additionner deux chemins de vie et réduire le total donne un nombre de la relation, qui décrit le caractère du couple comme une unité. Par exemple, un 3 et un 4 donnent 7, leur thème commun est donc la réflexion et l'apprentissage, tandis qu'un 1 et un 1 donnent 2, le thème du partenariat. Chaque page de couple affiche ce nombre et ce qu'il suggère."
+        },
+        {
+          "h": "Comment utiliser le tableau",
+          "p": "Voyez les scores comme une façon d'ouvrir la conversation, pas comme une prédiction. Des personnes au score faible peuvent vivre une excellente relation si elles comprennent leurs différences, et des personnes au score élevé peuvent rencontrer des difficultés si elles cessent de se parler. Ouvrez la page d'un couple pour lire comment les deux nombres se comportent en amour, au travail et en amitié, et ce que dit le nombre de leur relation."
+        }
+      ]
+    },
+    "title": "Compatibilité des chemins de vie {a} et {b} : amour, travail et amitié",
+    "description": "Compatibilité des chemins de vie {a} et {b} en numérologie : {relation}, avec un score de {score} %. Ce qu'apporte chaque nombre, leur accord en amour, au travail et en amitié, et leur nombre de la relation.",
+    "h1": "Chemins de vie {a} et {b} : compatibilité",
+    "h1Same": "Deux personnes du chemin de vie {a} : compatibilité",
+    "lead": "Les chemins de vie {a} et {b} forment ce que la numérologie appelle {relation}. Compatibilité globale : {score} % ({rating}).",
+    "leadSame": "Deux personnes du chemin de vie {a} partagent le même nombre, ce que la numérologie considère comme {relation}. Compatibilité globale : {score} % ({rating}).",
+    "stats": {
+      "love": "Amour",
+      "work": "Travail et amitié",
+      "trust": "Confiance"
+    },
+    "profileHeading": "Chemin de vie {a} : {title}",
+    "relationHeading": "Type de relation : {relation}",
+    "relNumberHeading": "Le nombre de la relation est {rn}",
+    "relNumberLine": "Additionner {a} et {b} puis réduire le résultat donne {rn}, le nombre de {rt}. En numérologie, il décrit le caractère du couple comme une unité : {rtext}",
+    "breakdownHeading": "Comment le score est construit",
+    "breakdown": "Le score part du type de relation, {relation}, qui donne une base de {base}. Les nombres maîtres l'ajustent de {masterDelta}, et le total est limité à une plage de 20 à 98. On obtient ainsi {score} %. Les chiffres d'amour, de travail et de confiance reposent sur les mêmes données avec de légers ajustements, et il n'y a aucun hasard : les deux mêmes nombres donnent toujours le même résultat.",
+    "faqHeading": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Les chemins de vie {a} et {b} sont-ils compatibles ?",
+        "a": "La numérologie y voit {relation}, avec un score global de {score} % ({rating}). La compatibilité indique des tendances, pas un destin, et un thème natal complet, un vécu personnel et vos choix comptent plus qu'un seul nombre."
+      },
+      {
+        "q": "Les chemins de vie {a} et {b} peuvent-ils former un bon mariage ?",
+        "a": "Oui. Le score indique la facilité probable de l'association, pas ses chances de réussir. Avec un score d'amour de {love} %, la clé pour ces deux nombres est de comprendre le rythme de l'autre et de parler ouvertement."
+      },
+      {
+        "q": "Comment les chemins de vie {a} et {b} travaillent-ils ensemble ?",
+        "a": "Le score de travail et d'amitié est de {work} %. Quel que soit le nombre, une collaboration fonctionne mieux quand chacun a un rôle clair et que le mérite est partagé ouvertement."
+      }
+    ],
+    "partnersLine": "Les trois meilleures associations pour le chemin de vie {a} sont {list}.",
+    "item": "chemin de vie {name} ({score} %)",
+    "seeAllLine": "Voir le tableau complet de compatibilité des chemins de vie",
+    "headings": {
+      "love": "Chemins de vie {a} et {b} en amour",
+      "work": "Chemins de vie {a} et {b} au travail et en amitié",
+      "tips": "Réussir l'association des chemins de vie {a} et {b}",
+      "loveSame": "Deux personnes du chemin de vie {a} en amour",
+      "workSame": "Deux personnes du chemin de vie {a} au travail et en amitié",
+      "tipsSame": "Réussir la relation de deux personnes du chemin de vie {a}"
+    },
+    "relations": {
+      "same": {
+        "name": "un duo miroir (le même nombre)",
+        "text": "Lorsque deux personnes partagent le même chemin de vie, elles comprennent presque aussitôt leurs motivations respectives, car chacune voit de l'intérieur les forces et les faiblesses de l'autre. Cela apporte de la sympathie et de la loyauté, mais aussi les mêmes angles morts : là où l'une peine, l'autre risque de peiner aussi. La relation fonctionne le mieux quand chacun se sert de l'autre comme d'un miroir pour progresser plutôt que comme d'un refuge."
+      },
+      "masterRoot": {
+        "name": "un nombre maître et sa racine",
+        "text": "Un nombre maître (11, 22 ou 33) et sa racine (2, 4 ou 6) partagent le même caractère profond, mais le nombre maître le vit avec plus d'intensité. Le partenaire racine se sent souvent plus calme et plus pratique, tandis que le partenaire maître se sent plus exigeant et plus sensible. C'est une association proche et solidaire : la racine peut stabiliser le nombre maître, et le nombre maître peut inspirer la racine."
+      },
+      "sameGroup": {
+        "name": "un duo harmonieux issu du même groupe",
+        "text": "La numérologie classe traditionnellement les nombres en trois groupes de trois : 1, 5 et 7 sont les chercheurs indépendants, 2, 4 et 8 sont les bâtisseurs attachés à la structure, et 3, 6 et 9 sont les donneurs tournés vers les autres. Deux nombres du même groupe partagent en général un rythme, des priorités et une façon de résoudre les problèmes, si bien que la relation semble naturelle et demande peu d'explications. La réserve, c'est que des habitudes communes peuvent aussi signifier des faiblesses communes."
+      },
+      "complement": {
+        "name": "un duo complémentaire",
+        "text": "Ici, un nombre bâtisseur (2, 4 ou 8) rencontre un nombre donneur (3, 6 ou 9). Les bâtisseurs offrent structure, patience et persévérance, et les donneurs offrent chaleur, imagination et ouverture émotionnelle. Chacun apporte ce que l'autre produit difficilement seul. La relation paraît équilibrée quand le partenaire pratique apprécie les sentiments du partenaire expressif, et que celui-ci valorise la stabilité qu'on lui offre."
+      },
+      "spark": {
+        "name": "un duo vif et contrasté",
+        "text": "Un nombre chercheur (1, 5 ou 7) rencontre un nombre donneur (3, 6 ou 9). L'association est énergique et souvent stimulante, car l'indépendance et la curiosité du chercheur croisent la chaleur et la sociabilité du donneur. La tension apparaît quand le chercheur veut de l'espace et que le donneur veut de la proximité. Avec une discussion honnête sur la liberté et l'attention, le couple peut être très stimulant."
+      },
+      "tension": {
+        "name": "un duo exigeant, tourné vers la croissance",
+        "text": "Un nombre chercheur (1, 5 ou 7) rencontre un nombre bâtisseur (2, 4 ou 8). Le chercheur veut du changement et de l'indépendance, le bâtisseur veut de la stabilité et des plans, et tous deux peuvent donc tirer dans des directions opposées sur le rythme, le risque et la routine. Sur le papier, c'est l'association la plus difficile, mais ces différences sont aussi les plus instructives : le chercheur apprend la fiabilité, le bâtisseur apprend la souplesse. La patience et des accords clairs comptent ici."
+      }
+    },
+    "numbers": [
+      {
+        "profile": "Le chemin de vie 1 est celui de l'initiateur. Les personnes de ce nombre sont indépendantes, originales et poussées à diriger, et elles préfèrent généralement essayer leur propre voie avant de demander leur chemin. Elles sont à leur meilleur quand elles ont la place de lancer des projets et un partenaire qui respecte leurs décisions. La leçon de ce nombre est de partager le contrôle et d'écouter autant que de mener."
+      },
+      {
+        "profile": "Le chemin de vie 2 est celui du partenaire. Les personnes de ce nombre sont sensibles, patientes et douées pour percevoir ce que les autres ressentent, ce qui en fait des médiatrices naturelles et des compagnons fidèles. Elles s'épanouissent dans les liens étroits en tête-à-tête. La leçon de ce nombre est d'exprimer ses propres besoins au lieu de préserver la paix à tout prix."
+      },
+      {
+        "profile": "Le chemin de vie 3 est celui du communicant. Les personnes de ce nombre sont expressives, drôles et créatives, et elles mettent de la couleur dans n'importe quelle pièce. Elles ont besoin d'un public pour leurs idées et d'un partenaire qui apprécie leur compagnie. La leçon de ce nombre est de concentrer des talents dispersés et d'affronter les émotions difficiles au lieu de les écarter par la plaisanterie."
+      },
+      {
+        "profile": "Le chemin de vie 4 est celui du bâtisseur. Les personnes de ce nombre sont pratiques, disciplinées et fiables, et elles prennent leurs promesses au sérieux. Elles aiment la routine, les plans clairs et les résultats visibles. La leçon de ce nombre est de rester souple, d'accepter que tout ne peut pas être contrôlé et de faire une place au repos et au jeu."
+      },
+      {
+        "profile": "Le chemin de vie 5 est celui de l'aventurier. Les personnes de ce nombre sont curieuses, adaptables et agitées, et elles ont besoin de changement, de voyages et d'expériences nouvelles pour se sentir vivantes. Elles sont charmantes et apprennent vite. La leçon de ce nombre est de s'engager sans se sentir enfermé et de finir ce qu'on commence."
+      },
+      {
+        "profile": "Le chemin de vie 6 est celui du protecteur. Les personnes de ce nombre sont chaleureuses, responsables et dévouées à leur famille et à leur communauté, et elles sont plus heureuses quand elles prennent soin de quelqu'un. Elles ont des exigences élevées pour le foyer et la beauté. La leçon de ce nombre est d'éviter de porter le fardeau de tout le monde et d'accepter de l'aide en retour."
+      },
+      {
+        "profile": "Le chemin de vie 7 est celui du chercheur. Les personnes de ce nombre sont analytiques, secrètes et attirées par les questions de sens, et elles ont besoin de temps seules pour réfléchir. Elles se fient davantage aux preuves et à l'instinct qu'aux opinions. La leçon de ce nombre est de s'ouvrir, de faire confiance aux autres et de laisser ses partenaires s'approcher sans les mettre à l'épreuve."
+      },
+      {
+        "profile": "Le chemin de vie 8 est celui de la puissance. Les personnes de ce nombre sont ambitieuses, stratèges et à l'aise avec l'argent et l'autorité, et elles placent la barre haut pour elles-mêmes comme pour les autres. Elles recherchent des résultats et du respect. La leçon de ce nombre est d'équilibrer la réussite et la chaleur humaine, et de placer les gens au-dessus du statut."
+      },
+      {
+        "profile": "Le chemin de vie 9 est celui de l'humaniste. Les personnes de ce nombre sont compatissantes, idéalistes et généreuses, et elles se sentent souvent responsables d'un tableau plus vaste que leur propre vie. Elles sont tolérantes et sages au-delà de leur âge. La leçon de ce nombre est de lâcher les anciens attachements et de savoir recevoir autant que donner."
+      },
+      {
+        "profile": "Le chemin de vie 11 est le premier nombre maître, celui du visionnaire. Les personnes de ce nombre sont intuitives, inspirantes et très sensibles, et elles perçoivent souvent les choses avant les autres. Elles portent de forts idéaux intérieurs et peuvent être nerveuses et autocritiques. La leçon de ce nombre est d'ancrer sa vision dans le quotidien et de protéger son énergie."
+      },
+      {
+        "profile": "Le chemin de vie 22 est celui du grand bâtisseur. Les personnes de ce nombre allient un savoir-faire pratique à une vaste vision et savent transformer de grands rêves en structures durables, des entreprises aux communautés. Elles ressentent aussi la pression des attentes élevées. La leçon de ce nombre est d'user de ce pouvoir avec patience et d'éviter le perfectionnisme et l'épuisement."
+      },
+      {
+        "profile": "Le chemin de vie 33 est celui du grand maître, le plus rare des nombres maîtres. Les personnes de ce nombre sont désintéressées, apaisantes et dévouées à l'élévation des autres, souvent par l'enseignement, le soin ou les arts. Elles peuvent négliger leurs propres besoins. La leçon de ce nombre est de prendre soin de soi avec le même dévouement que celui qu'on donne aux autres."
+      }
+    ]
   }
 }

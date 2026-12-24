@@ -1197,5 +1197,147 @@
       "tipsSame": "İki {a} ilişkisini yürütmek"
     },
     "connector": "ve"
+  },
+  "lpPair": {
+    "slug": "yasam-yolu-uyumu",
+    "connector": "ve",
+    "hub": {
+      "slug": "yasam-yolu-uyum-tablosu",
+      "title": "Yaşam Yolu Sayısı Uyum Tablosu: 78 Eşleşmenin Tamamı",
+      "description": "1'den 9'a kadar sayılar ile 11, 22 ve 33 usta sayıları için eksiksiz yaşam yolu uyum tablosu; her eşleşme için bir puan ve aşk, iş ve arkadaşlık rehberleri.",
+      "h1": "Yaşam Yolu Sayısı Uyum Tablosu",
+      "lead": "İki yaşam yolu sayısı seç ve birbirleriyle nasıl anlaştıklarına bak. Her hücre, sayıların geleneksel gruplarından ve usta sayıların etkisinden hesaplanan uyum puanını gösterir.",
+      "matrixNote": "Bir sayı için satır boyunca, diğeri için sütun boyunca oku. Puanlar iki yönde de aynıdır.",
+      "crumb": "Yaşam yolu uyumu",
+      "sections": [
+        {
+          "h": "Yaşam yolu uyumu neyi ölçer",
+          "p": "Yaşam yolu sayın, tam doğum tarihinin tek bir haneye ya da 11, 22 ve 33 usta sayılarından birine indirgenmesiyle bulunur. Numerolojide temel mizacını ve hayatta sık karşılaştığın dersleri anlatır. Uyum, iki sayının karakterini karşılaştırır: aynı tempoda mı ilerliyorlar, birbirlerini dengeliyorlar mı, nerede çatışmaya yatkınlar. Yukarıdaki tablo, on iki sayının her ikili eşleşmesi için bir puan verir."
+        },
+        {
+          "h": "Sayıların üç grubu",
+          "p": "Sayıları okumanın geleneksel yollarından biri üç gruba ayırmaktır. 1, 5 ve 7 özgürlüğe ve fikirlere değer veren bağımsız arayıcılardır. 2, 4 ve 8 düzene, sadakate ve sonuca değer veren kuruculardır. 3, 6 ve 9 insana, güzelliğe ve anlama değer veren vericilerdir. Aynı gruptan iki sayı genellikle kolay anlaşır; farklı gruplardan gelen sayılar ise birbirine farklı armağanlar sunar."
+        },
+        {
+          "h": "İlişkilerde usta sayılar",
+          "p": "11, 22 ve 33 usta sayıları, 2, 4 ve 6 sayılarının yoğunlaşmış hâli olarak görülür. Usta sayı çoğu zaman köküne göre daha tutkulu, daha duyarlı ve daha baskı altında hisseder; bu da ilişkileri hem daha zengin hem daha zorlayıcı kılabilir. Puanlarımız usta sayıyı, ortak karakterin yakın bir bağ kurduğu kendi kökü dışında, eşleşmesi biraz daha zor sayar."
+        },
+        {
+          "h": "İlişki sayısı",
+          "p": "İki yaşam yolu sayısını toplayıp sonucu indirgediğinde, çiftin bir bütün olarak karakterini anlatan ilişki sayısı çıkar. Örneğin 3 ile 4 toplandığında 7 eder; ortak temaları düşünme ve öğrenmedir. 1 ile 1 ise 2 eder ve teması ortaklıktır. Her eşleşme sayfası bu sayıyı ve neyi düşündürdüğünü gösterir."
+        },
+        {
+          "h": "Tablo nasıl kullanılır",
+          "p": "Puanları bir kehanet olarak değil, sohbeti başlatmanın bir yolu olarak gör. Puanı düşük olanlar birbirlerinin farklılıklarını anlarsa harika ilişkiler kurabilir; puanı yüksek olanlar ise konuşmayı bırakırsa zorlanabilir. Bir eşleşmenin sayfasını açıp iki sayının aşkta, iş hayatında ve arkadaşlıkta nasıl davrandığını ve ilişki sayısının onlar hakkında ne söylediğini oku. Tablo yalnızca bir başlangıç noktasıdır: bir çiftin sayılarına bakmak, ilişkideki güçlü yönleri ve dikkat isteyen alanları konuşmak için güzel bir fırsat verir, ama her ilişki kendi hikâyesini kendisi yazar."
+        }
+      ]
+    },
+    "title": "{a} ve {b} Yaşam Yolu Uyumu: Aşk, İş ve Arkadaşlık",
+    "description": "Numerolojide {a} ve {b} yaşam yolu uyumu: {relation}, %{score} puan. Her sayının ne getirdiği, aşkta, işte ve arkadaşlıkta nasıl olduklarını ve ilişki sayılarını gör.",
+    "h1": "{a} ve {b} Yaşam Yolu: Uyum",
+    "h1Same": "{a} Yaşam Yolundaki İki Kişi: Uyum",
+    "lead": "{a} numaralı yaşam yolu ile {b} numaralı yaşam yolu, numerolojinin {relation} dediği ilişkiyi oluşturur. Genel uyum: %{score} ({rating}).",
+    "leadSame": "{a} numaralı yaşam yoluna sahip iki kişi aynı sayıyı paylaşır; numeroloji bunu {relation} olarak değerlendirir. Genel uyum: %{score} ({rating}).",
+    "stats": {
+      "love": "Aşk",
+      "work": "İş ve arkadaşlık",
+      "trust": "Güven"
+    },
+    "profileHeading": "{a} numaralı yaşam yolu: {title}",
+    "relationHeading": "İlişki türü: {relation}",
+    "relNumberHeading": "İlişki sayısı {rn}",
+    "relNumberLine": "{a} ile {b} toplanıp sonuç indirgendiğinde {rn} çıkar; bu, {rt} sayısıdır. Numerolojide bu, çiftin bir bütün olarak karakterini anlatır: {rtext}",
+    "breakdownHeading": "Puan nasıl oluşuyor",
+    "breakdown": "Puan, ilişki türünden başlar; {relation} için taban değer {base} olur. Usta sayılar bunu {masterDelta} kadar değiştirir ve toplam 20 ile 98 arasında sınırlanır. Sonuç %{score} olur. Aşk, iş ve güven rakamları aynı girdileri küçük ayarlamalarla kullanır; rastgelelik yoktur, bu yüzden aynı iki sayı her zaman aynı sonucu verir.",
+    "faqHeading": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "{a} ve {b} yaşam yolları uyumlu mu?",
+        "a": "Numeroloji bunları {relation} olarak tanımlar; genel puan %{score} ({rating}). Uyum eğilimleri gösterir, kaderi değil; tek bir sayıdan çok tam bir doğum haritası, kişisel geçmiş ve tercihler belirleyicidir."
+      },
+      {
+        "q": "{a} ve {b} yaşam yolları iyi bir evlilik yapabilir mi?",
+        "a": "Evet. Puan, eşleşmenin ne kadar kolay hissettireceğini gösterir, başarılı olup olamayacağını değil. Aşk puanı %{love} olan bu iki sayı için anahtar, birbirinin temposunu anlamak ve açıkça konuşmaktır."
+      },
+      {
+        "q": "{a} ve {b} yaşam yolları birlikte nasıl çalışır?",
+        "a": "İş ve arkadaşlık puanı %{work}. Hangi sayı olursa olsun, ortaklıklar her kişinin net bir rolü olduğunda ve başarı açıkça paylaşıldığında en iyi işler."
+      }
+    ],
+    "partnersLine": "{a} numaralı yaşam yolu için en iyi üç eşleşme: {list}.",
+    "item": "{name} numaralı yaşam yolu (%{score})",
+    "seeAllLine": "Tüm yaşam yolu uyum tablosuna bak",
+    "headings": {
+      "love": "{a} ve {b} yaşam yolları aşkta",
+      "work": "{a} ve {b} yaşam yolları iş hayatında ve arkadaşlıkta",
+      "tips": "{a} ve {b} yaşam yolu ilişkisi nasıl yürür",
+      "loveSame": "{a} yaşam yolundaki iki kişi aşkta",
+      "workSame": "{a} yaşam yolundaki iki kişi iş hayatında ve arkadaşlıkta",
+      "tipsSame": "{a} yaşam yolundaki iki kişinin ilişkisi nasıl yürür"
+    },
+    "relations": {
+      "same": {
+        "name": "ayna eşleşmesi (aynı sayı)",
+        "text": "İki kişi aynı yaşam yolu sayısını paylaştığında, her biri diğerinin güçlü ve zayıf yanlarına içeriden baktığı için birbirlerinin nedenlerini neredeyse anında anlar. Bu anlayış ve sadakat getirir, aynı zamanda aynı kör noktaları da: biri zorlandığında diğerinin de zorlanması olasıdır. İlişki, her biri diğerini saklanacak bir yer olarak değil, gelişim için bir ayna olarak kullandığında en iyi işler."
+      },
+      "masterRoot": {
+        "name": "usta sayı ve kökü",
+        "text": "Bir usta sayı (11, 22 ya da 33) ile kökü (2, 4 ya da 6) aynı temel karakteri paylaşır, ancak usta sayı bunu çok daha yoğun yaşar. Kök sayıdaki kişi çoğunlukla daha sakin ve pratik hisseder; usta sayıdaki kişi ise daha tutkulu ve daha duyarlı. Bu yakın ve destekleyici bir eşleşmedir: kök sayı usta sayıyı dengeleyebilir, usta sayı da kök sayıya ilham verebilir."
+      },
+      "sameGroup": {
+        "name": "uyumlu bir grup eşleşmesi",
+        "text": "Numeroloji sayıları geleneksel olarak üçer kişilik üç gruba ayırır: 1, 5 ve 7 bağımsız arayıcılar, 2, 4 ve 8 düzene değer veren kurucular, 3, 6 ve 9 ise insan odaklı vericilerdir. Aynı gruptan iki sayı çoğunlukla aynı tempoyu, benzer öncelikleri ve sorunlara yaklaşımı paylaşır; bu yüzden ilişki doğal hisseder ve çok az açıklama gerektirir. Dikkat edilecek nokta, ortak alışkanlıkların ortak zayıflıklar anlamına da gelebilmesidir."
+      },
+      "complement": {
+        "name": "birbirini tamamlayan bir eşleşme",
+        "text": "Burada bir kurucu sayı (2, 4 ya da 8) bir verici sayıyla (3, 6 ya da 9) buluşur. Kurucular düzen, sabır ve sonuna kadar götürme gücü sunar; vericiler sıcaklık, hayal gücü ve duygusal açıklık. Her biri, diğerinin tek başına üretmekte zorlandığı şeyi sağlar. İlişki, pratik taraf duygusal tarafın hislerine değer verdiğinde, ifade eden taraf da sunulan istikrarı takdir ettiğinde dengeli hisseder."
+      },
+      "spark": {
+        "name": "canlı, zıt bir eşleşme",
+        "text": "Bir arayıcı sayı (1, 5 ya da 7) bir verici sayıyla (3, 6 ya da 9) buluşur. Arayıcının bağımsızlığı ve merakı vericinin sıcaklığı ve sosyalliğiyle karşılaştığı için eşleşme enerjik ve çoğu zaman heyecan vericidir. Gerginlik, arayıcı alan, verici yakınlık istediğinde ortaya çıkar. Özgürlük ve ilgi üzerine dürüst bir konuşmayla çift çok canlandırıcı olabilir."
+      },
+      "tension": {
+        "name": "zorlayıcı, gelişim odaklı bir eşleşme",
+        "text": "Bir arayıcı sayı (1, 5 ya da 7) bir kurucu sayıyla (2, 4 ya da 8) buluşur. Arayıcı değişim ve bağımsızlık ister, kurucu istikrar ve planlar; bu yüzden ikisi tempo, risk ve rutin konusunda zıt yönlere çekilebilir. Kâğıt üzerinde en zor eşleşmedir, ama farklılıklar en çok öğreten şeydir: arayıcı güvenilir olmayı, kurucu esnek olmayı öğrenir. Burada sabır ve net anlaşmalar önemlidir."
+      }
+    },
+    "numbers": [
+      {
+        "profile": "1 numaralı yaşam yolu, başlatıcının yoludur. Bu sayıdaki kişiler bağımsız, özgün ve liderlik etmeye yatkındır; genellikle yol sormadan önce kendi yöntemlerini denemeyi tercih ederler. İşleri başlatacak alan ve kararlarına saygı duyan bir partner bulduklarında en iyi hâllerindedirler. Sayının dersi, kontrolü paylaşmak ve yalnızca yönetmek değil dinlemektir."
+      },
+      {
+        "profile": "2 numaralı yaşam yolu, ortağın yoludur. Bu sayıdaki kişiler duyarlı, sabırlı ve başkalarının hislerini okumakta yeteneklidir; bu da onları doğal arabulucular ve sadık yol arkadaşları yapar. Birebir yakın bağlarda gelişirler. Sayının dersi, her ne pahasına olursa olsun barışı korumak yerine kendi ihtiyaçlarını dile getirmektir."
+      },
+      {
+        "profile": "3 numaralı yaşam yolu, iletişimcinin yoludur. Bu sayıdaki kişiler ifade gücü yüksek, esprili ve yaratıcıdır; girdikleri her ortama renk katarlar. Fikirleri için bir dinleyiciye ve onların şirketinden keyif alan bir partnere ihtiyaç duyarlar. Sayının dersi, dağınık yeteneklerine odaklanmak ve zor duyguları şakayla geçiştirmek yerine onlarla yüzleşmektir."
+      },
+      {
+        "profile": "4 numaralı yaşam yolu, kurucunun yoludur. Bu sayıdaki kişiler pratik, disiplinli ve güvenilirdir; verdikleri sözü ciddiye alırlar. Rutini, net planları ve gözle görülür sonuçları severler. Sayının dersi, esnek kalmak, her şeyin kontrol edilemeyeceğini kabul etmek ve dinlenmeye ve oyuna yer açmaktır."
+      },
+      {
+        "profile": "5 numaralı yaşam yolu, maceracının yoludur. Bu sayıdaki kişiler meraklı, uyumlu ve huzursuzdur; kendilerini canlı hissetmek için değişime, seyahate ve yeni deneyimlere ihtiyaç duyarlar. Çekici ve hızlı öğrenen insanlardır. Sayının dersi, kafese kapatılmış hissetmeden bağlanmak ve başladıkları işi bitirmektir."
+      },
+      {
+        "profile": "6 numaralı yaşam yolu, bakım verenin yoludur. Bu sayıdaki kişiler sıcak, sorumluluk sahibi ve aileye ve topluluğa bağlıdır; birine bakarken en mutlu olurlar. Ev ve güzellik konusunda güçlü ölçütleri vardır. Sayının dersi, herkesin yükünü üstlenmemek ve karşılığında yardımı kabul etmektir."
+      },
+      {
+        "profile": "7 numaralı yaşam yolu, arayıcının yoludur. Bu sayıdaki kişiler analitik, içine kapanık ve anlam sorularına çekilen kişilerdir; düşünmek için yalnız kalacak zamana ihtiyaç duyarlar. Görüşten çok kanıta ve sezgiye güvenirler. Sayının dersi, açılmak, başkalarına güvenmek ve partnerlerini sınamadan yaklaşmalarına izin vermektir."
+      },
+      {
+        "profile": "8 numaralı yaşam yolu, güç merkezinin yoludur. Bu sayıdaki kişiler hırslı, stratejik, para ve otorite konusunda başarılıdır; kendileri ve başkaları için yüksek ölçütler koyarlar. Sonuç ve saygı isterler. Sayının dersi, başarıyı sıcaklıkla dengelemek ve insanlara statüden daha çok değer vermektir."
+      },
+      {
+        "profile": "9 numaralı yaşam yolu, insanseverin yoludur. Bu sayıdaki kişiler şefkatli, idealist ve cömerttir; kendi hayatlarından daha büyük bir tablodan sorumlu hissederler. Hoşgörülüdür ve yaşlarının ötesinde bilgedirler. Sayının dersi, eski bağlılıkları bırakmak ve vermenin yanı sıra almayı da bilmektir."
+      },
+      {
+        "profile": "11 numaralı yaşam yolu, ilk usta sayıdır; vizyonerin yoludur. Bu sayıdaki kişiler sezgisel, ilham verici ve çok duyarlıdır; çoğu zaman bir şeyi başkalarından önce hissederler. İçlerinde güçlü ideallerle yaşarlar ve gergin ve kendine eleştirel olabilirler. Sayının dersi, vizyonunu günlük hayata yerleştirmek ve enerjisini korumaktır."
+      },
+      {
+        "profile": "22 numaralı yaşam yolu, usta kurucudur. Bu sayıdaki kişiler pratik beceriyi büyük bir vizyonla birleştirir ve büyük hayalleri, işletmelerden topluluklara kadar kalıcı yapılara dönüştürebilir. Aynı zamanda yüksek beklentilerin baskısını da hissederler. Sayının dersi, bu gücü sabırla kullanmak, mükemmeliyetçilikten ve tükenmişlikten kaçınmaktır."
+      },
+      {
+        "profile": "33 numaralı yaşam yolu, usta öğretmendir; usta sayıların en nadiridir. Bu sayıdaki kişiler özverili, iyileştirici ve başkalarını yükseltmeye adanmıştır; bunu çoğu zaman öğretmek, bakım vermek ya da sanat yoluyla yaparlar. Kendi ihtiyaçlarını ihmal edebilirler. Sayının dersi, başkalarına verdikleri adanmışlıkla kendilerine de bakmaktır."
+      }
+    ]
   }
 }

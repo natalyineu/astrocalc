@@ -1197,5 +1197,147 @@
       "tipsSame": "Cómo hacer que dos personas del signo {a} funcionen"
     },
     "connector": "y"
+  },
+  "lpPair": {
+    "slug": "compatibilidad-numero-camino-de-vida",
+    "connector": "y",
+    "hub": {
+      "slug": "tabla-compatibilidad-numero-camino-de-vida",
+      "title": "Tabla de compatibilidad del número del camino de vida: las 78 parejas",
+      "description": "Tabla completa de compatibilidad del número del camino de vida del 1 al 9 y de los números maestros 11, 22 y 33, con una puntuación para cada pareja y guías sobre amor, trabajo y amistad.",
+      "h1": "Tabla de compatibilidad del número del camino de vida",
+      "lead": "Elige dos números del camino de vida para ver cómo se llevan. Cada casilla muestra la puntuación de compatibilidad, calculada a partir de los grupos tradicionales de los números y del efecto de los números maestros.",
+      "matrixNote": "Lee una fila para ver un número y una columna para ver otro. Las puntuaciones son las mismas en ambas direcciones.",
+      "crumb": "Compatibilidad del camino de vida",
+      "sections": [
+        {
+          "h": "Qué mide la compatibilidad del camino de vida",
+          "p": "Tu número del camino de vida se obtiene reduciendo tu fecha de nacimiento completa a una sola cifra, o a uno de los números maestros 11, 22 y 33. En numerología describe tu temperamento básico y las lecciones que sueles encontrar. La compatibilidad compara el carácter de dos números: si comparten ritmo, si se equilibran y dónde es probable que choquen. La tabla de arriba da una puntuación para cada combinación de los doce números."
+        },
+        {
+          "h": "Los tres grupos de números",
+          "p": "Una forma tradicional de leer los números es dividirlos en tres grupos. Los números 1, 5 y 7 son buscadores independientes que valoran la libertad y las ideas. Los números 2, 4 y 8 son constructores que valoran la estructura, la lealtad y los resultados. Los números 3, 6 y 9 son dadores que valoran a las personas, la belleza y el sentido. Dos números del mismo grupo suelen llevarse con facilidad, y los números de grupos distintos aportan dones diferentes."
+        },
+        {
+          "h": "Los números maestros en las relaciones",
+          "p": "Los números maestros 11, 22 y 33 se consideran versiones intensificadas del 2, el 4 y el 6. Un número maestro suele sentirse más impulsado, más sensible y más presionado que su raíz, y esto puede hacer las relaciones más ricas y también más exigentes. Nuestras puntuaciones tratan a un número maestro como algo más difícil de combinar, salvo con su propio número raíz, donde el carácter compartido crea un vínculo estrecho."
+        },
+        {
+          "h": "El número de la relación",
+          "p": "Al sumar dos números del camino de vida y reducir el total se obtiene un número de la relación que describe el carácter de la pareja como unidad. Por ejemplo, un 3 y un 4 suman 7, así que su tema común es la reflexión y el aprendizaje, mientras que un 1 y un 1 suman 2, el tema de la asociación. Cada página de pareja muestra este número y lo que sugiere."
+        },
+        {
+          "h": "Cómo usar la tabla",
+          "p": "Toma las puntuaciones como una forma de iniciar una conversación, no como una predicción. Las personas con una puntuación baja pueden tener relaciones excelentes si entienden sus diferencias, y las de puntuación alta pueden tener problemas si dejan de comunicarse. Abre la página de cada pareja para leer cómo se comportan los dos números en el amor, en el trabajo y como amigos, y qué dice de ellos el número de la relación."
+        }
+      ]
+    },
+    "title": "Compatibilidad del camino de vida {a} y {b}: amor, trabajo y amistad",
+    "description": "Compatibilidad del camino de vida {a} y {b} en numerología: {relation}, con una puntuación del {score}%. Qué aporta cada número, cómo les va en el amor, el trabajo y la amistad, y su número de la relación.",
+    "h1": "Camino de vida {a} y {b}: compatibilidad",
+    "h1Same": "Dos personas con camino de vida {a}: compatibilidad",
+    "lead": "El camino de vida {a} y el camino de vida {b} forman lo que la numerología llama {relation}. Compatibilidad general: {score}% ({rating}).",
+    "leadSame": "Dos personas con camino de vida {a} comparten el mismo número, algo que la numerología considera {relation}. Compatibilidad general: {score}% ({rating}).",
+    "stats": {
+      "love": "Amor",
+      "work": "Trabajo y amistad",
+      "trust": "Confianza"
+    },
+    "profileHeading": "Camino de vida {a}: {title}",
+    "relationHeading": "Tipo de relación: {relation}",
+    "relNumberHeading": "El número de la relación es {rn}",
+    "relNumberLine": "Al sumar {a} y {b} y reducir el resultado se obtiene {rn}, el número de «{rt}». En numerología describe el carácter de la pareja como unidad: {rtext}",
+    "breakdownHeading": "Cómo se calcula la puntuación",
+    "breakdown": "La puntuación parte del tipo de relación, {relation}, que da una base de {base}. Los números maestros la ajustan en {masterDelta}, y el total se limita a un rango de 20 a 98. El resultado es {score}%. Las cifras de amor, trabajo y confianza usan los mismos datos con pequeños ajustes, y no hay azar, así que los mismos dos números siempre dan el mismo resultado.",
+    "faqHeading": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Son compatibles el camino de vida {a} y el {b}?",
+        "a": "La numerología los describe como {relation}, con una puntuación general del {score}% ({rating}). La compatibilidad muestra tendencias, no destino, y una carta natal completa, la historia personal y las decisiones importan más que un solo número."
+      },
+      {
+        "q": "¿Pueden el camino de vida {a} y el {b} tener un buen matrimonio?",
+        "a": "Sí. La puntuación indica lo fácil que probablemente resulte la relación, no si puede salir bien. Con una puntuación de amor del {love}%, la clave para estos dos números es entender el ritmo del otro y hablar con franqueza."
+      },
+      {
+        "q": "¿Cómo trabajan juntos el camino de vida {a} y el {b}?",
+        "a": "La puntuación de trabajo y amistad es del {work}%. Sea cual sea el número, las colaboraciones funcionan mejor cuando cada persona tiene un papel claro y el mérito se comparte abiertamente."
+      }
+    ],
+    "partnersLine": "Las tres mejores parejas para el camino de vida {a} son {list}.",
+    "item": "camino de vida {name} ({score}%)",
+    "seeAllLine": "Ver la tabla completa de compatibilidad del camino de vida",
+    "headings": {
+      "love": "Camino de vida {a} y {b} en el amor",
+      "work": "Camino de vida {a} y {b} en el trabajo y como amigos",
+      "tips": "Cómo hacer que funcionen el camino de vida {a} y el {b}",
+      "loveSame": "Dos personas con camino de vida {a} en el amor",
+      "workSame": "Dos personas con camino de vida {a} en el trabajo y como amigos",
+      "tipsSame": "Cómo hacer que funcione una pareja con camino de vida {a}"
+    },
+    "relations": {
+      "same": {
+        "name": "una pareja espejo (el mismo número)",
+        "text": "Cuando dos personas comparten el número del camino de vida, entienden los motivos del otro casi al instante, porque cada una mira desde dentro las fortalezas y debilidades de la otra. Eso trae simpatía y lealtad, pero también los mismos puntos ciegos: donde una tiene dificultades, la otra probablemente también. La relación funciona mejor cuando cada uno usa al otro como espejo para crecer y no como un lugar donde esconderse."
+      },
+      "masterRoot": {
+        "name": "un número maestro y su raíz",
+        "text": "Un número maestro (11, 22 o 33) y su raíz (2, 4 o 6) comparten el mismo carácter de fondo, pero el número maestro lo vive con mayor intensidad. La persona con el número raíz suele sentirse más tranquila y práctica, mientras que la del número maestro se siente más impulsada y más sensible. Es una combinación cercana y de apoyo: el número raíz puede dar estabilidad al maestro, y el maestro puede inspirar a la raíz."
+      },
+      "sameGroup": {
+        "name": "una pareja armoniosa del mismo grupo",
+        "text": "Tradicionalmente la numerología reparte los números en tres grupos de tres: el 1, el 5 y el 7 son los buscadores independientes, el 2, el 4 y el 8 son los constructores que valoran la estructura, y el 3, el 6 y el 9 son los dadores orientados a las personas. Dos números del mismo grupo suelen compartir ritmo, prioridades y forma de resolver problemas, de modo que la relación resulta natural y apenas necesita explicaciones. La advertencia es que los hábitos compartidos también pueden significar debilidades compartidas."
+      },
+      "complement": {
+        "name": "una pareja complementaria",
+        "text": "Aquí un número constructor (2, 4 u 8) se encuentra con un número dador (3, 6 o 9). Los constructores ofrecen estructura, paciencia y constancia, y los dadores aportan calidez, imaginación y apertura emocional. Cada uno ofrece algo que al otro le cuesta producir por sí solo. La relación se siente equilibrada cuando la persona práctica aprecia los sentimientos de la expresiva, y la expresiva valora la estabilidad que recibe."
+      },
+      "spark": {
+        "name": "una pareja viva y contrastada",
+        "text": "Un número buscador (1, 5 o 7) se encuentra con un número dador (3, 6 o 9). La combinación es enérgica y a menudo emocionante, porque la independencia y la curiosidad del buscador se unen a la calidez y la sociabilidad del dador. La tensión aparece cuando el buscador quiere espacio y el dador quiere cercanía. Con una conversación honesta sobre libertad y atención, la pareja puede resultar muy estimulante."
+      },
+      "tension": {
+        "name": "una pareja exigente que impulsa el crecimiento",
+        "text": "Un número buscador (1, 5 o 7) se encuentra con un número constructor (2, 4 u 8). El buscador quiere cambio e independencia, mientras que el constructor quiere estabilidad y planes, así que ambos pueden tirar en direcciones opuestas en cuanto al ritmo, el riesgo y la rutina. Sobre el papel es la combinación más difícil, pero las diferencias también son las que más enseñan: el buscador aprende fiabilidad y el constructor aprende flexibilidad. Aquí importan la paciencia y los acuerdos claros."
+      }
+    },
+    "numbers": [
+      {
+        "profile": "El camino de vida 1 es el camino del iniciador. Las personas con este número son independientes, originales y con impulso para liderar, y suelen preferir probar a su manera antes de pedir indicaciones. Dan lo mejor de sí cuando tienen espacio para empezar cosas y una pareja que respeta sus decisiones. La lección del número es compartir el control y escuchar además de dirigir."
+      },
+      {
+        "profile": "El camino de vida 2 es el camino de la pareja. Las personas con este número son sensibles, pacientes y tienen talento para leer lo que sienten los demás, lo que las convierte en mediadoras naturales y compañeras leales. Prosperan en los vínculos cercanos de uno a uno. La lección del número es expresar sus propias necesidades en lugar de mantener la paz a cualquier precio."
+      },
+      {
+        "profile": "El camino de vida 3 es el camino del comunicador. Las personas con este número son expresivas, divertidas y creativas, y dan color a cualquier sala. Necesitan un público para sus ideas y una pareja que disfrute de su compañía. La lección del número es concentrar sus talentos dispersos y afrontar los sentimientos difíciles en lugar de esquivarlos con bromas."
+      },
+      {
+        "profile": "El camino de vida 4 es el camino del constructor. Las personas con este número son prácticas, disciplinadas y fiables, y se toman las promesas en serio. Les gustan la rutina, los planes claros y los resultados visibles. La lección del número es mantenerse flexible, aceptar que no todo se puede controlar y dejar espacio para el descanso y el juego."
+      },
+      {
+        "profile": "El camino de vida 5 es el camino del aventurero. Las personas con este número son curiosas, adaptables e inquietas, y necesitan cambio, viajes y experiencias nuevas para sentirse vivas. Son encantadoras y aprenden rápido. La lección del número es comprometerse sin sentirse enjauladas y terminar lo que empiezan."
+      },
+      {
+        "profile": "El camino de vida 6 es el camino del cuidador. Las personas con este número son cálidas, responsables y entregadas a la familia y la comunidad, y son más felices cuando cuidan de alguien. Tienen criterios exigentes para el hogar y la belleza. La lección del número es evitar cargar con las preocupaciones de todos y aceptar ayuda a cambio."
+      },
+      {
+        "profile": "El camino de vida 7 es el camino del buscador. Las personas con este número son analíticas, reservadas y atraídas por las preguntas sobre el sentido, y necesitan tiempo a solas para pensar. Confían más en la evidencia y el instinto que en la opinión. La lección del número es abrirse, confiar en los demás y dejar que la pareja se acerque sin ponerla a prueba."
+      },
+      {
+        "profile": "El camino de vida 8 es el camino del poder. Las personas con este número son ambiciosas, estratégicas y hábiles con el dinero y la autoridad, y se exigen mucho a sí mismas y a los demás. Quieren resultados y respeto. La lección del número es equilibrar el éxito con la calidez y valorar a las personas por encima del estatus."
+      },
+      {
+        "profile": "El camino de vida 9 es el camino del humanitario. Las personas con este número son compasivas, idealistas y generosas, y a menudo se sienten responsables de algo más grande que su propia vida. Son tolerantes y sabias para su edad. La lección del número es soltar los viejos apegos y recibir además de dar."
+      },
+      {
+        "profile": "El camino de vida 11 es el primer número maestro, el camino del visionario. Las personas con este número son intuitivas, inspiradoras y muy sensibles, y a menudo sienten las cosas antes que los demás. Llevan consigo ideales internos muy fuertes y pueden ser nerviosas y autocríticas. La lección del número es aterrizar su visión en la vida diaria y proteger su energía."
+      },
+      {
+        "profile": "El camino de vida 22 es el del gran constructor. Las personas con este número combinan habilidad práctica con una gran visión y pueden convertir grandes sueños en estructuras duraderas, desde empresas hasta comunidades. También sienten la presión de las altas expectativas. La lección del número es usar ese poder con paciencia y evitar el perfeccionismo y el agotamiento."
+      },
+      {
+        "profile": "El camino de vida 33 es el del gran maestro, el más raro de los números maestros. Las personas con este número son desinteresadas, sanadoras y entregadas a elevar a los demás, a menudo mediante la enseñanza, el cuidado o el arte. Pueden descuidar sus propias necesidades. La lección del número es cuidarse con la misma entrega con la que dan a los demás."
+      }
+    ]
   }
 }

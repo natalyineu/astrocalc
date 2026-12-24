@@ -1197,5 +1197,147 @@
       "tipsSame": "Far funzionare due {a}"
     },
     "connector": "e"
+  },
+  "lpPair": {
+    "slug": "compatibilita-numeri-percorso-di-vita",
+    "connector": "e",
+    "hub": {
+      "slug": "compatibilita-numeri-percorso-di-vita-tabella",
+      "title": "Tabella di compatibilità dei numeri del percorso di vita: tutte le 78 coppie",
+      "description": "Una tabella completa di compatibilità dei numeri del percorso di vita da 1 a 9 e dei numeri maestri 11, 22 e 33, con un punteggio per ogni coppia e guide su amore, lavoro e amicizia.",
+      "h1": "Tabella di compatibilità dei numeri del percorso di vita",
+      "lead": "Scegli due numeri del percorso di vita per scoprire come si intendono. Ogni cella mostra il punteggio di compatibilità, calcolato a partire dai gruppi tradizionali dei numeri e dall'effetto dei numeri maestri.",
+      "matrixNote": "Leggi lungo una riga per un numero, oppure lungo una colonna per un altro. I punteggi sono uguali in entrambe le direzioni.",
+      "crumb": "Compatibilità del percorso di vita",
+      "sections": [
+        {
+          "h": "Che cosa misura la compatibilità del percorso di vita",
+          "p": "Il tuo numero del percorso di vita si ottiene riducendo l'intera data di nascita a una sola cifra, oppure a uno dei numeri maestri 11, 22 e 33. In numerologia descrive il tuo temperamento di base e le lezioni che tendi a incontrare. La compatibilità confronta il carattere di due numeri: se condividono lo stesso ritmo, se si bilanciano a vicenda e dove è probabile che si scontrino. La tabella qui sopra dà un punteggio a ogni coppia tra i dodici numeri."
+        },
+        {
+          "h": "I tre gruppi di numeri",
+          "p": "Un modo tradizionale di leggere i numeri è dividerli in tre gruppi. I numeri 1, 5 e 7 sono ricercatori indipendenti che danno valore alla libertà e alle idee. I numeri 2, 4 e 8 sono costruttori che danno valore a struttura, lealtà e risultati. I numeri 3, 6 e 9 sono donatori che danno valore alle persone, alla bellezza e al significato. Due numeri dello stesso gruppo di solito vanno d'accordo con facilità, mentre numeri di gruppi diversi portano doni diversi."
+        },
+        {
+          "h": "I numeri maestri nelle relazioni",
+          "p": "I numeri maestri 11, 22 e 33 sono considerati versioni amplificate di 2, 4 e 6. Un numero maestro spesso si sente più determinato, più sensibile e più sotto pressione rispetto alla sua radice, e questo può rendere le relazioni più ricche e anche più impegnative. I nostri punteggi trattano un numero maestro come leggermente più difficile da abbinare, tranne che con la propria radice, dove il carattere condiviso crea un legame stretto."
+        },
+        {
+          "h": "Il numero della relazione",
+          "p": "Sommando due numeri del percorso di vita e riducendo il totale si ottiene un numero della relazione, che descrive il carattere della coppia come unità. Per esempio, un 3 e un 4 fanno 7, quindi il loro tema comune è la riflessione e l'apprendimento, mentre un 1 e un 1 fanno 2, il tema della collaborazione. Ogni pagina di coppia mostra questo numero e ciò che suggerisce."
+        },
+        {
+          "h": "Come usare la tabella",
+          "p": "Considera i punteggi come un modo per avviare una conversazione, non come una previsione. Chi ha un punteggio basso può avere un'ottima relazione se comprende le differenze dell'altro, e chi ha un punteggio alto può comunque faticare se smette di comunicare. Apri la pagina di una coppia per leggere come i due numeri si comportano in amore, al lavoro e nell'amicizia, e che cosa dice di loro il numero della relazione."
+        }
+      ]
+    },
+    "title": "Compatibilità percorso di vita {a} e {b}: amore, lavoro e amicizia",
+    "description": "Compatibilità tra il percorso di vita {a} e {b} in numerologia: {relation}, con un punteggio del {score}%. Che cosa porta ciascun numero, come se la cavano in amore, al lavoro e nell'amicizia, e il loro numero della relazione.",
+    "h1": "Percorso di vita {a} e {b}: compatibilità",
+    "h1Same": "Due persone con percorso di vita {a}: compatibilità",
+    "lead": "Il percorso di vita {a} e il percorso di vita {b} formano {relation}. Compatibilità complessiva: {score}% ({rating}).",
+    "leadSame": "Due persone con percorso di vita {a} condividono lo stesso numero, che la numerologia considera {relation}. Compatibilità complessiva: {score}% ({rating}).",
+    "stats": {
+      "love": "Amore",
+      "work": "Lavoro e amicizia",
+      "trust": "Fiducia"
+    },
+    "profileHeading": "Percorso di vita {a}: {title}",
+    "relationHeading": "Tipo di relazione: {relation}",
+    "relNumberHeading": "Il numero della relazione è {rn}",
+    "relNumberLine": "Sommando {a} e {b} e riducendo il risultato si ottiene {rn}, il numero che porta il titolo {rt}. In numerologia descrive il carattere della coppia come unità: {rtext}",
+    "breakdownHeading": "Come si costruisce il punteggio",
+    "breakdown": "Il punteggio parte dal tipo di relazione, {relation}, che dà una base di {base}. I numeri maestri lo correggono di {masterDelta}, e il totale è limitato a un intervallo da 20 a 98. Il risultato è {score}%. I valori di amore, lavoro e fiducia usano gli stessi dati con piccoli aggiustamenti, e non c'è nessuna casualità: gli stessi due numeri danno sempre lo stesso risultato.",
+    "faqHeading": "Domande frequenti",
+    "faq": [
+      {
+        "q": "Il percorso di vita {a} e il {b} sono compatibili?",
+        "a": "La numerologia li descrive come {relation}, con un punteggio complessivo del {score}% ({rating}). La compatibilità indica tendenze, non il destino, e un tema natale completo, la storia personale e le scelte contano più di un solo numero."
+      },
+      {
+        "q": "Il percorso di vita {a} e il {b} possono avere un buon matrimonio?",
+        "a": "Sì. Il punteggio mostra quanto è probabile che l'intesa risulti facile, non se possa riuscire. Con un punteggio d'amore del {love}%, la chiave per questi due numeri è capire il ritmo dell'altro e parlare apertamente."
+      },
+      {
+        "q": "Come lavorano insieme il percorso di vita {a} e il {b}?",
+        "a": "Il punteggio di lavoro e amicizia è {work}%. Qualunque sia il numero, le collaborazioni funzionano meglio quando ognuno ha un ruolo chiaro e il merito viene condiviso apertamente."
+      }
+    ],
+    "partnersLine": "I tre abbinamenti migliori per il percorso di vita {a} sono {list}.",
+    "item": "percorso di vita {name} ({score}%)",
+    "seeAllLine": "Vedi la tabella completa di compatibilità del percorso di vita",
+    "headings": {
+      "love": "Percorso di vita {a} e {b} in amore",
+      "work": "Percorso di vita {a} e {b} al lavoro e nell'amicizia",
+      "tips": "Far funzionare il percorso di vita {a} e {b}",
+      "loveSame": "Due persone con percorso di vita {a} in amore",
+      "workSame": "Due persone con percorso di vita {a} al lavoro e nell'amicizia",
+      "tipsSame": "Far funzionare due persone con percorso di vita {a}"
+    },
+    "relations": {
+      "same": {
+        "name": "una coppia speculare (lo stesso numero)",
+        "text": "Quando due persone condividono lo stesso numero del percorso di vita, capiscono i reciproci motivi quasi all'istante, perché ciascuna guarda i punti di forza e di debolezza dell'altra dall'interno. Questo porta solidarietà e lealtà, ma anche gli stessi punti ciechi: dove una fatica, è probabile che fatichi anche l'altra. La relazione funziona meglio quando ciascuno usa l'altro come specchio per crescere invece che come un posto dove nascondersi."
+      },
+      "masterRoot": {
+        "name": "un numero maestro e la sua radice",
+        "text": "Un numero maestro (11, 22 o 33) e la sua radice (2, 4 o 6) condividono lo stesso carattere di fondo, ma il numero maestro lo vive con maggiore intensità. Il partner con la radice spesso si sente più calmo e più pratico, mentre il partner con il numero maestro si sente più determinato e più sensibile. È un'intesa stretta e solidale: la radice può dare stabilità al numero maestro, e il numero maestro può ispirare la radice."
+      },
+      "sameGroup": {
+        "name": "un abbinamento armonioso di gruppo",
+        "text": "La numerologia divide tradizionalmente i numeri in tre gruppi da tre: 1, 5 e 7 sono i ricercatori indipendenti, 2, 4 e 8 sono i costruttori che amano la struttura, 3, 6 e 9 sono i donatori orientati alle persone. Due numeri dello stesso gruppo tendono a condividere un ritmo, un insieme di priorità e un modo di risolvere i problemi, quindi la relazione appare naturale e ha bisogno di poche spiegazioni. L'avvertenza è che le abitudini comuni possono voler dire anche debolezze comuni."
+      },
+      "complement": {
+        "name": "un abbinamento complementare",
+        "text": "Qui un numero costruttore (2, 4 o 8) incontra un numero donatore (3, 6 o 9). I costruttori offrono struttura, pazienza e costanza, e i donatori offrono calore, immaginazione e apertura emotiva. Ciascuno fornisce qualcosa che all'altro riesce difficile produrre da solo. La relazione risulta equilibrata quando il partner pratico apprezza i sentimenti di quello espressivo, e il partner espressivo dà valore alla stabilità che gli viene offerta."
+      },
+      "spark": {
+        "name": "un abbinamento vivace e di contrasto",
+        "text": "Un numero ricercatore (1, 5 o 7) incontra un numero donatore (3, 6 o 9). L'abbinamento è energico e spesso emozionante, perché l'indipendenza e la curiosità del ricercatore incontrano il calore e la socievolezza del donatore. La tensione compare quando il ricercatore vuole spazio e il donatore vuole vicinanza. Con un confronto onesto su libertà e attenzioni, la coppia può essere molto stimolante."
+      },
+      "tension": {
+        "name": "un abbinamento impegnativo e di crescita",
+        "text": "Un numero ricercatore (1, 5 o 7) incontra un numero costruttore (2, 4 o 8). Il ricercatore vuole cambiamento e indipendenza, mentre il costruttore vuole stabilità e programmi, quindi i due possono tirare in direzioni opposte su ritmo, rischio e routine. Sulla carta è l'abbinamento più difficile, ma le differenze sono anche ciò che insegna di più: il ricercatore impara l'affidabilità e il costruttore impara la flessibilità. Qui servono pazienza e accordi chiari."
+      }
+    },
+    "numbers": [
+      {
+        "profile": "Il percorso di vita 1 è la via di chi dà l'avvio. Chi ha questo numero è indipendente, originale e spinto a guidare, e di solito preferisce provare a modo suo prima di chiedere indicazioni. Dà il meglio quando ha spazio per iniziare le cose e un partner che rispetta le sue decisioni. La lezione di questo numero è condividere il controllo e ascoltare oltre che guidare."
+      },
+      {
+        "profile": "Il percorso di vita 2 è la via del partner. Chi ha questo numero è sensibile, paziente e capace di cogliere ciò che provano gli altri, il che ne fa un mediatore naturale e un compagno fedele. Dà il meglio nei legami stretti a due. La lezione di questo numero è far sentire la propria voce sui propri bisogni invece di mantenere la pace a ogni costo."
+      },
+      {
+        "profile": "Il percorso di vita 3 è la via del comunicatore. Chi ha questo numero è espressivo, divertente e creativo, e porta colore in qualsiasi stanza. Ha bisogno di un pubblico per le sue idee e di un partner che goda della sua compagnia. La lezione di questo numero è concentrare i propri talenti sparsi e affrontare i sentimenti difficili invece di scherzarci sopra."
+      },
+      {
+        "profile": "Il percorso di vita 4 è la via del costruttore. Chi ha questo numero è pratico, disciplinato e affidabile, e prende sul serio le promesse. Ama la routine, i piani chiari e i risultati visibili. La lezione di questo numero è restare flessibile, accettare che non tutto si può controllare e fare spazio al riposo e al gioco."
+      },
+      {
+        "profile": "Il percorso di vita 5 è la via dell'avventuriero. Chi ha questo numero è curioso, adattabile e inquieto, e ha bisogno di cambiamento, viaggi ed esperienze nuove per sentirsi vivo. È affascinante e impara in fretta. La lezione di questo numero è impegnarsi senza sentirsi in gabbia e portare a termine ciò che si inizia."
+      },
+      {
+        "profile": "Il percorso di vita 6 è la via di chi si prende cura. Chi ha questo numero è caloroso, responsabile e devoto alla famiglia e alla comunità, ed è più felice quando si occupa di qualcuno. Ha standard elevati per la casa e per la bellezza. La lezione di questo numero è evitare di caricarsi dei pesi di tutti e accettare aiuto in cambio."
+      },
+      {
+        "profile": "Il percorso di vita 7 è la via del ricercatore. Chi ha questo numero è analitico, riservato e attratto dalle domande di senso, e ha bisogno di tempo da solo per pensare. Si fida delle prove e dell'istinto più che delle opinioni. La lezione di questo numero è aprirsi, fidarsi degli altri e lasciar avvicinare i partner senza metterli alla prova."
+      },
+      {
+        "profile": "Il percorso di vita 8 è la via della forza motrice. Chi ha questo numero è ambizioso, strategico e bravo con il denaro e con l'autorità, e pone standard alti per sé e per gli altri. Vuole risultati e rispetto. La lezione di questo numero è bilanciare il successo con il calore umano e dare più valore alle persone che allo status."
+      },
+      {
+        "profile": "Il percorso di vita 9 è la via dell'umanitario. Chi ha questo numero è compassionevole, idealista e generoso, e spesso si sente responsabile di un quadro più ampio della propria vita. È tollerante e saggio oltre la sua età. La lezione di questo numero è lasciar andare i vecchi attaccamenti e ricevere oltre che dare."
+      },
+      {
+        "profile": "Il percorso di vita 11 è il primo numero maestro, la via del visionario. Chi ha questo numero è intuitivo, ispirante e molto sensibile, e spesso percepisce le cose prima degli altri. Porta con sé forti ideali interiori e può essere nervoso e autocritico. La lezione di questo numero è radicare la propria visione nella vita quotidiana e proteggere la propria energia."
+      },
+      {
+        "profile": "Il percorso di vita 22 è il maestro costruttore. Chi ha questo numero unisce abilità pratica e ampia visione e sa trasformare grandi sogni in strutture durature, dalle imprese alle comunità. Sente anche la pressione delle aspettative elevate. La lezione di questo numero è usare quel potere con pazienza ed evitare perfezionismo ed esaurimento."
+      },
+      {
+        "profile": "Il percorso di vita 33 è il maestro insegnante, il più raro tra i numeri maestri. Chi ha questo numero è altruista, guaritore e dedito a risollevare gli altri, spesso attraverso l'insegnamento, la cura o l'arte. Può trascurare i propri bisogni. La lezione di questo numero è prendersi cura di sé con la stessa dedizione che si offre agli altri."
+      }
+    ]
   }
 }

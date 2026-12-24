@@ -5,6 +5,7 @@ import Faq from '../../components/Faq.astro';
 import { getT, getLong } from '../../lib/content';
 import Sections from '../../components/Sections.astro';
 import { pageUrl } from '../../lib/routes';
+import { hasOwn } from '../../i18n';
 const { locale, page } = Astro.props;
 const t = getT(locale);
 const tool = t.tools['life-path'];
@@ -36,6 +37,7 @@ const data = { label: tool.resultLabel, lifePath: t.lifePath };
   ))}
   <Sections items={getLong(locale)?.tools?.['life-path']} />
   <Faq heading={t.ui.faq} items={tool.faq} />
+  {hasOwn(locale, 'lpPair') && <p><a href={pageUrl(locale, 'lp:hub')}>{t.lpPair.hub.h1}</a></p>}
   <script type="application/json" id="data" set:html={JSON.stringify(data)} />
 </Base>
 

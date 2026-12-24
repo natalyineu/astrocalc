@@ -1197,5 +1197,147 @@
       "tipsSame": "So klappt es mit zwei Mal {a}"
     },
     "connector": "und"
+  },
+  "lpPair": {
+    "slug": "lebenszahl-kompatibilitaet",
+    "connector": "und",
+    "hub": {
+      "slug": "lebenszahl-kompatibilitaet-tabelle",
+      "title": "Lebenszahl-Kompatibilität: Tabelle mit allen 78 Paaren",
+      "description": "Eine vollständige Tabelle zur Kompatibilität der Lebenszahlen 1 bis 9 und der Meisterzahlen 11, 22 und 33, mit einem Wert für jede Paarung und Ratgebern zu Liebe, Beruf und Freundschaft.",
+      "h1": "Lebenszahl-Kompatibilität: Tabelle",
+      "lead": "Wähle zwei Lebenszahlen und sieh, wie gut sie zusammenpassen. Jedes Feld zeigt den Kompatibilitätswert, berechnet aus den traditionellen Zahlengruppen und dem Einfluss der Meisterzahlen.",
+      "matrixNote": "Lies in einer Zeile für die eine Zahl oder in einer Spalte für die andere. Die Werte sind in beide Richtungen gleich.",
+      "crumb": "Lebenszahl-Kompatibilität",
+      "sections": [
+        {
+          "h": "Was die Kompatibilität der Lebenszahlen misst",
+          "p": "Deine Lebenszahl entsteht, indem du dein vollständiges Geburtsdatum auf eine einzelne Ziffer oder auf eine der Meisterzahlen 11, 22 und 33 reduzierst. In der Numerologie beschreibt sie dein Grundtemperament und die Lektionen, denen du im Leben häufig begegnest. Die Kompatibilität vergleicht den Charakter zweier Zahlen: ob sie dasselbe Tempo haben, ob sie sich ausgleichen und wo sie wahrscheinlich aneinandergeraten. Die Tabelle oben nennt einen Wert für jede Paarung der zwölf Zahlen."
+        },
+        {
+          "h": "Die drei Zahlengruppen",
+          "p": "Eine traditionelle Lesart ordnet die Zahlen in drei Gruppen. Die Zahlen 1, 5 und 7 sind unabhängige Suchende, denen Freiheit und Ideen wichtig sind. Die Zahlen 2, 4 und 8 sind Erbauer, die Struktur, Loyalität und Ergebnisse schätzen. Die Zahlen 3, 6 und 9 sind Gebende, denen Menschen, Schönheit und Sinn am Herzen liegen. Zwei Zahlen aus derselben Gruppe verstehen sich meist mühelos, und Zahlen aus verschiedenen Gruppen bringen unterschiedliche Gaben mit."
+        },
+        {
+          "h": "Meisterzahlen in Beziehungen",
+          "p": "Die Meisterzahlen 11, 22 und 33 gelten als verstärkte Formen von 2, 4 und 6. Eine Meisterzahl wirkt oft getriebener, empfindsamer und stärker unter Druck als ihre Grundzahl, was Beziehungen reicher und zugleich fordernder machen kann. Unsere Werte behandeln eine Meisterzahl als etwas schwieriger zu kombinieren, außer mit ihrer eigenen Grundzahl, wo der gemeinsame Charakter eine enge Bindung schafft."
+        },
+        {
+          "h": "Die Beziehungszahl",
+          "p": "Addierst du zwei Lebenszahlen und reduzierst die Summe, erhältst du eine Beziehungszahl, die den Charakter des Paares als Einheit beschreibt. Eine 3 und eine 4 ergeben zum Beispiel 7, ihr gemeinsames Thema sind also Reflexion und Lernen, während eine 1 und eine 1 zusammen 2 ergeben, das Thema der Partnerschaft. Jede Paarseite zeigt diese Zahl und was sie andeutet."
+        },
+        {
+          "h": "So nutzt du die Tabelle",
+          "p": "Verstehe die Werte als Anlass für ein Gespräch, nicht als Vorhersage. Menschen mit niedrigem Wert können eine ausgezeichnete Beziehung führen, wenn sie die Unterschiede des anderen verstehen, und Menschen mit hohem Wert können trotzdem kämpfen, wenn sie aufhören zu reden. Öffne die Seite einer Paarung, um zu lesen, wie sich die beiden Zahlen in Liebe, Beruf und Freundschaft verhalten und was die Beziehungszahl über sie sagt."
+        }
+      ]
+    },
+    "title": "Lebenszahl {a} und {b}: Kompatibilität in Liebe, Beruf und Freundschaft",
+    "description": "Kompatibilität der Lebenszahlen {a} und {b} in der Numerologie: {relation}, ein Wert von {score}%. Was jede Zahl mitbringt, wie sie in Liebe, Beruf und Freundschaft zurechtkommen und welche Beziehungszahl sie haben.",
+    "h1": "Lebenszahl {a} und {b}: Kompatibilität",
+    "h1Same": "Zweimal Lebenszahl {a}: Kompatibilität",
+    "lead": "Lebenszahl {a} und Lebenszahl {b} bilden in der Numerologie {relation}. Gesamtkompatibilität: {score}% ({rating}).",
+    "leadSame": "Zwei Menschen mit Lebenszahl {a} teilen dieselbe Zahl, was die Numerologie als {relation} versteht. Gesamtkompatibilität: {score}% ({rating}).",
+    "stats": {
+      "love": "Liebe",
+      "work": "Beruf und Freundschaft",
+      "trust": "Vertrauen"
+    },
+    "profileHeading": "Lebenszahl {a}: {title}",
+    "relationHeading": "Beziehungstyp: {relation}",
+    "relNumberHeading": "Die Beziehungszahl ist {rn}",
+    "relNumberLine": "Addierst du {a} und {b} und reduzierst das Ergebnis, erhältst du {rn}, die Zahl von {rt}. In der Numerologie beschreibt sie den Charakter des Paares als Einheit: {rtext}",
+    "breakdownHeading": "So entsteht der Wert",
+    "breakdown": "Der Wert geht vom Beziehungstyp {relation} aus, der eine Basis von {base} ergibt. Meisterzahlen verändern ihn um {masterDelta}, und die Summe wird auf einen Bereich von 20 bis 98 begrenzt. Daraus ergeben sich {score}%. Die Werte für Liebe, Beruf und Vertrauen nutzen dieselben Grundlagen mit kleinen Anpassungen, und es gibt keinen Zufall: Dieselben zwei Zahlen liefern immer dasselbe Ergebnis.",
+    "faqHeading": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Passen die Lebenszahlen {a} und {b} zusammen?",
+        "a": "Die Numerologie beschreibt sie als {relation} mit einem Gesamtwert von {score}% ({rating}). Die Kompatibilität zeigt Tendenzen, kein Schicksal, und ein vollständiges Geburtshoroskop, die persönliche Geschichte und eigene Entscheidungen zählen mehr als eine einzelne Zahl."
+      },
+      {
+        "q": "Können die Lebenszahlen {a} und {b} eine gute Ehe führen?",
+        "a": "Ja. Der Wert zeigt, wie leicht sich die Verbindung voraussichtlich anfühlt, nicht, ob sie gelingen kann. Bei einem Liebeswert von {love}% liegt der Schlüssel für diese beiden Zahlen darin, das Tempo des anderen zu verstehen und offen miteinander zu sprechen."
+      },
+      {
+        "q": "Wie arbeiten die Lebenszahlen {a} und {b} zusammen?",
+        "a": "Der Wert für Beruf und Freundschaft beträgt {work}%. Welche Zahl es auch ist: Partnerschaften laufen am besten, wenn jeder eine klare Rolle hat und Anerkennung offen geteilt wird."
+      }
+    ],
+    "partnersLine": "Die drei besten Partner für Lebenszahl {a} sind {list}.",
+    "item": "Lebenszahl {name} ({score}%)",
+    "seeAllLine": "Zur vollständigen Tabelle der Lebenszahl-Kompatibilität",
+    "headings": {
+      "love": "Lebenszahl {a} und {b} in der Liebe",
+      "work": "Lebenszahl {a} und {b} im Beruf und als Freunde",
+      "tips": "So klappt es mit Lebenszahl {a} und {b}",
+      "loveSame": "Zweimal Lebenszahl {a} in der Liebe",
+      "workSame": "Zweimal Lebenszahl {a} im Beruf und als Freunde",
+      "tipsSame": "So klappt es mit zweimal Lebenszahl {a}"
+    },
+    "relations": {
+      "same": {
+        "name": "eine Spiegelpaarung (dieselbe Zahl)",
+        "text": "Wenn zwei Menschen dieselbe Lebenszahl haben, verstehen sie die Beweggründe des anderen fast sofort, weil jeder Stärken und Schwächen des anderen von innen kennt. Das schafft Mitgefühl und Loyalität, aber auch dieselben blinden Flecken: Wo der eine ins Straucheln kommt, tut es der andere wahrscheinlich auch. Die Beziehung gelingt am besten, wenn jeder den anderen als Spiegel für sein Wachstum nutzt und nicht als Versteck."
+      },
+      "masterRoot": {
+        "name": "eine Meisterzahl und ihre Grundzahl",
+        "text": "Eine Meisterzahl (11, 22 oder 33) und ihre Grundzahl (2, 4 oder 6) teilen denselben Kern, doch die Meisterzahl lebt ihn mit größerer Intensität. Der Partner mit der Grundzahl wirkt oft ruhiger und praktischer, der Partner mit der Meisterzahl getriebener und empfindsamer. Das ist eine enge und unterstützende Verbindung: Die Grundzahl kann die Meisterzahl erden, und die Meisterzahl kann die Grundzahl inspirieren."
+      },
+      "sameGroup": {
+        "name": "eine harmonische Gruppenpaarung",
+        "text": "Die Numerologie ordnet die Zahlen traditionell in drei Gruppen zu je drei: 1, 5 und 7 sind die unabhängigen Suchenden, 2, 4 und 8 die Erbauer, die Struktur schätzen, und 3, 6 und 9 die menschenorientierten Gebenden. Zwei Zahlen aus derselben Gruppe teilen meist Tempo, Prioritäten und Art der Problemlösung, sodass sich die Beziehung natürlich anfühlt und kaum Erklärung braucht. Zu beachten ist, dass gemeinsame Gewohnheiten auch gemeinsame Schwächen bedeuten können."
+      },
+      "complement": {
+        "name": "eine sich ergänzende Paarung",
+        "text": "Hier trifft eine Erbauerzahl (2, 4 oder 8) auf eine Gebendenzahl (3, 6 oder 9). Die Erbauer bringen Struktur, Geduld und Durchhaltevermögen mit, die Gebenden Wärme, Fantasie und emotionale Offenheit. Jeder liefert etwas, das der andere allein schwer hervorbringt. Die Beziehung fühlt sich ausgewogen an, wenn der praktische Partner die Gefühle des ausdrucksstarken würdigt und der ausdrucksstarke die gebotene Stabilität schätzt."
+      },
+      "spark": {
+        "name": "eine lebendige, gegensätzliche Paarung",
+        "text": "Eine Suchendenzahl (1, 5 oder 7) trifft auf eine Gebendenzahl (3, 6 oder 9). Die Paarung ist energiegeladen und oft aufregend, weil die Unabhängigkeit und Neugier des Suchenden auf die Wärme und Geselligkeit des Gebenden trifft. Spannung entsteht, wenn der Suchende Freiraum will und der Gebende Nähe. Mit ehrlichen Gesprächen über Freiheit und Aufmerksamkeit kann das Paar sehr anregend sein."
+      },
+      "tension": {
+        "name": "eine herausfordernde, wachstumsorientierte Paarung",
+        "text": "Eine Suchendenzahl (1, 5 oder 7) trifft auf eine Erbauerzahl (2, 4 oder 8). Der Suchende will Veränderung und Unabhängigkeit, der Erbauer Stabilität und Pläne, sodass beide bei Tempo, Risiko und Routine in entgegengesetzte Richtungen ziehen können. Auf dem Papier ist das die schwierigste Paarung, doch die Unterschiede lehren auch am meisten: Der Suchende lernt Verlässlichkeit, der Erbauer Flexibilität. Geduld und klare Absprachen sind hier wichtig."
+      }
+    },
+    "numbers": [
+      {
+        "profile": "Lebenszahl 1 ist der Weg des Initiators. Menschen mit dieser Zahl sind unabhängig, originell und zum Führen getrieben, und sie probieren meist erst den eigenen Weg aus, bevor sie nach dem Weg fragen. Am besten sind sie, wenn sie Raum haben, Dinge anzustoßen, und einen Partner, der ihre Entscheidungen respektiert. Die Lektion dieser Zahl ist, Kontrolle zu teilen und nicht nur zu führen, sondern auch zuzuhören."
+      },
+      {
+        "profile": "Lebenszahl 2 ist der Weg des Partners. Menschen mit dieser Zahl sind sensibel, geduldig und begabt darin, zu spüren, was andere fühlen, was sie zu natürlichen Vermittlern und treuen Gefährten macht. Sie blühen in engen Zweierbindungen auf. Die Lektion dieser Zahl ist, für die eigenen Bedürfnisse einzustehen, statt um jeden Preis den Frieden zu wahren."
+      },
+      {
+        "profile": "Lebenszahl 3 ist der Weg des Kommunikators. Menschen mit dieser Zahl sind ausdrucksstark, witzig und kreativ und bringen Farbe in jeden Raum. Sie brauchen ein Publikum für ihre Ideen und einen Partner, der ihre Gesellschaft genießt. Die Lektion dieser Zahl ist, ihre verstreuten Talente zu bündeln und schwierigen Gefühlen ins Auge zu sehen, statt sie wegzulachen."
+      },
+      {
+        "profile": "Lebenszahl 4 ist der Weg des Baumeisters. Menschen mit dieser Zahl sind praktisch, diszipliniert und verlässlich und nehmen Versprechen ernst. Sie mögen Routine, klare Pläne und sichtbare Ergebnisse. Die Lektion dieser Zahl ist, flexibel zu bleiben, zu akzeptieren, dass sich nicht alles kontrollieren lässt, und Raum für Ruhe und Spiel zu schaffen."
+      },
+      {
+        "profile": "Lebenszahl 5 ist der Weg des Abenteurers. Menschen mit dieser Zahl sind neugierig, anpassungsfähig und rastlos und brauchen Veränderung, Reisen und neue Erfahrungen, um sich lebendig zu fühlen. Sie sind charmant und lernen schnell. Die Lektion dieser Zahl ist, sich zu binden, ohne sich eingesperrt zu fühlen, und zu Ende zu bringen, was sie beginnen."
+      },
+      {
+        "profile": "Lebenszahl 6 ist der Weg des Fürsorglichen. Menschen mit dieser Zahl sind warmherzig, verantwortungsbewusst und Familie und Gemeinschaft zugewandt, und am glücklichsten sind sie, wenn sie sich um jemanden kümmern. Sie haben hohe Maßstäbe an Zuhause und Schönheit. Die Lektion dieser Zahl ist, nicht die Lasten aller zu tragen und im Gegenzug Hilfe anzunehmen."
+      },
+      {
+        "profile": "Lebenszahl 7 ist der Weg des Suchenden. Menschen mit dieser Zahl sind analytisch, verschlossen und von Fragen nach dem Sinn angezogen, und sie brauchen Zeit allein zum Nachdenken. Sie vertrauen Belegen und Instinkt mehr als Meinungen. Die Lektion dieser Zahl ist, sich zu öffnen, anderen zu vertrauen und Partner nah heranzulassen, ohne sie zu testen."
+      },
+      {
+        "profile": "Lebenszahl 8 ist der Weg des Kraftpakets. Menschen mit dieser Zahl sind ehrgeizig, strategisch und gut im Umgang mit Geld und Autorität, und sie setzen hohe Maßstäbe für sich selbst und andere. Sie wollen Ergebnisse und Respekt. Die Lektion dieser Zahl ist, Erfolg mit Wärme in Balance zu bringen und Menschen höher zu schätzen als Status."
+      },
+      {
+        "profile": "Lebenszahl 9 ist der Weg des Menschenfreunds. Menschen mit dieser Zahl sind mitfühlend, idealistisch und großzügig und fühlen sich oft für ein größeres Ganzes verantwortlich als nur für ihr eigenes Leben. Sie sind tolerant und weise über ihre Jahre hinaus. Die Lektion dieser Zahl ist, alte Bindungen loszulassen und nicht nur zu geben, sondern auch zu empfangen."
+      },
+      {
+        "profile": "Lebenszahl 11 ist die erste Meisterzahl, der Weg des Visionärs. Menschen mit dieser Zahl sind intuitiv, inspirierend und hochsensibel und spüren Dinge oft vor anderen. Sie tragen starke innere Ideale in sich und können nervös und selbstkritisch sein. Die Lektion dieser Zahl ist, ihre Vision im Alltag zu erden und ihre Energie zu schützen."
+      },
+      {
+        "profile": "Lebenszahl 22 ist der Meisterbaumeister. Menschen mit dieser Zahl verbinden praktisches Können mit großer Vision und können große Träume in dauerhafte Strukturen verwandeln, von Unternehmen bis zu Gemeinschaften. Sie spüren auch den Druck hoher Erwartungen. Die Lektion dieser Zahl ist, diese Kraft geduldig einzusetzen und Perfektionismus und Erschöpfung zu vermeiden."
+      },
+      {
+        "profile": "Lebenszahl 33 ist der Meisterlehrer, die seltenste der Meisterzahlen. Menschen mit dieser Zahl sind selbstlos, heilend und dem Aufrichten anderer verschrieben, oft durch Lehren, Fürsorge oder Kunst. Sie können ihre eigenen Bedürfnisse vernachlässigen. Die Lektion dieser Zahl ist, sich mit derselben Hingabe um sich selbst zu kümmern, mit der sie sich verschenken."
+      }
+    ]
   }
 }
