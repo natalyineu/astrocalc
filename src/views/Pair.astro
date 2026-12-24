@@ -27,7 +27,7 @@ const title = fmt(t.compat.pairTitle, v);
 const long = getLong(locale);
 const own = long?.pairs?.[`${aId}-${bId}`];
 const hd = long?.headings;
-const extra = own && hd ? (['love', 'friendship', 'tips'] as const).map((k) => ({ h: fmt(hd[same ? `${k}Same` : k], v), p: own[k] })) : undefined;
+const extra = own && hd ? (['love', 'marriage', 'intimacy', 'friendship', 'tips'] as const).filter((k) => own[k]).map((k) => ({ h: fmt(hd[same ? `${k}Same` : k], v), p: own[k] })) : undefined;
 const factsOn = hasOwn(locale, 'pairFacts');
 const pf = t.pairFacts;
 const aspectIds = ['conjunction', 'semisextile', 'sextile', 'square', 'quincunx', 'trine', 'opposition'];

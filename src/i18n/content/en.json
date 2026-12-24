@@ -163,7 +163,11 @@
     "tips": "Making {a} and {b} work",
     "loveSame": "Two {a} in love",
     "friendshipSame": "Two {a} as friends and colleagues",
-    "tipsSame": "Making two {a} work"
+    "tipsSame": "Making two {a} work",
+    "marriage": "{a} and {b} in marriage and long-term life",
+    "marriageSame": "Two {a} in marriage and long-term life",
+    "intimacy": "Chemistry and closeness between {a} and {b}",
+    "intimacySame": "Chemistry and closeness between two {a}"
   },
   "signs": {
     "aries": [
