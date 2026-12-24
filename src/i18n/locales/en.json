@@ -1035,5 +1035,167 @@
     "best": "By overall score, {sign} pairs best with {list}.",
     "hardest": "The most demanding combinations for {sign} are {list}. A lower score does not mean a bad relationship, only that more adjustment is needed.",
     "item": "{name} ({score}%)"
+  },
+  "cnPair": {
+    "slug": "chinese-zodiac-compatibility",
+    "hub": {
+      "slug": "chinese-zodiac-compatibility-chart",
+      "title": "Chinese Zodiac Compatibility Chart: All 78 Animal Pairs",
+      "description": "A full Chinese zodiac compatibility chart for all 12 animals, with a score for every pairing and links to detailed guides to love, work and friendship.",
+      "h1": "Chinese Zodiac Compatibility Chart",
+      "lead": "Choose two animals to see how they get on. Each cell shows the compatibility score, calculated from the classical relationships between the twelve animals.",
+      "matrixNote": "Read across a row for one animal, or down a column for another. Scores are the same in both directions.",
+      "crumb": "Chinese zodiac compatibility",
+      "linkTitle": "{a} compatibility with all animals",
+      "sections": [
+        {
+          "h": "How Chinese zodiac compatibility works",
+          "p": "Chinese astrology assigns each birth year to one of twelve animals in a repeating cycle: Rat, Ox, Tiger, Rabbit, Dragon, Snake, Horse, Goat, Monkey, Rooster, Dog and Pig. Compatibility is judged mainly from the position of the two animals on that cycle. Animals four places apart share a trine, animals joined by the six harmonies are called secret friends, animals six places apart clash, and a few pairs are said to harm each other. Everything else is neutral. The chart above turns those relationships into a score for each pairing."
+        },
+        {
+          "h": "The four groups of three",
+          "p": "The strongest traditional bond is the trine, in which the twelve animals fall into four groups of three. Rat, Dragon and Monkey are the ambitious, inventive group. Ox, Snake and Rooster are the steady, methodical group. Tiger, Horse and Dog are the idealistic, energetic group. Rabbit, Goat and Pig are the gentle, artistic group. Two animals from the same group are said to understand each other's aims and rhythm, which is why they score highly for work and for long partnerships."
+        },
+        {
+          "h": "Secret friends, clashes and harms",
+          "p": "The six harmonies pair Rat with Ox, Tiger with Pig, Rabbit with Dog, Dragon with Rooster, Snake with Monkey and Horse with Goat. These secret friends are traditionally the easiest, most affectionate matches. The six clashes pair animals directly opposite each other: Rat and Horse, Ox and Goat, Tiger and Monkey, Rabbit and Rooster, Dragon and Dog, Snake and Pig. Their instincts pull in opposite directions. Six further pairs, such as Rat and Goat or Ox and Horse, are said to harm each other more quietly."
+        },
+        {
+          "h": "The five elements",
+          "p": "Each animal also has a fixed element: Rat and Pig are Water, Tiger and Rabbit are Wood, Snake and Horse are Fire, Ox, Dragon, Goat and Dog are Earth, and Monkey and Rooster are Metal. In the five-element cycle, Wood feeds Fire, Fire feeds Earth, Earth feeds Metal, Metal feeds Water and Water feeds Wood, while each element also holds another in check. Our scores add a small bonus when one animal's element feeds the other's and a small penalty when it controls it."
+        },
+        {
+          "h": "How to use the chart",
+          "p": "Treat the score as a conversation starter rather than a verdict. A low score does not mean a relationship will fail, and a high score does not protect a relationship from neglect. Open the page for a pairing to read how the two animals behave in love, at work and as friends, what the relationship type means, and which birth years belong to each animal. Remember that the Chinese year begins at the Lunar New Year, so people born in January or early February should check which animal applies."
+        }
+      ]
+    },
+    "title": "{a} and {b} Chinese Zodiac Compatibility: Love, Work and Friendship",
+    "description": "{a} and {b} Chinese zodiac compatibility: {relation}, a score of {score}%. What each animal brings, how they fare in love, work and friendship, and the birth years.",
+    "h1": "{a} and {b}: Chinese Zodiac Compatibility",
+    "h1Same": "Two {a}: Chinese Zodiac Compatibility",
+    "lead": "{a} and {b} form a pairing the Chinese tradition calls {relation}. Overall compatibility: {score}% ({rating}).",
+    "leadSame": "Two {a} share the same animal, which tradition treats as {relation}. Overall compatibility: {score}% ({rating}).",
+    "statsHeading": "Compatibility scores",
+    "stats": {
+      "love": "Love",
+      "work": "Work and friendship",
+      "trust": "Trust"
+    },
+    "profileHeading": "Meet the {a}",
+    "yearsLine": "{a} years include {years}. The animal changes at the Lunar New Year, so people born in January or early February may belong to the previous animal year.",
+    "elementLine": "{a} is a {ea} animal and {b} is a {eb} animal. {elementText}",
+    "elements": {
+      "same": "Sharing the same element gives the pair an easy mutual understanding, though also the same blind spots.",
+      "produces": "In the five-element cycle one element feeds the other, which is a supportive sign: each tends to strengthen what the other is doing.",
+      "controls": "In the five-element cycle one element holds the other in check, which suggests one partner may set the pace and the other must adapt.",
+      "none": "The two elements are neither feeding nor opposing each other, so the match depends more on temperament than on element."
+    },
+    "relationHeading": "Relationship type: {relation}",
+    "relations": {
+      "sixHarmony": {
+        "name": "a secret friend pairing (six harmonies)",
+        "text": "In the Chinese tradition the six harmonies join animals that are called secret friends. They complement each other: what one lacks, the other quietly supplies. These pairs are said to feel at ease together quickly, to support each other's ambitions and to forgive each other's faults. The risk is dependence, because the bond is so comfortable that neither pushes the other to grow."
+      },
+      "trine": {
+        "name": "a trine pairing (three harmonies)",
+        "text": "The twelve animals are divided into four groups of three that share a basic outlook: Rat, Dragon and Monkey; Ox, Snake and Rooster; Tiger, Horse and Dog; Rabbit, Goat and Pig. Animals in the same group are said to understand each other's goals and style with little explanation. They make strong partners and teams. The caution is that shared habits can also mean shared weaknesses."
+      },
+      "same": {
+        "name": "a same-animal pairing",
+        "text": "Two people of the same animal know each other's strengths and moods almost at once. That brings sympathy but also friction, because each sees their own faults in the other. Same-animal couples are traditionally considered workable rather than ideal: they do best when each keeps individual interests and does not compete."
+      },
+      "neutral": {
+        "name": "a neutral pairing",
+        "text": "There is no classical harmony or conflict between these two animals, so compatibility depends on the individual and on the elements of their birth years. Neutral pairings are often the most flexible: nothing is promised and nothing is forbidden, and the relationship is built by the people in it."
+      },
+      "harm": {
+        "name": "a pairing of mutual harm",
+        "text": "Traditional Chinese astrology lists six pairs of animals whose natures harm each other in small ways. The harm is rarely dramatic. It shows up as misunderstandings, unspoken resentments and the feeling of being slightly out of step. Couples and partners in this category tend to need extra patience and honest conversation, and they can do very well once they learn each other's signals."
+      },
+      "clash": {
+        "name": "a clash pairing",
+        "text": "Animals six places apart on the zodiac wheel are said to clash. Their instincts point in opposite directions: one pushes where the other pulls. Such pairings can be passionate and unstable, and the tradition warns that they test patience in family, business and marriage. Strong friendships and happy marriages still exist among them, but they ask for deliberate effort."
+      }
+    },
+    "breakdownHeading": "How the score is built",
+    "breakdown": "The score starts from the relationship type, {relation}, which gives a base of {base}. The elements of the two animals adjust it by {elementDelta}, and the total is limited to a range of 20 to 98. This gives {score}%. The love, work and trust figures use the same inputs with small adjustments, and there is no randomness, so the same two animals always give the same result.",
+    "faqHeading": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Are {a} and {b} compatible?",
+        "a": "Traditionally they form {relation}, with an overall score of {score}% ({rating}). Compatibility describes tendencies, not destiny, and individual charts matter more than animals alone."
+      },
+      {
+        "q": "Can {a} and {b} have a good marriage?",
+        "a": "Yes. The score shows how easy the match is likely to feel, not whether it can succeed. With a love score of {love}%, the key for {a} and {b} is understanding each other's pace and communicating directly."
+      },
+      {
+        "q": "How do {a} and {b} work together?",
+        "a": "The work and friendship score is {work}%. Whatever the number, partnerships go best when each person has a clear role and credit is shared openly."
+      }
+    ],
+    "partnersLine": "The three best matches for {a} are {list}.",
+    "item": "{name} ({score}%)",
+    "seeAllLine": "See the full Chinese zodiac compatibility chart",
+    "animals": [
+      {
+        "slug": "rat",
+        "profile": "Quick-witted, resourceful and sociable, the Rat notices opportunities before others do. Rats are charming in company and careful with money, and they worry quietly about security. Loyal to the few people they trust, they can be sharp-tongued when stressed."
+      },
+      {
+        "slug": "ox",
+        "profile": "Steady, patient and dependable, the Ox builds things slowly and keeps them. Oxen value routine, honesty and hard work, and they speak plainly. Their weakness is stubbornness: once the Ox has decided, changing its mind takes time and evidence."
+      },
+      {
+        "slug": "tiger",
+        "profile": "Bold, competitive and generous, the Tiger leads from the front and hates being told what to do. Tigers are magnetic and protective of friends, and they chase challenges. They can be impulsive and quick to anger, and they need room for independence."
+      },
+      {
+        "slug": "rabbit",
+        "profile": "Gentle, tactful and artistic, the Rabbit avoids conflict and cares about comfort and beauty. Rabbits are good listeners and loyal friends who prefer a peaceful home. Their weakness is avoidance: they may hide unhappiness rather than risk an argument."
+      },
+      {
+        "slug": "dragon",
+        "profile": "Confident, energetic and ambitious, the Dragon enjoys being noticed and has the charisma to carry it off. Dragons are generous and honest, and they set high standards for themselves and others. They can be proud, impatient and unwilling to ask for help."
+      },
+      {
+        "slug": "snake",
+        "profile": "Calm, perceptive and private, the Snake thinks before acting and trusts its intuition. Snakes are elegant, curious and good at strategy. They keep their feelings to themselves, and this reserve can turn into jealousy or suspicion if they feel insecure."
+      },
+      {
+        "slug": "horse",
+        "profile": "Free-spirited, cheerful and energetic, the Horse loves movement, company and new places. Horses are quick, independent and honest about what they feel. They can be restless and impatient, and they dislike being tied down by routine or constant questions."
+      },
+      {
+        "slug": "goat",
+        "profile": "Kind, creative and gentle, the Goat is sensitive to mood and values harmony and comfort. Goats are generous and good with art, nature and animals. They can be indecisive and anxious about money or change, and they do best with a supportive partner."
+      },
+      {
+        "slug": "monkey",
+        "profile": "Clever, curious and playful, the Monkey solves problems with humour and invention. Monkeys learn fast, love variety and talk easily to anyone. They can be restless, competitive or careless with promises, and they need real stimulation to stay committed."
+      },
+      {
+        "slug": "rooster",
+        "profile": "Observant, hard-working and proud, the Rooster likes order, punctuality and a well-kept home. Roosters are honest to the point of bluntness and enjoy being recognised for their effort. They can be critical and fussy, and they dislike being contradicted in public."
+      },
+      {
+        "slug": "dog",
+        "profile": "Loyal, honest and protective, the Dog stands up for friends and for what is right. Dogs are fair-minded and trustworthy, though they worry and can be pessimistic. They need to feel safe, and they struggle with partners who are secretive or unreliable."
+      },
+      {
+        "slug": "pig",
+        "profile": "Warm, generous and easygoing, the Pig enjoys good food, good company and a comfortable life. Pigs are sincere and trusting, and they work hard for the people they love. They can be naive, indulgent or too ready to believe the best of everyone."
+      }
+    ],
+    "headings": {
+      "love": "{a} and {b} in love",
+      "work": "{a} and {b} at work and as friends",
+      "tips": "Making {a} and {b} work",
+      "loveSame": "Two {a} in love",
+      "workSame": "Two {a} at work and as friends",
+      "tipsSame": "Making two {a} work"
+    },
+    "connector": "and"
   }
 }

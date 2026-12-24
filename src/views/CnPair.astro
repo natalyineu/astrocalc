@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import AdSlot from '../components/AdSlot.astro';
+import Faq from '../components/Faq.astro';
+import Sections from '../components/Sections.astro';
+import { getT, getLong, fmt, list } from '../lib/content';
+import { pageUrl } from '../lib/routes';
+import { CN_IDS, cnCompat, cnYears, cnRanking } from '../lib/cn';
+const { locale, page } = Astro.props;
+const t = getT(locale);
+const cp = t.cnPair;
+const { a: aId, b: bId } = page.props;
+const same = aId === bId;
+const ia = CN_IDS.indexOf(aId), ib = CN_IDS.indexOf(bId);
+const nameA = t.chinese.animals[ia], nameB = t.chinese.animals[ib];
+const c = cnCompat(aId, bId);
+const rel = cp.relations[c.relation];
+const rating = t.compat.ratings[c.rating];
+const v = { a: nameA, b: nameB, relation: rel.name, score: c.overall, rating, love: c.love, work: c.work, trust: c.trust };
+const years = (id: any) => cnYears(id).slice(-6).join(', ');
+const elName = (i: number) => t.chinese.elements[i];
+const hd = cp.headings;
+const own = getLong(locale)?.cnPairs?.[`${aId}-${bId}`];
+const extra = own ? (['love', 'work', 'tips'] as const).filter((k) => own[k]).map((k) => ({ h: fmt(hd[same ? `${k}Same` : k], v), p: own[k] })) : undefined;
+const ranking = cnRanking();
+const rank = ranking.findIndex((r) => (r.a === aId && r.b === bId) || (r.a === bId && r.b === aId)) + 1;
+const best = (id: any) => list(locale, ranking.filter((r) => r.a === id || r.b === id).filter((r) => !(r.a === r.b)).slice(0, 3).map((r) => {
+  const o = r.a === id ? r.b : r.a;
+  return fmt(cp.item, { name: t.chinese.animals[CN_IDS.indexOf(o)], score: r.overall });
+}));
+const faq = cp.faq.map((f: { q: string; a: string }) => ({ q: fmt(f.q, v), a: fmt(f.a, v) }));
+const stats = (['love', 'work', 'trust'] as const).map((k) => ({ label: cp.stats[k], value: c[k] }));
+const title = fmt(cp.title, v);
+const delta = c.parts.element > 0 ? `+${c.parts.element}` : String(c.parts.element);
+---
+<Base locale={locale} pageId={page.id} title={title} description={fmt(cp.description, v)}>
+  <p class="crumbs">
+    <a href={pageUrl(locale, 'home')}>{t.ui.home}</a> ›
+    <a href={pageUrl(locale, 'tool:chinese-zodiac')}>{t.tools['chinese-zodiac'].crumb}</a> ›
+    <a href={pageUrl(locale, 'cn:hub')}>{cp.hub.crumb}</a> › {nameA} / {nameB}
+  </p>
+  <h1>{fmt(same ? cp.h1Same : cp.h1, v)}</h1>
+  <p class="lead">{fmt(same ? cp.leadSame : cp.lead, v)}</p>
+  <div class="card">
+    <div class="big">{c.overall}%</div>
+    <div class="meter"><i style={`width:${c.overall}%`}></i></div>
+    {stats.map((s) => (
+      <div class="stat">
+        <span>{s.label}</span>
+        <div class="meter"><i style={`width:${s.value}%`}></i></div>
+        <strong>{s.value}%</strong>
+      </div>
+    ))}
+  </div>
+  <AdSlot slot={import.meta.env.PUBLIC_AD_SLOT_CONTENT} />
+  <h2>{fmt(cp.relationHeading, v)}</h2>
+  <p>{rel.text}</p>
+  <h2>{fmt(cp.profileHeading, { a: nameA })}</h2>
+  <p>{cp.animals[ia].profile}</p>
+  <p>{fmt(cp.yearsLine, { a: nameA, years: years(aId) })}</p>
+  {!same && (<><h2>{fmt(cp.profileHeading, { a: nameB })}</h2><p>{cp.animals[ib].profile}</p><p>{fmt(cp.yearsLine, { a: nameB, years: years(bId) })}</p></>)}
+  <p>{fmt(cp.elementLine, { a: nameA, b: nameB, ea: elName(c.elementA), eb: elName(c.elementB), elementText: cp.elements[c.elementRel] })}</p>
+  <h2>{cp.breakdownHeading}</h2>
+  <p>{fmt(cp.breakdown, { relation: rel.name, base: c.parts.base, elementDelta: delta, score: c.overall })}</p>
+  <Sections items={extra} />
+  <p>{fmt(cp.partnersLine, { a: nameA, list: best(aId) })}{!same && ' ' + fmt(cp.partnersLine, { a: nameB, list: best(bId) })}</p>
+  <Faq heading={cp.faqHeading} items={faq} />
+  <p><a href={pageUrl(locale, 'cn:hub')}>{cp.seeAllLine}</a></p>
+</Base>

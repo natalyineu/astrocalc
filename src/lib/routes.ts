@@ -1,6 +1,7 @@
 import { enabledLocales, getT, localeMeta, hasOwn } from '../i18n';
 import { MOON_YEARS } from './moonCal';
 import { SKY_YEARS } from './sky';
+import { CN_IDS } from './cn';
 import { SIGN_IDS, TOOL_IDS, STATIC_PAGE_IDS } from '../data/core';
 
 export interface Page {
@@ -47,6 +48,16 @@ export function allPages(): Page[] {
       for (const y of SKY_YEARS) {
         add(`sky:retro:${y}`, 'skyretro', `${t.sky.slug}/${t.sky.retro.slug}-${y}`, { year: y });
         add(`sky:eclipse:${y}`, 'skyeclipse', `${t.sky.slug}/${t.sky.eclipse.slug}-${y}`, { year: y });
+      }
+    }
+    if (hasOwn(code, 'cnPair')) {
+      const cp = t.cnPair;
+      add('cn:hub', 'cnhub', cp.hub.slug);
+      for (let i = 0; i < CN_IDS.length; i++) {
+        for (let j = i; j < CN_IDS.length; j++) {
+          const a = CN_IDS[i], b = CN_IDS[j];
+          add(`cn:${a}:${b}`, 'cnpair', `${cp.slug}/${cp.animals[i].slug}-${cp.connector}-${cp.animals[j].slug}`, { a, b });
+        }
       }
     }
     for (const p of STATIC_PAGE_IDS) add(`page:${p}`, 'static', t.pages[p].slug, { page: p });

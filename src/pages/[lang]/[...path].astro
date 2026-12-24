@@ -12,13 +12,15 @@ import PlanetSign from '../../views/PlanetSign.astro';
 import SkyRetro from '../../views/SkyRetro.astro';
 import SkyEclipse from '../../views/SkyEclipse.astro';
 import MoonHub from '../../views/MoonHub.astro';
+import CnPair from '../../views/CnPair.astro';
+import CnHub from '../../views/CnHub.astro';
 import MoonMonth from '../../views/MoonMonth.astro';
 import ChineseZodiac from '../../views/tools/ChineseZodiac.astro';
 
 // view id -> component. To add a page type, register it here.
 const VIEWS: Record<string, any> = {
   planetsign: PlanetSign, skyretro: SkyRetro, skyeclipse: SkyEclipse,
-  moonhub: MoonHub, moonmonth: MoonMonth,
+  moonhub: MoonHub, moonmonth: MoonMonth, cnpair: CnPair, cnhub: CnHub,
   home: Home, sign: Sign, pair: Pair, static: Static,
   'tool:zodiac-sign': ZodiacSign,
   'tool:moon-sign': MoonSign,
