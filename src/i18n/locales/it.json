@@ -1035,5 +1035,167 @@
     "best": "In base al punteggio complessivo, {sign} si abbina meglio con {list}.",
     "hardest": "Le combinazioni più impegnative per {sign} sono {list}. Un punteggio più basso non indica una brutta relazione, solo che serve più adattamento.",
     "item": "{name} ({score}%)"
+  },
+  "cnPair": {
+    "slug": "compatibilita-zodiaco-cinese",
+    "hub": {
+      "slug": "compatibilita-zodiaco-cinese-tabella",
+      "title": "Tabella di compatibilità dello zodiaco cinese: tutte le 78 coppie di animali",
+      "description": "Una tabella completa di compatibilità dello zodiaco cinese per tutti i 12 animali, con un punteggio per ogni coppia e link a guide dettagliate su amore, lavoro e amicizia.",
+      "h1": "Tabella di compatibilità dello zodiaco cinese",
+      "lead": "Scegli due animali per vedere come vanno d'accordo. Ogni cella mostra il punteggio di compatibilità, calcolato a partire dai rapporti classici tra i dodici animali.",
+      "matrixNote": "Leggi lungo una riga per un animale o lungo una colonna per un altro. I punteggi sono uguali in entrambe le direzioni.",
+      "crumb": "Compatibilità zodiaco cinese",
+      "linkTitle": "Compatibilità di {a} con tutti gli animali",
+      "sections": [
+        {
+          "h": "Come funziona la compatibilità nello zodiaco cinese",
+          "p": "L'astrologia cinese assegna ogni anno di nascita a uno dei dodici animali di un ciclo che si ripete: Topo, Bue, Tigre, Coniglio, Drago, Serpente, Cavallo, Capra, Scimmia, Gallo, Cane e Maiale. La compatibilità si valuta soprattutto dalla posizione dei due animali su questo ciclo. Gli animali distanti quattro posizioni formano un trigono (le tre armonie), quelli uniti dalle sei armonie sono detti amici segreti, quelli a sei posizioni di distanza sono in scontro e alcune coppie si dice che si danneggino a vicenda. Tutto il resto è neutro. La tabella qui sopra trasforma questi rapporti in un punteggio per ogni coppia."
+        },
+        {
+          "h": "I quattro gruppi da tre",
+          "p": "Il legame tradizionale più forte è il trigono, in cui i dodici animali si dividono in quattro gruppi da tre. Topo, Drago e Scimmia sono il gruppo ambizioso e inventivo. Bue, Serpente e Gallo sono il gruppo stabile e metodico. Tigre, Cavallo e Cane sono il gruppo idealista ed energico. Coniglio, Capra e Maiale sono il gruppo gentile e artistico. Due animali dello stesso gruppo si dice che comprendano gli obiettivi e il ritmo l'uno dell'altro, ed è per questo che ottengono punteggi alti nel lavoro e nelle relazioni di lunga durata."
+        },
+        {
+          "h": "Amici segreti, scontri e danni",
+          "p": "Le sei armonie uniscono Topo e Bue, Tigre e Maiale, Coniglio e Cane, Drago e Gallo, Serpente e Scimmia, Cavallo e Capra. Questi amici segreti sono tradizionalmente le coppie più facili e affettuose. I sei scontri mettono di fronte animali direttamente opposti: Topo e Cavallo, Bue e Capra, Tigre e Scimmia, Coniglio e Gallo, Drago e Cane, Serpente e Maiale. I loro istinti tirano in direzioni contrarie. Altre sei coppie, come Topo e Capra o Bue e Cavallo, si dice che si danneggino a vicenda in modo più silenzioso."
+        },
+        {
+          "h": "I cinque elementi",
+          "p": "Ogni animale ha anche un elemento fisso: Topo e Maiale sono Acqua, Tigre e Coniglio sono Legno, Serpente e Cavallo sono Fuoco, Bue, Drago, Capra e Cane sono Terra, Scimmia e Gallo sono Metallo. Nel ciclo dei cinque elementi il Legno alimenta il Fuoco, il Fuoco alimenta la Terra, la Terra alimenta il Metallo, il Metallo alimenta l'Acqua e l'Acqua alimenta il Legno, mentre ogni elemento ne tiene anche un altro sotto controllo. I nostri punteggi aggiungono un piccolo bonus quando l'elemento di un animale alimenta quello dell'altro e una piccola penalità quando lo controlla."
+        },
+        {
+          "h": "Come usare la tabella",
+          "p": "Considera il punteggio un punto di partenza per parlare, non un verdetto. Un punteggio basso non significa che una relazione fallirà, e uno alto non protegge una relazione dalla trascuratezza. Apri la pagina di una coppia per leggere come i due animali si comportano in amore, al lavoro e nell'amicizia, che cosa significa il tipo di relazione e a quali anni di nascita corrisponde ciascun animale. Ricorda che l'anno cinese comincia con il Capodanno lunare, quindi chi è nato a gennaio o all'inizio di febbraio dovrebbe verificare quale animale gli corrisponde."
+        }
+      ]
+    },
+    "title": "Compatibilità {a} e {b} nello zodiaco cinese: amore, lavoro e amicizia",
+    "description": "Compatibilità {a} e {b} nello zodiaco cinese: {relation}, con un punteggio del {score}%. Che cosa porta ciascun animale, come vanno in amore, al lavoro e nell'amicizia, e gli anni di nascita.",
+    "h1": "{a} e {b}: compatibilità nello zodiaco cinese",
+    "h1Same": "Due {a}: compatibilità nello zodiaco cinese",
+    "lead": "{a} e {b} formano {relation}. Compatibilità complessiva: {score}% ({rating}).",
+    "leadSame": "Due {a} hanno lo stesso animale, cosa che la tradizione considera {relation}. Compatibilità complessiva: {score}% ({rating}).",
+    "statsHeading": "Punteggi di compatibilità",
+    "stats": {
+      "love": "Amore",
+      "work": "Lavoro e amicizia",
+      "trust": "Fiducia"
+    },
+    "profileHeading": "Conosci {a}",
+    "yearsLine": "Gli anni di {a} comprendono {years}. L'animale cambia con il Capodanno lunare, quindi chi è nato a gennaio o all'inizio di febbraio potrebbe appartenere all'animale dell'anno precedente.",
+    "elementLine": "{a} appartiene all'elemento {ea} e {b} all'elemento {eb}. {elementText}",
+    "elements": {
+      "same": "Condividere lo stesso elemento dà alla coppia una comprensione reciproca immediata, ma anche gli stessi punti ciechi.",
+      "produces": "Nel ciclo dei cinque elementi uno alimenta l'altro, un segno favorevole: ciascuno tende a rafforzare ciò che fa l'altro.",
+      "controls": "Nel ciclo dei cinque elementi uno tiene sotto controllo l'altro, il che suggerisce che un partner possa dettare il ritmo e l'altro debba adattarsi.",
+      "none": "I due elementi non si alimentano né si ostacolano, quindi l'intesa dipende più dal temperamento che dall'elemento."
+    },
+    "relationHeading": "Tipo di relazione: {relation}",
+    "relations": {
+      "sixHarmony": {
+        "name": "un abbinamento tra amici segreti (sei armonie)",
+        "text": "Nella tradizione cinese le sei armonie uniscono animali chiamati amici segreti. Si completano a vicenda: ciò che manca a uno, l'altro lo offre con discrezione. Si dice che queste coppie si sentano presto a proprio agio insieme, sostengano le ambizioni l'una dell'altra e si perdonino i difetti. Il rischio è la dipendenza, perché il legame è così comodo che nessuno dei due spinge l'altro a crescere."
+      },
+      "trine": {
+        "name": "un abbinamento in trigono (tre armonie)",
+        "text": "I dodici animali sono divisi in quattro gruppi da tre che condividono un'impostazione di fondo: Topo, Drago e Scimmia; Bue, Serpente e Gallo; Tigre, Cavallo e Cane; Coniglio, Capra e Maiale. Si dice che gli animali dello stesso gruppo capiscano obiettivi e stile l'uno dell'altro con poche spiegazioni. Sono ottimi partner e ottimi team. L'avvertenza è che le abitudini comuni possono significare anche debolezze comuni."
+      },
+      "same": {
+        "name": "un abbinamento tra due animali uguali",
+        "text": "Due persone dello stesso animale conoscono quasi subito i punti di forza e gli umori l'una dell'altra. Questo porta simpatia ma anche attrito, perché ciascuna vede i propri difetti nell'altra. Le coppie dello stesso animale sono tradizionalmente considerate fattibili più che ideali: vanno meglio quando ciascuno mantiene i propri interessi e non entra in competizione."
+      },
+      "neutral": {
+        "name": "un abbinamento neutro",
+        "text": "Tra questi due animali non esiste né un'armonia né un conflitto classico, quindi la compatibilità dipende dalle persone e dagli elementi dei loro anni di nascita. Gli abbinamenti neutri sono spesso i più flessibili: nulla è promesso e nulla è vietato, e la relazione la costruiscono le persone che ne fanno parte."
+      },
+      "harm": {
+        "name": "un abbinamento di danno reciproco",
+        "text": "L'astrologia cinese tradizionale elenca sei coppie di animali le cui nature si danneggiano a vicenda in piccolo. Il danno è raramente drammatico. Si manifesta come incomprensioni, rancori taciuti e la sensazione di essere un po' fuori sintonia. Le coppie e i soci di questa categoria hanno di solito bisogno di più pazienza e di conversazioni sincere, e possono andare molto bene una volta imparati i segnali dell'altro."
+      },
+      "clash": {
+        "name": "un abbinamento in scontro",
+        "text": "Gli animali a sei posizioni di distanza sulla ruota dello zodiaco si dice che siano in scontro. I loro istinti vanno in direzioni opposte: uno spinge dove l'altro tira. Queste coppie possono essere appassionate e instabili, e la tradizione avverte che mettono alla prova la pazienza in famiglia, negli affari e nel matrimonio. Esistono comunque amicizie solide e matrimoni felici tra loro, ma richiedono uno sforzo consapevole."
+      }
+    },
+    "breakdownHeading": "Come si costruisce il punteggio",
+    "breakdown": "Il punteggio parte dal tipo di relazione, {relation}, che dà una base di {base}. Gli elementi dei due animali lo correggono di {elementDelta}, e il totale è limitato a un intervallo da 20 a 98. Si ottiene così {score}%. I valori di amore, lavoro e fiducia usano gli stessi dati con piccole correzioni, e non c'è alcuna casualità: gli stessi due animali danno sempre lo stesso risultato.",
+    "faqHeading": "Domande frequenti",
+    "faq": [
+      {
+        "q": "{a} e {b} sono compatibili?",
+        "a": "Per tradizione formano {relation}, con un punteggio complessivo del {score}% ({rating}). La compatibilità descrive tendenze, non destino, e i temi natali individuali contano più dei soli animali."
+      },
+      {
+        "q": "{a} e {b} possono avere un buon matrimonio?",
+        "a": "Sì. Il punteggio mostra quanto è probabile che l'intesa risulti facile, non se possa riuscire. Con un punteggio d'amore del {love}%, la chiave per {a} e {b} è capire i ritmi dell'altro e comunicare in modo diretto."
+      },
+      {
+        "q": "Come lavorano insieme {a} e {b}?",
+        "a": "Il punteggio per lavoro e amicizia è {work}%. Qualunque sia il numero, le collaborazioni funzionano meglio quando ciascuno ha un ruolo chiaro e il merito è condiviso apertamente."
+      }
+    ],
+    "partnersLine": "I tre abbinamenti migliori per {a} sono {list}.",
+    "item": "{name} ({score}%)",
+    "seeAllLine": "Vedi la tabella completa di compatibilità dello zodiaco cinese",
+    "animals": [
+      {
+        "slug": "topo",
+        "profile": "Pronto, ingegnoso e socievole, il Topo coglie le occasioni prima degli altri. I nati sotto il Topo sono affascinanti in compagnia e prudenti con il denaro, e si preoccupano in silenzio per la sicurezza. Leali con le poche persone di cui si fidano, possono diventare taglienti quando sono sotto stress."
+      },
+      {
+        "slug": "bue",
+        "profile": "Stabile, paziente e affidabile, il Bue costruisce le cose lentamente e le conserva. I nati sotto il Bue apprezzano la routine, l'onestà e il duro lavoro, e parlano senza giri di parole. Il loro punto debole è la testardaggine: una volta deciso, per fargli cambiare idea servono tempo e prove."
+      },
+      {
+        "slug": "tigre",
+        "profile": "Audace, competitiva e generosa, la Tigre guida dal fronte e detesta sentirsi dire cosa fare. I nati sotto la Tigre sono magnetici e protettivi con gli amici, e inseguono le sfide. Possono essere impulsivi e pronti alla collera, e hanno bisogno di spazio per la propria indipendenza."
+      },
+      {
+        "slug": "coniglio",
+        "profile": "Gentile, delicato e artistico, il Coniglio evita i conflitti e tiene al comfort e alla bellezza. I nati sotto il Coniglio sanno ascoltare, sono amici leali e preferiscono una casa tranquilla. La loro debolezza è l'evitamento: possono nascondere il proprio malessere pur di non rischiare una discussione."
+      },
+      {
+        "slug": "drago",
+        "profile": "Sicuro di sé, energico e ambizioso, il Drago ama essere notato e ha il carisma per farlo. I nati sotto il Drago sono generosi e onesti, e fissano standard elevati per sé e per gli altri. Possono essere orgogliosi, impazienti e restii a chiedere aiuto."
+      },
+      {
+        "slug": "serpente",
+        "profile": "Calmo, perspicace e riservato, il Serpente riflette prima di agire e si fida del proprio intuito. I nati sotto il Serpente sono eleganti, curiosi e abili nella strategia. Tengono per sé i sentimenti, e questa riservatezza può trasformarsi in gelosia o sospetto quando si sentono insicuri."
+      },
+      {
+        "slug": "cavallo",
+        "profile": "Libero, allegro ed energico, il Cavallo ama il movimento, la compagnia e i luoghi nuovi. I nati sotto il Cavallo sono rapidi, indipendenti e sinceri su ciò che provano. Possono essere irrequieti e impazienti, e non sopportano di essere legati dalla routine o da domande continue."
+      },
+      {
+        "slug": "capra",
+        "profile": "Gentile, creativa e dolce, la Capra è sensibile agli stati d'animo e dà valore all'armonia e al comfort. I nati sotto la Capra sono generosi e portati per l'arte, la natura e gli animali. Possono essere indecisi e ansiosi per il denaro o per i cambiamenti, e danno il meglio con un partner che li sostiene."
+      },
+      {
+        "slug": "scimmia",
+        "profile": "Intelligente, curiosa e giocosa, la Scimmia risolve i problemi con umorismo e inventiva. I nati sotto la Scimmia imparano in fretta, amano la varietà e parlano con chiunque senza fatica. Possono essere irrequieti, competitivi o poco attenti alle promesse, e hanno bisogno di stimoli autentici per restare impegnati."
+      },
+      {
+        "slug": "gallo",
+        "profile": "Attento, laborioso e orgoglioso, il Gallo ama l'ordine, la puntualità e una casa curata. I nati sotto il Gallo sono onesti fino alla franchezza e apprezzano il riconoscimento del proprio impegno. Possono essere critici e pignoli, e non amano essere contraddetti in pubblico."
+      },
+      {
+        "slug": "cane",
+        "profile": "Leale, onesto e protettivo, il Cane difende gli amici e ciò che è giusto. I nati sotto il Cane sono equi e affidabili, anche se si preoccupano e possono essere pessimisti. Hanno bisogno di sentirsi al sicuro e fanno fatica con partner reticenti o inaffidabili."
+      },
+      {
+        "slug": "maiale",
+        "profile": "Caloroso, generoso e alla mano, il Maiale ama il buon cibo, la buona compagnia e una vita comoda. I nati sotto il Maiale sono sinceri e fiduciosi, e lavorano sodo per le persone che amano. Possono essere ingenui, indulgenti o troppo pronti a credere il meglio di tutti."
+      }
+    ],
+    "headings": {
+      "love": "{a} e {b} in amore",
+      "work": "{a} e {b} al lavoro e nell'amicizia",
+      "tips": "Far funzionare {a} e {b}",
+      "loveSame": "Due {a} in amore",
+      "workSame": "Due {a} al lavoro e nell'amicizia",
+      "tipsSame": "Far funzionare due {a}"
+    },
+    "connector": "e"
   }
 }

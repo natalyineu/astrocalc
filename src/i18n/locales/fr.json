@@ -1035,5 +1035,167 @@
     "best": "Selon le score global, le signe {sign} s'accorde le mieux avec {list}.",
     "hardest": "Les combinaisons les plus exigeantes pour le signe {sign} sont {list}. Un score plus bas ne signifie pas une mauvaise relation, seulement qu'il faut davantage d'ajustements.",
     "item": "{name} ({score} %)"
+  },
+  "cnPair": {
+    "slug": "compatibilite-horoscope-chinois",
+    "hub": {
+      "slug": "tableau-compatibilite-horoscope-chinois",
+      "title": "Tableau de compatibilité de l'horoscope chinois : les 78 paires d'animaux",
+      "description": "Un tableau complet de compatibilité de l'horoscope chinois pour les 12 animaux, avec un score pour chaque paire et des liens vers des guides détaillés sur l'amour, le travail et l'amitié.",
+      "h1": "Tableau de compatibilité de l'horoscope chinois",
+      "lead": "Choisissez deux animaux pour voir comment ils s'entendent. Chaque case indique le score de compatibilité, calculé à partir des relations classiques entre les douze animaux.",
+      "matrixNote": "Lisez une ligne pour un animal, ou une colonne pour un autre. Les scores sont identiques dans les deux sens.",
+      "crumb": "Compatibilité de l'horoscope chinois",
+      "linkTitle": "Compatibilité de {a} avec tous les animaux",
+      "sections": [
+        {
+          "h": "Comment fonctionne la compatibilité de l'horoscope chinois",
+          "p": "L'astrologie chinoise attribue chaque année de naissance à l'un des douze animaux d'un cycle qui se répète : Rat, Bœuf, Tigre, Lapin, Dragon, Serpent, Cheval, Chèvre, Singe, Coq, Chien et Cochon. La compatibilité se juge surtout d'après la position des deux animaux sur ce cycle. Les animaux séparés de quatre places forment un trigone, ceux que relient les six harmonies sont appelés amis secrets, ceux qui sont à six places l'un de l'autre s'opposent, et quelques paires sont dites se nuire mutuellement. Tout le reste est neutre. Le tableau ci-dessus transforme ces relations en un score pour chaque paire."
+        },
+        {
+          "h": "Les quatre groupes de trois",
+          "p": "Le lien traditionnel le plus fort est le trigone, qui répartit les douze animaux en quatre groupes de trois. Rat, Dragon et Singe forment le groupe ambitieux et inventif. Bœuf, Serpent et Coq forment le groupe stable et méthodique. Tigre, Cheval et Chien forment le groupe idéaliste et énergique. Lapin, Chèvre et Cochon forment le groupe doux et artiste. Deux animaux d'un même groupe sont censés comprendre leurs buts et leur rythme respectifs, ce qui explique leurs bons scores au travail et dans les partenariats durables."
+        },
+        {
+          "h": "Amis secrets, oppositions et nuisances",
+          "p": "Les six harmonies associent le Rat au Bœuf, le Tigre au Cochon, le Lapin au Chien, le Dragon au Coq, le Serpent au Singe et le Cheval à la Chèvre. Ces amis secrets forment traditionnellement les unions les plus faciles et les plus affectueuses. Les six oppositions placent face à face des animaux diamétralement opposés : Rat et Cheval, Bœuf et Chèvre, Tigre et Singe, Lapin et Coq, Dragon et Chien, Serpent et Cochon. Leurs instincts tirent dans des directions contraires. Six autres paires, comme Rat et Chèvre ou Bœuf et Cheval, sont dites se nuire de façon plus discrète."
+        },
+        {
+          "h": "Les cinq éléments",
+          "p": "Chaque animal possède aussi un élément fixe : le Rat et le Cochon sont Eau, le Tigre et le Lapin sont Bois, le Serpent et le Cheval sont Feu, le Bœuf, le Dragon, la Chèvre et le Chien sont Terre, et le Singe et le Coq sont Métal. Dans le cycle des cinq éléments, le Bois nourrit le Feu, le Feu nourrit la Terre, la Terre nourrit le Métal, le Métal nourrit l'Eau et l'Eau nourrit le Bois, tandis que chaque élément en contient aussi un autre. Nos scores ajoutent un léger bonus quand l'élément d'un animal nourrit celui de l'autre, et une légère pénalité quand il le contrôle."
+        },
+        {
+          "h": "Comment utiliser le tableau",
+          "p": "Considérez le score comme une façon d'ouvrir la conversation plutôt que comme un verdict. Un score bas ne signifie pas qu'une relation échouera, et un score élevé ne protège pas une relation de la négligence. Ouvrez la page d'une paire pour découvrir le comportement des deux animaux en amour, au travail et en amitié, ce que signifie le type de relation et quelles années de naissance correspondent à chaque animal. N'oubliez pas que l'année chinoise commence au Nouvel An lunaire : les personnes nées en janvier ou début février doivent vérifier quel animal les concerne."
+        }
+      ]
+    },
+    "title": "Compatibilité {a} et {b} en astrologie chinoise : amour, travail et amitié",
+    "description": "Compatibilité {a} et {b} en astrologie chinoise : {relation}, un score de {score} %. Ce qu'apporte chaque animal, leur entente en amour, au travail et en amitié, et les années de naissance.",
+    "h1": "{a} et {b} : compatibilité en astrologie chinoise",
+    "h1Same": "Deux personnes du signe {a} : compatibilité en astrologie chinoise",
+    "lead": "{a} et {b} forment ce que la tradition chinoise appelle {relation}. Compatibilité globale : {score} % ({rating}).",
+    "leadSame": "Deux personnes du signe {a} partagent le même animal, ce que la tradition traite comme {relation}. Compatibilité globale : {score} % ({rating}).",
+    "statsHeading": "Scores de compatibilité",
+    "stats": {
+      "love": "Amour",
+      "work": "Travail et amitié",
+      "trust": "Confiance"
+    },
+    "profileHeading": "Faites connaissance avec {a}",
+    "yearsLine": "Les années {a} comprennent {years}. L'animal change au Nouvel An lunaire : les personnes nées en janvier ou début février peuvent appartenir à l'animal de l'année précédente.",
+    "elementLine": "{a} est un animal de l'élément {ea} et {b} un animal de l'élément {eb}. {elementText}",
+    "elements": {
+      "same": "Partager le même élément donne au duo une compréhension mutuelle naturelle, mais aussi les mêmes angles morts.",
+      "produces": "Dans le cycle des cinq éléments, l'un nourrit l'autre, ce qui est un signe porteur : chacun a tendance à renforcer ce que fait l'autre.",
+      "controls": "Dans le cycle des cinq éléments, l'un contient l'autre, ce qui suggère qu'un des partenaires peut donner le rythme tandis que l'autre doit s'adapter.",
+      "none": "Les deux éléments ne se nourrissent ni ne s'opposent, si bien que l'entente dépend davantage du tempérament que de l'élément."
+    },
+    "relationHeading": "Type de relation : {relation}",
+    "relations": {
+      "sixHarmony": {
+        "name": "une paire d'amis secrets (six harmonies)",
+        "text": "Dans la tradition chinoise, les six harmonies unissent des animaux appelés amis secrets. Ils se complètent : ce qui manque à l'un, l'autre le fournit discrètement. Ces paires sont réputées se sentir vite à l'aise ensemble, soutenir leurs ambitions mutuelles et se pardonner leurs défauts. Le risque est la dépendance, car le lien est si confortable qu'aucun des deux ne pousse l'autre à évoluer."
+      },
+      "trine": {
+        "name": "une paire en trigone (trois harmonies)",
+        "text": "Les douze animaux sont répartis en quatre groupes de trois qui partagent une vision du monde : Rat, Dragon et Singe ; Bœuf, Serpent et Coq ; Tigre, Cheval et Chien ; Lapin, Chèvre et Cochon. Les animaux d'un même groupe sont censés comprendre les objectifs et le style de l'autre sans longues explications. Ils font de solides partenaires et de bonnes équipes. La mise en garde : des habitudes communes peuvent aussi signifier des faiblesses communes."
+      },
+      "same": {
+        "name": "une paire du même animal",
+        "text": "Deux personnes du même animal connaissent presque aussitôt les forces et les humeurs l'une de l'autre. Cela apporte de la sympathie, mais aussi des frictions, car chacun voit ses propres défauts chez l'autre. Les couples du même animal sont traditionnellement jugés viables plutôt qu'idéaux : ils s'en sortent mieux quand chacun garde ses centres d'intérêt et évite la compétition."
+      },
+      "neutral": {
+        "name": "une paire neutre",
+        "text": "Il n'existe entre ces deux animaux ni harmonie ni conflit classique, de sorte que la compatibilité dépend des individus et des éléments de leurs années de naissance. Les paires neutres sont souvent les plus souples : rien n'est promis et rien n'est interdit, et la relation se construit grâce aux personnes qui la vivent."
+      },
+      "harm": {
+        "name": "une paire de nuisance mutuelle",
+        "text": "L'astrologie chinoise traditionnelle recense six paires d'animaux dont les natures se nuisent à petite échelle. Cette nuisance est rarement spectaculaire. Elle se manifeste par des malentendus, des rancœurs tues et le sentiment d'être légèrement en décalage. Les couples et les partenaires de cette catégorie ont besoin de davantage de patience et de franchise, et ils peuvent très bien s'entendre une fois qu'ils connaissent les signaux de l'autre."
+      },
+      "clash": {
+        "name": "une paire en opposition",
+        "text": "Les animaux séparés de six places sur la roue du zodiaque sont dits s'opposer. Leurs instincts vont dans des directions contraires : l'un pousse là où l'autre tire. Ces paires peuvent être passionnées et instables, et la tradition prévient qu'elles mettent la patience à l'épreuve en famille, en affaires et dans le mariage. On y trouve pourtant de belles amitiés et des mariages heureux, mais ils demandent un effort délibéré."
+      }
+    },
+    "breakdownHeading": "Comment le score est construit",
+    "breakdown": "Le score part du type de relation, {relation}, qui donne une base de {base}. Les éléments des deux animaux l'ajustent de {elementDelta}, et le total est limité à une fourchette de 20 à 98. On obtient ainsi {score} %. Les chiffres d'amour, de travail et de confiance reposent sur les mêmes données avec de petits ajustements, et il n'y a aucun hasard : les deux mêmes animaux donnent toujours le même résultat.",
+    "faqHeading": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "{a} et {b} sont-ils compatibles ?",
+        "a": "Traditionnellement, ils forment {relation}, avec un score global de {score} % ({rating}). La compatibilité décrit des tendances, pas un destin, et les thèmes individuels comptent plus que les animaux seuls."
+      },
+      {
+        "q": "{a} et {b} peuvent-ils faire un bon mariage ?",
+        "a": "Oui. Le score indique la facilité probable de l'union, pas ses chances de réussir. Avec un score d'amour de {love} %, la clé pour {a} et {b} est de comprendre le rythme de l'autre et de communiquer franchement."
+      },
+      {
+        "q": "Comment {a} et {b} travaillent-ils ensemble ?",
+        "a": "Le score de travail et d'amitié est de {work} %. Quel que soit le chiffre, les partenariats fonctionnent mieux quand chacun a un rôle clair et que le mérite est partagé ouvertement."
+      }
+    ],
+    "partnersLine": "Les trois meilleures affinités de {a} sont {list}.",
+    "item": "{name} ({score} %)",
+    "seeAllLine": "Voir le tableau complet de compatibilité de l'horoscope chinois",
+    "animals": [
+      {
+        "slug": "rat",
+        "profile": "Vif, ingénieux et sociable, le Rat repère les occasions avant les autres. Charmant en société et prudent avec l'argent, il s'inquiète en silence pour sa sécurité. Fidèle aux rares personnes en qui il a confiance, il peut avoir la langue acérée quand il est stressé."
+      },
+      {
+        "slug": "boeuf",
+        "profile": "Stable, patient et fiable, le Bœuf construit lentement et conserve ce qu'il bâtit. Il apprécie la routine, l'honnêteté et le travail, et parle sans détour. Son point faible est l'entêtement : une fois sa décision prise, il lui faut du temps et des preuves pour changer d'avis."
+      },
+      {
+        "slug": "tigre",
+        "profile": "Audacieux, compétitif et généreux, le Tigre mène de l'avant et déteste qu'on lui dise quoi faire. Magnétique et protecteur envers ses amis, il recherche les défis. Il peut être impulsif et prompt à s'emporter, et il a besoin d'espace pour son indépendance."
+      },
+      {
+        "slug": "lapin",
+        "profile": "Doux, plein de tact et artiste, le Lapin évite les conflits et tient au confort et à la beauté. Bon auditeur et ami fidèle, il préfère un foyer paisible. Son point faible est l'évitement : il peut cacher son malheur plutôt que de risquer une dispute."
+      },
+      {
+        "slug": "dragon",
+        "profile": "Confiant, énergique et ambitieux, le Dragon aime être remarqué et possède le charisme pour l'assumer. Généreux et honnête, il se fixe, comme aux autres, des exigences élevées. Il peut être fier, impatient et réticent à demander de l'aide."
+      },
+      {
+        "slug": "serpent",
+        "profile": "Calme, perspicace et réservé, le Serpent réfléchit avant d'agir et se fie à son intuition. Élégant, curieux et doué pour la stratégie, il garde ses sentiments pour lui, et cette retenue peut tourner à la jalousie ou à la méfiance s'il se sent en insécurité."
+      },
+      {
+        "slug": "cheval",
+        "profile": "Libre, joyeux et énergique, le Cheval aime le mouvement, la compagnie et les lieux nouveaux. Rapide, indépendant et franc sur ce qu'il ressent, il peut être agité et impatient, et n'aime pas être entravé par la routine ou les questions incessantes."
+      },
+      {
+        "slug": "chevre",
+        "profile": "Gentille, créative et douce, la Chèvre est sensible à l'ambiance et attache du prix à l'harmonie et au confort. Généreuse, elle se montre à l'aise avec l'art, la nature et les animaux. Elle peut être indécise et anxieuse face à l'argent ou au changement, et s'épanouit auprès d'un partenaire qui la soutient."
+      },
+      {
+        "slug": "singe",
+        "profile": "Malin, curieux et joueur, le Singe résout les problèmes avec humour et invention. Il apprend vite, aime la variété et parle facilement à tout le monde. Il peut être agité, compétitif ou négligent avec ses promesses, et il lui faut une vraie stimulation pour rester engagé."
+      },
+      {
+        "slug": "coq",
+        "profile": "Observateur, travailleur et fier, le Coq aime l'ordre, la ponctualité et une maison bien tenue. Honnête jusqu'à la franchise brutale, il aime que son effort soit reconnu. Il peut être critique et pointilleux, et il n'aime pas être contredit en public."
+      },
+      {
+        "slug": "chien",
+        "profile": "Loyal, honnête et protecteur, le Chien défend ses amis et ce qui est juste. Équitable et digne de confiance, il s'inquiète pourtant et peut être pessimiste. Il a besoin de se sentir en sécurité et supporte mal les partenaires secrets ou peu fiables."
+      },
+      {
+        "slug": "cochon",
+        "profile": "Chaleureux, généreux et facile à vivre, le Cochon apprécie la bonne chère, la bonne compagnie et une vie confortable. Sincère et confiant, il travaille dur pour ceux qu'il aime. Il peut être naïf, indulgent ou trop prompt à croire le meilleur de chacun."
+      }
+    ],
+    "headings": {
+      "love": "{a} et {b} en amour",
+      "work": "{a} et {b} au travail et en amitié",
+      "tips": "Réussir la relation entre {a} et {b}",
+      "loveSame": "Deux personnes du signe {a} en amour",
+      "workSame": "Deux personnes du signe {a} au travail et en amitié",
+      "tipsSame": "Réussir la relation entre deux personnes du signe {a}"
+    },
+    "connector": "et"
   }
 }

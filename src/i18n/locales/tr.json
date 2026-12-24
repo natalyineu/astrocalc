@@ -1035,5 +1035,167 @@
     "best": "Genel puana göre {sign} en iyi şu burçlarla eşleşir: {list}.",
     "hardest": "{sign} için en zorlayıcı kombinasyonlar şunlar: {list}. Düşük puan kötü bir ilişki anlamına gelmez, yalnızca daha fazla uyum gerektiğini gösterir.",
     "item": "{name} (%{score})"
+  },
+  "cnPair": {
+    "slug": "cin-burcu-uyumu",
+    "hub": {
+      "slug": "cin-burcu-uyum-tablosu",
+      "title": "Çin Burcu Uyum Tablosu: Tüm 78 Hayvan Çifti",
+      "description": "12 hayvanın tamamı için eksiksiz bir Çin burcu uyum tablosu: her eşleşme için bir puan ve aşk, iş ve arkadaşlık rehberlerine bağlantılar.",
+      "h1": "Çin Burcu Uyum Tablosu",
+      "lead": "İki hayvan seçin ve birbirleriyle nasıl anlaştıklarını görün. Her hücre, on iki hayvan arasındaki klasik ilişkilerden hesaplanan uyum puanını gösterir.",
+      "matrixNote": "Bir hayvan için satır boyunca, diğeri için sütun boyunca okuyun. Puanlar her iki yönde de aynıdır.",
+      "crumb": "Çin burcu uyumu",
+      "linkTitle": "{a} burcunun tüm hayvanlarla uyumu",
+      "sections": [
+        {
+          "h": "Çin burcu uyumu nasıl işler",
+          "p": "Çin astrolojisi her doğum yılını tekrar eden bir döngüdeki on iki hayvandan birine bağlar: Fare, Öküz, Kaplan, Tavşan, Ejderha, Yılan, At, Keçi, Maymun, Horoz, Köpek ve Domuz. Uyum, esas olarak iki hayvanın bu döngüdeki konumuna göre değerlendirilir. Dört adım arayla duran hayvanlar bir üçlü uyum paylaşır, altı uyumla birleşen hayvanlara gizli dost denir, altı adım arayla duran hayvanlar çatışır ve bazı çiftlerin birbirine zarar verdiği söylenir. Geri kalan her şey nötrdür. Yukarıdaki tablo bu ilişkileri her eşleşme için bir puana çevirir."
+        },
+        {
+          "h": "Dört üçlü grup",
+          "p": "En güçlü geleneksel bağ üçlü uyumdur; on iki hayvan üçerli dört gruba ayrılır. Fare, Ejderha ve Maymun hırslı ve yaratıcı gruptur. Öküz, Yılan ve Horoz sakin ve düzenli gruptur. Kaplan, At ve Köpek idealist ve enerjik gruptur. Tavşan, Keçi ve Domuz nazik ve sanatsal gruptur. Aynı gruptan iki hayvanın birbirinin hedeflerini ve ritmini anladığı söylenir; bu yüzden iş hayatında ve uzun ortaklıklarda yüksek puan alırlar."
+        },
+        {
+          "h": "Gizli dostlar, çatışmalar ve zararlar",
+          "p": "Altı uyum şu çiftleri birleştirir: Fare ile Öküz, Kaplan ile Domuz, Tavşan ile Köpek, Ejderha ile Horoz, Yılan ile Maymun, At ile Keçi. Bu gizli dostlar geleneksel olarak en kolay ve en sevgi dolu eşleşmelerdir. Altı çatışma tam karşı karşıya duran hayvanları eşleştirir: Fare ve At, Öküz ve Keçi, Kaplan ve Maymun, Tavşan ve Horoz, Ejderha ve Köpek, Yılan ve Domuz. İçgüdüleri zıt yönlere çeker. Fare ile Keçi ya da Öküz ile At gibi altı çift daha, birbirine daha sessiz biçimde zarar verir."
+        },
+        {
+          "h": "Beş element",
+          "p": "Her hayvanın ayrıca sabit bir elementi vardır: Fare ve Domuz Su, Kaplan ve Tavşan Ağaç, Yılan ve At Ateş, Öküz, Ejderha, Keçi ve Köpek Toprak, Maymun ve Horoz Metal elementindendir. Beş element döngüsünde Ağaç Ateşi besler, Ateş Toprağı besler, Toprak Metali besler, Metal Suyu besler ve Su Ağacı besler; her element aynı zamanda bir diğerini denetim altında tutar. Puanlarımız, bir hayvanın elementi diğerininkini beslediğinde küçük bir bonus, onu denetlediğinde küçük bir ceza ekler."
+        },
+        {
+          "h": "Tablo nasıl kullanılır",
+          "p": "Puanı bir hüküm olarak değil, sohbet başlatıcı olarak görün. Düşük puan bir ilişkinin başarısız olacağı anlamına gelmez, yüksek puan da bir ilişkiyi ilgisizlikten korumaz. İki hayvanın aşkta, iş yerinde ve arkadaşlıkta nasıl davrandığını, ilişki türünün ne anlama geldiğini ve her hayvana hangi doğum yıllarının ait olduğunu okumak için eşleşmenin sayfasını açın. Çin yılının Ay Yeni Yılı ile başladığını unutmayın; bu yüzden ocak ya da şubat başında doğanlar hangi hayvanın geçerli olduğunu kontrol etmelidir."
+        }
+      ]
+    },
+    "title": "{a} ve {b} Çin Burcu Uyumu: Aşk, İş ve Arkadaşlık",
+    "description": "{a} ve {b} Çin burcu uyumu: {relation}, %{score} puan. Her hayvanın neler getirdiği, aşkta, işte ve arkadaşlıkta nasıl olduklarını ve doğum yılları.",
+    "h1": "{a} ve {b}: Çin Burcu Uyumu",
+    "h1Same": "İki {a}: Çin Burcu Uyumu",
+    "lead": "{a} ve {b}, Çin geleneğinin {relation} dediği bir çift oluşturur. Genel uyum: %{score} ({rating}).",
+    "leadSame": "İki {a} aynı hayvanı paylaşır; gelenek bunu {relation} olarak değerlendirir. Genel uyum: %{score} ({rating}).",
+    "statsHeading": "Uyum puanları",
+    "stats": {
+      "love": "Aşk",
+      "work": "İş ve arkadaşlık",
+      "trust": "Güven"
+    },
+    "profileHeading": "{a} burcunu tanıyın",
+    "yearsLine": "{a} yılları şunları içerir: {years}. Hayvan Ay Yeni Yılı'nda değişir; bu yüzden ocak ya da şubat başında doğanlar bir önceki hayvan yılına ait olabilir.",
+    "elementLine": "{a} bir {ea} hayvanı, {b} ise bir {eb} hayvanıdır. {elementText}",
+    "elements": {
+      "same": "Aynı elementi paylaşmak çifte kolay bir karşılıklı anlayış verir, ancak aynı kör noktaları da getirir.",
+      "produces": "Beş element döngüsünde bir element diğerini besler; bu destekleyici bir işarettir: her biri diğerinin yaptığını güçlendirme eğilimindedir.",
+      "controls": "Beş element döngüsünde bir element diğerini denetim altında tutar; bu, bir partnerin temponun belirleyicisi olabileceğini, diğerinin ise uyum sağlaması gerekeceğini gösterir.",
+      "none": "İki element birbirini ne besler ne de karşı çıkar; bu yüzden eşleşme elementten çok mizaca bağlıdır."
+    },
+    "relationHeading": "İlişki türü: {relation}",
+    "relations": {
+      "sixHarmony": {
+        "name": "gizli dost eşleşmesi (altı uyum)",
+        "text": "Çin geleneğinde altı uyum, gizli dost denilen hayvanları birleştirir. Birbirlerini tamamlarlar: birinde eksik olanı diğeri sessizce sağlar. Bu çiftlerin birlikteyken çabuk rahatladığı, birbirinin hedeflerini desteklediği ve birbirinin kusurlarını bağışladığı söylenir. Risk bağımlılıktır; bağ o kadar rahattır ki hiçbiri diğerini gelişmeye zorlamaz."
+      },
+      "trine": {
+        "name": "üçlü uyum eşleşmesi (üç uyum)",
+        "text": "On iki hayvan, temel bir bakış açısını paylaşan üçerli dört gruba ayrılır: Fare, Ejderha ve Maymun; Öküz, Yılan ve Horoz; Kaplan, At ve Köpek; Tavşan, Keçi ve Domuz. Aynı gruptaki hayvanların birbirinin hedeflerini ve tarzını çok az açıklamayla anladığı söylenir. Güçlü ortak ve takım olurlar. Dikkat edilecek nokta, ortak alışkanlıkların ortak zayıflıklar anlamına da gelebilmesidir."
+      },
+      "same": {
+        "name": "aynı hayvan eşleşmesi",
+        "text": "Aynı hayvandan iki kişi, birbirinin güçlü yanlarını ve ruh hallerini neredeyse anında tanır. Bu anlayış getirir ama sürtüşme de getirir, çünkü her biri kendi kusurlarını diğerinde görür. Aynı hayvandan çiftler geleneksel olarak ideal değil, idare edilebilir sayılır: her biri kendi ilgi alanlarını korur ve rekabete girmezse en iyi sonucu alır."
+      },
+      "neutral": {
+        "name": "nötr eşleşme",
+        "text": "Bu iki hayvan arasında klasik bir uyum ya da çatışma yoktur; bu yüzden uyum bireye ve doğum yıllarının elementlerine bağlıdır. Nötr eşleşmeler çoğu zaman en esnek olanlardır: hiçbir şey vaat edilmez, hiçbir şey yasaklanmaz ve ilişkiyi içindeki insanlar kurar."
+      },
+      "harm": {
+        "name": "karşılıklı zarar eşleşmesi",
+        "text": "Geleneksel Çin astrolojisi, doğaları birbirine küçük yollarla zarar veren altı hayvan çifti sayar. Bu zarar nadiren dramatiktir. Yanlış anlamalar, dile getirilmeyen kırgınlıklar ve hafifçe uyumsuz olma hissi olarak ortaya çıkar. Bu kategorideki çiftlerin ve ortakların ekstra sabra ve açık sözlü konuşmalara ihtiyacı olur; birbirlerinin işaretlerini öğrendiklerinde çok iyi gidebilirler."
+      },
+      "clash": {
+        "name": "çatışma eşleşmesi",
+        "text": "Zodyak çemberinde altı adım arayla duran hayvanların çatıştığı söylenir. İçgüdüleri zıt yönlere işaret eder: biri ittiği yerde diğeri çeker. Bu tür eşleşmeler tutkulu ve dengesiz olabilir; gelenek bunların aile, iş ve evlilikte sabrı sınadığı konusunda uyarır. Yine de aralarında güçlü arkadaşlıklar ve mutlu evlilikler vardır, ancak bilinçli çaba gerektirirler."
+      }
+    },
+    "breakdownHeading": "Puan nasıl oluşuyor",
+    "breakdown": "Puan, ilişki türü olan {relation} ile başlar ve bu {base} taban puan verir. İki hayvanın elementleri bunu {elementDelta} kadar ayarlar ve toplam 20 ile 98 arasında sınırlandırılır. Bu da %{score} eder. Aşk, iş ve güven rakamları aynı girdileri küçük ayarlamalarla kullanır ve rastgelelik yoktur; bu yüzden aynı iki hayvan her zaman aynı sonucu verir.",
+    "faqHeading": "Sıkça sorulan sorular",
+    "faq": [
+      {
+        "q": "{a} ve {b} uyumlu mu?",
+        "a": "Geleneksel olarak {relation} oluştururlar; genel puan %{score} ({rating}). Uyum eğilimleri anlatır, kaderi değil; bireysel haritalar tek başına hayvanlardan daha önemlidir."
+      },
+      {
+        "q": "{a} ve {b} iyi bir evlilik yapabilir mi?",
+        "a": "Evet. Puan, eşleşmenin ne kadar kolay hissettireceğini gösterir, başarılı olup olamayacağını değil. %{love} aşk puanıyla {a} ve {b} için anahtar, birbirinin temposunu anlamak ve doğrudan iletişim kurmaktır."
+      },
+      {
+        "q": "{a} ve {b} birlikte nasıl çalışır?",
+        "a": "İş ve arkadaşlık puanı %{work}. Rakam ne olursa olsun, ortaklıklar her kişinin net bir rolü olduğunda ve başarı açıkça paylaşıldığında en iyi şekilde yürür."
+      }
+    ],
+    "partnersLine": "{a} için en iyi üç eşleşme: {list}.",
+    "item": "{name} (%{score})",
+    "seeAllLine": "Çin burcu uyum tablosunun tamamına bakın",
+    "animals": [
+      {
+        "slug": "fare",
+        "profile": "Hızlı zekâlı, becerikli ve sosyal olan Fare, fırsatları başkalarından önce fark eder. Fareler ortamlarda çekici, para konusunda dikkatlidir ve güvenlik için içten içe kaygılanır. Güvendikleri az sayıda kişiye sadıktırlar, ancak stres altında dilleri keskinleşebilir."
+      },
+      {
+        "slug": "okuz",
+        "profile": "Dengeli, sabırlı ve güvenilir olan Öküz, işleri yavaş yavaş kurar ve onları korur. Öküzler düzene, dürüstlüğe ve çalışkanlığa değer verir, açık sözlü konuşur. Zayıf yanı inatçılığıdır: Öküz bir kez karar verdi mi, fikrini değiştirmesi zaman ve kanıt ister."
+      },
+      {
+        "slug": "kaplan",
+        "profile": "Cesur, rekabetçi ve cömert olan Kaplan, önde yürür ve ne yapacağının söylenmesinden nefret eder. Kaplanlar çekici ve arkadaşlarını koruyucudur, zorlukların peşinden koşarlar. Düşünmeden davranabilir, çabuk öfkelenebilirler ve bağımsızlık için alana ihtiyaç duyarlar."
+      },
+      {
+        "slug": "tavsan",
+        "profile": "Nazik, kibar ve sanatsal olan Tavşan, çatışmadan kaçınır, rahatlığa ve güzelliğe önem verir. Tavşanlar iyi dinleyici ve sadık arkadaşlardır, huzurlu bir ev tercih ederler. Zayıf yanı kaçınmadır: tartışmayı göze almak yerine mutsuzluklarını saklayabilirler."
+      },
+      {
+        "slug": "ejderha",
+        "profile": "Kendinden emin, enerjik ve hırslı olan Ejderha, dikkat çekmekten hoşlanır ve bunu taşıyacak karizmaya sahiptir. Ejderhalar cömert ve dürüsttür, kendilerine ve başkalarına yüksek standartlar koyarlar. Gururlu, sabırsız olabilir ve yardım istemekten çekinebilirler."
+      },
+      {
+        "slug": "yilan",
+        "profile": "Sakin, sezgisi güçlü ve içine kapanık olan Yılan, harekete geçmeden önce düşünür ve sezgilerine güvenir. Yılanlar zarif, meraklı ve strateji konusunda yeteneklidir. Duygularını kendilerine saklarlar ve kendilerini güvensiz hissederlerse bu çekingenlik kıskançlığa ya da kuşkuya dönüşebilir."
+      },
+      {
+        "slug": "at",
+        "profile": "Özgür ruhlu, neşeli ve enerjik olan At, harekete, kalabalığa ve yeni yerlere bayılır. Atlar hızlı, bağımsız ve hissettikleri konusunda dürüsttür. Huzursuz ve sabırsız olabilir, rutinle ya da sürekli sorularla bağlanmaktan hoşlanmazlar."
+      },
+      {
+        "slug": "keci",
+        "profile": "Nazik, yaratıcı ve yumuşak huylu olan Keçi, ruh haline duyarlıdır ve uyuma ile rahatlığa değer verir. Keçiler cömerttir; sanatla, doğayla ve hayvanlarla arası iyidir. Kararsız olabilir, para ve değişim konusunda kaygılanabilirler; destekleyici bir partnerle en iyi sonucu alırlar."
+      },
+      {
+        "slug": "maymun",
+        "profile": "Zeki, meraklı ve oyuncu olan Maymun, sorunları mizah ve buluşlarla çözer. Maymunlar hızlı öğrenir, çeşitliliği sever ve herkesle kolayca konuşur. Huzursuz, rekabetçi ya da verdikleri sözler konusunda dikkatsiz olabilirler; bağlı kalmak için gerçek bir heyecana ihtiyaç duyarlar."
+      },
+      {
+        "slug": "horoz",
+        "profile": "Gözlemci, çalışkan ve gururlu olan Horoz, düzeni, dakikliği ve bakımlı bir evi sever. Horozlar sertliğe varacak kadar dürüsttür ve çabalarının takdir edilmesinden hoşlanır. Eleştirel ve titiz olabilir, herkesin içinde yalanlanmaktan hoşlanmazlar."
+      },
+      {
+        "slug": "kopek",
+        "profile": "Sadık, dürüst ve koruyucu olan Köpek, arkadaşlarının ve doğru bildiği şeyin arkasında durur. Köpekler adil ve güvenilirdir, ancak endişelenir ve karamsar olabilirler. Kendilerini güvende hissetmeye ihtiyaç duyarlar ve gizemli ya da güvenilmez partnerlerle zorlanırlar."
+      },
+      {
+        "slug": "domuz",
+        "profile": "Sıcakkanlı, cömert ve rahat olan Domuz, güzel yemekten, iyi arkadaşlıktan ve konforlu bir yaşamdan keyif alır. Domuzlar samimi ve güvenendir, sevdikleri insanlar için çok çalışırlar. Saf, şımartıcı ya da herkesin iyi yanını görmeye fazla istekli olabilirler."
+      }
+    ],
+    "headings": {
+      "love": "{a} ve {b} aşkta",
+      "work": "{a} ve {b} iş yerinde ve arkadaş olarak",
+      "tips": "{a} ve {b} ilişkisini yürütmek",
+      "loveSame": "İki {a} aşkta",
+      "workSame": "İki {a} iş yerinde ve arkadaş olarak",
+      "tipsSame": "İki {a} ilişkisini yürütmek"
+    },
+    "connector": "ve"
   }
 }

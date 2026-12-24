@@ -1035,5 +1035,167 @@
     "best": "Nach Gesamtwert passt {sign} am besten zu: {list}.",
     "hardest": "Am anspruchsvollsten sind für {sign} diese Kombinationen: {list}. Ein niedrigerer Wert bedeutet keine schlechte Beziehung, nur dass mehr gegenseitige Anpassung nötig ist.",
     "item": "{name} ({score}%)"
+  },
+  "cnPair": {
+    "slug": "chinesisches-horoskop-kompatibilitaet",
+    "hub": {
+      "slug": "chinesisches-horoskop-kompatibilitaet-tabelle",
+      "title": "Chinesisches Horoskop Partnerschaft: Tabelle aller 78 Tierpaare",
+      "description": "Die komplette Kompatibilitätstabelle des chinesischen Horoskops für alle 12 Tiere, mit einem Wert für jede Kombination und Links zu ausführlichen Ratgebern für Liebe, Beruf und Freundschaft.",
+      "h1": "Chinesisches Horoskop: Kompatibilitätstabelle",
+      "lead": "Wähle zwei Tiere und sieh, wie gut sie zusammenpassen. Jedes Feld zeigt den Kompatibilitätswert, berechnet aus den klassischen Beziehungen zwischen den zwölf Tieren.",
+      "matrixNote": "Lies eine Zeile für das eine Tier oder eine Spalte für das andere. Die Werte sind in beide Richtungen gleich.",
+      "crumb": "Chinesisches Horoskop Kompatibilität",
+      "linkTitle": "{a}: Kompatibilität mit allen Tieren",
+      "sections": [
+        {
+          "h": "So funktioniert die Kompatibilität im chinesischen Horoskop",
+          "p": "Die chinesische Astrologie ordnet jedes Geburtsjahr einem von zwölf Tieren zu, die sich in einem festen Zyklus wiederholen: Ratte, Büffel, Tiger, Hase, Drache, Schlange, Pferd, Ziege, Affe, Hahn, Hund und Schwein. Die Verträglichkeit bemisst sich vor allem daran, wo die beiden Tiere in diesem Zyklus stehen. Tiere im Abstand von vier Positionen bilden einen Dreierbund, Tiere, die durch die Sechs Harmonien verbunden sind, heißen geheime Freunde, Tiere im Abstand von sechs Positionen stehen im Konflikt, und einige Paare schaden sich der Überlieferung nach gegenseitig. Alles andere gilt als neutral. Die Tabelle oben übersetzt diese Beziehungen in einen Wert für jede Kombination."
+        },
+        {
+          "h": "Die vier Dreiergruppen",
+          "p": "Die stärkste traditionelle Verbindung ist der Dreierbund, in dem die zwölf Tiere vier Gruppen zu je drei bilden. Ratte, Drache und Affe sind die ehrgeizige, erfinderische Gruppe. Büffel, Schlange und Hahn sind die beständige, methodische Gruppe. Tiger, Pferd und Hund sind die idealistische, energiegeladene Gruppe. Hase, Ziege und Schwein sind die sanfte, künstlerische Gruppe. Zwei Tiere aus derselben Gruppe verstehen angeblich die Ziele und den Rhythmus des anderen, weshalb sie bei Beruf und langfristigen Partnerschaften hohe Werte erreichen."
+        },
+        {
+          "h": "Geheime Freunde, Konflikte und Schaden",
+          "p": "Die Sechs Harmonien verbinden Ratte mit Büffel, Tiger mit Schwein, Hase mit Hund, Drache mit Hahn, Schlange mit Affe und Pferd mit Ziege. Diese geheimen Freunde gelten traditionell als die leichtesten und herzlichsten Verbindungen. Die sechs Konflikte betreffen Tiere, die sich direkt gegenüberstehen: Ratte und Pferd, Büffel und Ziege, Tiger und Affe, Hase und Hahn, Drache und Hund, Schlange und Schwein. Ihre Instinkte ziehen in entgegengesetzte Richtungen. Sechs weitere Paare, etwa Ratte und Ziege oder Büffel und Pferd, schaden sich der Überlieferung nach leiser."
+        },
+        {
+          "h": "Die fünf Elemente",
+          "p": "Jedes Tier hat außerdem ein festes Element: Ratte und Schwein gehören zu Wasser, Tiger und Hase zu Holz, Schlange und Pferd zu Feuer, Büffel, Drache, Ziege und Hund zu Erde, Affe und Hahn zu Metall. Im Zyklus der fünf Elemente nährt Holz das Feuer, Feuer die Erde, Erde das Metall, Metall das Wasser und Wasser das Holz, während jedes Element zugleich ein anderes in Schach hält. Unsere Werte erhalten einen kleinen Bonus, wenn das Element des einen Tieres das des anderen nährt, und einen kleinen Abzug, wenn es es kontrolliert."
+        },
+        {
+          "h": "So nutzt du die Tabelle",
+          "p": "Verstehe den Wert als Gesprächsanstoß und nicht als Urteil. Ein niedriger Wert heißt nicht, dass eine Beziehung scheitert, und ein hoher Wert schützt nicht vor Vernachlässigung. Öffne die Seite zu einer Kombination, um zu lesen, wie sich die beiden Tiere in Liebe, Beruf und Freundschaft verhalten, was der Beziehungstyp bedeutet und welche Geburtsjahre zu welchem Tier gehören. Denk daran, dass das chinesische Jahr mit dem Neujahrsfest beginnt. Wer im Januar oder Anfang Februar geboren ist, sollte daher prüfen, welches Tier zutrifft."
+        }
+      ]
+    },
+    "title": "{a} und {b}: Chinesisches Horoskop Partnerschaft in Liebe, Beruf und Freundschaft",
+    "description": "{a} und {b} im chinesischen Horoskop: {relation}, Kompatibilität {score} %. Was jedes Tier mitbringt, wie sie in Liebe, Beruf und Freundschaft harmonieren, und die Geburtsjahre.",
+    "h1": "{a} und {b}: Kompatibilität im chinesischen Horoskop",
+    "h1Same": "Zwei Mal {a}: Kompatibilität im chinesischen Horoskop",
+    "lead": "{a} und {b} gelten in der chinesischen Tradition als {relation}. Gesamtkompatibilität: {score} % ({rating}).",
+    "leadSame": "Zwei Mal {a}: Dasselbe Tier gilt in der Tradition als {relation}. Gesamtkompatibilität: {score} % ({rating}).",
+    "statsHeading": "Kompatibilitätswerte",
+    "stats": {
+      "love": "Liebe",
+      "work": "Beruf und Freundschaft",
+      "trust": "Vertrauen"
+    },
+    "profileHeading": "Das Tier {a} im Porträt",
+    "yearsLine": "Zu den Jahren des Tieres {a} gehören {years}. Das Tier wechselt mit dem Neujahrsfest, wer im Januar oder Anfang Februar geboren ist, gehört daher eventuell noch zum vorherigen Tierjahr.",
+    "elementLine": "{a} ist ein {ea}-Tier und {b} ist ein {eb}-Tier. {elementText}",
+    "elements": {
+      "same": "Dasselbe Element sorgt für ein leichtes gegenseitiges Verständnis, aber auch für dieselben blinden Flecken.",
+      "produces": "Im Zyklus der fünf Elemente nährt ein Element das andere. Das ist ein förderliches Zeichen: Beide stärken tendenziell, was der andere tut.",
+      "controls": "Im Zyklus der fünf Elemente hält ein Element das andere in Schach. Das deutet darauf hin, dass einer das Tempo vorgibt und der andere sich anpassen muss.",
+      "none": "Die beiden Elemente nähren einander nicht und stehen auch nicht im Gegensatz, deshalb hängt die Verbindung stärker vom Temperament als vom Element ab."
+    },
+    "relationHeading": "Beziehungstyp: {relation}",
+    "relations": {
+      "sixHarmony": {
+        "name": "Geheimfreund-Paarung (Sechs Harmonien)",
+        "text": "In der chinesischen Tradition verbinden die Sechs Harmonien Tiere, die geheime Freunde genannt werden. Sie ergänzen einander: Was dem einen fehlt, liefert der andere ganz selbstverständlich. Solche Paare fühlen sich der Überlieferung nach schnell wohl miteinander, unterstützen die Ziele des anderen und verzeihen einander Schwächen. Die Gefahr ist Abhängigkeit, denn die Bindung ist so bequem, dass keiner den anderen zum Wachsen drängt."
+      },
+      "trine": {
+        "name": "Dreierbund-Paarung (Drei Harmonien)",
+        "text": "Die zwölf Tiere sind in vier Dreiergruppen mit einer ähnlichen Grundhaltung geteilt: Ratte, Drache und Affe; Büffel, Schlange und Hahn; Tiger, Pferd und Hund; Hase, Ziege und Schwein. Tiere derselben Gruppe verstehen angeblich die Ziele und den Stil des anderen ohne viele Erklärungen. Sie sind starke Partner und Teams. Zu bedenken ist, dass gemeinsame Gewohnheiten auch gemeinsame Schwächen bedeuten können."
+      },
+      "same": {
+        "name": "Paarung zweier gleicher Tiere",
+        "text": "Zwei Menschen mit demselben Tier kennen die Stärken und Launen des anderen fast sofort. Das schafft Mitgefühl, aber auch Reibung, weil jeder die eigenen Fehler im anderen sieht. Paare mit gleichem Tier gelten traditionell als machbar, aber nicht als ideal: Es läuft am besten, wenn beide eigene Interessen behalten und nicht miteinander konkurrieren."
+      },
+      "neutral": {
+        "name": "neutrale Paarung",
+        "text": "Zwischen diesen beiden Tieren gibt es weder klassische Harmonie noch Konflikt, deshalb hängt die Kompatibilität von den Einzelnen und den Elementen ihrer Geburtsjahre ab. Neutrale Paarungen sind oft die flexibelsten: Nichts ist versprochen und nichts ist verboten, und die Beziehung wird von den Menschen gestaltet, die in ihr leben."
+      },
+      "harm": {
+        "name": "Paarung gegenseitigen Schadens",
+        "text": "Die traditionelle chinesische Astrologie kennt sechs Tierpaare, deren Naturen sich auf kleine Weise schaden. Der Schaden ist selten dramatisch. Er zeigt sich in Missverständnissen, unausgesprochenem Groll und dem Gefühl, leicht aus dem Takt zu sein. Paare und Partner dieser Kategorie brauchen meist zusätzliche Geduld und ehrliche Gespräche, und sie können sehr gut miteinander auskommen, sobald sie die Signale des anderen kennen."
+      },
+      "clash": {
+        "name": "Konflikt-Paarung",
+        "text": "Tiere, die auf dem Tierkreisrad sechs Positionen auseinanderliegen, stehen im Konflikt. Ihre Instinkte weisen in entgegengesetzte Richtungen: Wo der eine drückt, zieht der andere. Solche Paarungen können leidenschaftlich und instabil sein, und die Tradition warnt, dass sie in Familie, Geschäft und Ehe die Geduld auf die Probe stellen. Starke Freundschaften und glückliche Ehen gibt es dennoch, sie verlangen aber bewusste Mühe."
+      }
+    },
+    "breakdownHeading": "So entsteht der Wert",
+    "breakdown": "Der Wert beginnt beim Beziehungstyp ({relation}), der eine Basis von {base} ergibt. Die Elemente der beiden Tiere verändern ihn um {elementDelta}, und die Summe wird auf den Bereich von 20 bis 98 begrenzt. Daraus ergeben sich {score} %. Die Werte für Liebe, Beruf und Vertrauen nutzen dieselben Eingaben mit kleinen Anpassungen. Zufall spielt keine Rolle, deshalb liefern dieselben zwei Tiere immer dasselbe Ergebnis.",
+    "faqHeading": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Passen {a} und {b} zusammen?",
+        "a": "Traditionell gelten sie als {relation}, bei einem Gesamtwert von {score} % ({rating}). Kompatibilität beschreibt Tendenzen und kein Schicksal, und individuelle Horoskope zählen mehr als die Tiere allein."
+      },
+      {
+        "q": "Können {a} und {b} eine gute Ehe führen?",
+        "a": "Ja. Der Wert zeigt, wie leicht sich die Verbindung voraussichtlich anfühlt, nicht ob sie gelingen kann. Bei einem Liebeswert von {love} % liegt der Schlüssel für {a} und {b} darin, das Tempo des anderen zu verstehen und direkt miteinander zu sprechen."
+      },
+      {
+        "q": "Wie arbeiten {a} und {b} zusammen?",
+        "a": "Der Wert für Beruf und Freundschaft liegt bei {work} %. Welche Zahl auch dasteht, Partnerschaften laufen am besten, wenn jeder eine klare Rolle hat und Anerkennung offen geteilt wird."
+      }
+    ],
+    "partnersLine": "Die drei besten Partner für {a} sind {list}.",
+    "item": "{name} ({score} %)",
+    "seeAllLine": "Zur vollständigen Kompatibilitätstabelle des chinesischen Horoskops",
+    "animals": [
+      {
+        "slug": "ratte",
+        "profile": "Schlagfertig, einfallsreich und gesellig: Die Ratte erkennt Chancen früher als andere. Ratten sind charmant in Gesellschaft und vorsichtig mit Geld, und sie sorgen sich leise um ihre Sicherheit. Den wenigen Menschen, denen sie vertrauen, sind sie treu, unter Stress kann ihre Zunge scharf werden."
+      },
+      {
+        "slug": "bueffel",
+        "profile": "Beständig, geduldig und verlässlich: Der Büffel baut langsam auf und behält, was er geschaffen hat. Büffel schätzen Routine, Ehrlichkeit und harte Arbeit, und sie sprechen offen. Ihre Schwäche ist Sturheit: Hat der Büffel sich entschieden, braucht es Zeit und Belege, bis er umdenkt."
+      },
+      {
+        "slug": "tiger",
+        "profile": "Mutig, kämpferisch und großzügig: Der Tiger führt von vorn und hasst es, Befehle zu bekommen. Tiger sind magnetisch, beschützen ihre Freunde und suchen die Herausforderung. Sie können impulsiv sein und schnell aufbrausen, und sie brauchen Raum für ihre Unabhängigkeit."
+      },
+      {
+        "slug": "hase",
+        "profile": "Sanft, taktvoll und künstlerisch: Der Hase meidet Konflikte und legt Wert auf Behaglichkeit und Schönheit. Hasen sind gute Zuhörer und treue Freunde, die ein friedliches Zuhause bevorzugen. Ihre Schwäche ist das Ausweichen: Sie verbergen eher ihre Unzufriedenheit, als einen Streit zu riskieren."
+      },
+      {
+        "slug": "drache",
+        "profile": "Selbstbewusst, energiegeladen und ehrgeizig: Der Drache steht gern im Mittelpunkt und hat das Charisma dafür. Drachen sind großzügig und ehrlich, und sie stellen hohe Ansprüche an sich selbst und andere. Sie können stolz und ungeduldig sein und scheuen sich, um Hilfe zu bitten."
+      },
+      {
+        "slug": "schlange",
+        "profile": "Ruhig, scharfsichtig und verschlossen: Die Schlange denkt, bevor sie handelt, und vertraut ihrer Intuition. Schlangen sind elegant, neugierig und gut in Strategie. Ihre Gefühle behalten sie für sich, und diese Zurückhaltung kann sich in Eifersucht oder Misstrauen verwandeln, wenn sie sich unsicher fühlen."
+      },
+      {
+        "slug": "pferd",
+        "profile": "Freiheitsliebend, fröhlich und energiegeladen: Das Pferd liebt Bewegung, Gesellschaft und neue Orte. Pferde sind schnell, unabhängig und ehrlich in dem, was sie fühlen. Sie können rastlos und ungeduldig sein und mögen es nicht, durch Routine oder ständige Fragen eingeengt zu werden."
+      },
+      {
+        "slug": "ziege",
+        "profile": "Freundlich, kreativ und sanft: Die Ziege spürt Stimmungen und legt Wert auf Harmonie und Behaglichkeit. Ziegen sind großzügig und haben ein Händchen für Kunst, Natur und Tiere. Sie können unentschlossen sein und sich um Geld oder Veränderungen sorgen, und sie blühen mit einem unterstützenden Partner auf."
+      },
+      {
+        "slug": "affe",
+        "profile": "Klug, neugierig und verspielt: Der Affe löst Probleme mit Humor und Erfindungsgeist. Affen lernen schnell, lieben Abwechslung und kommen mit jedem leicht ins Gespräch. Sie können rastlos, wettbewerbsorientiert oder nachlässig mit Versprechen sein und brauchen echte Anregung, um bei der Sache zu bleiben."
+      },
+      {
+        "slug": "hahn",
+        "profile": "Aufmerksam, fleißig und stolz: Der Hahn mag Ordnung, Pünktlichkeit und ein gepflegtes Zuhause. Hähne sind ehrlich bis zur Direktheit und freuen sich über Anerkennung für ihre Mühe. Sie können kritisch und pingelig sein und mögen es nicht, öffentlich widersprochen zu werden."
+      },
+      {
+        "slug": "hund",
+        "profile": "Treu, ehrlich und beschützend: Der Hund steht für seine Freunde und für das Richtige ein. Hunde sind gerecht und vertrauenswürdig, machen sich aber Sorgen und neigen zum Pessimismus. Sie müssen sich sicher fühlen und tun sich schwer mit Partnern, die verschlossen oder unzuverlässig sind."
+      },
+      {
+        "slug": "schwein",
+        "profile": "Herzlich, großzügig und unkompliziert: Das Schwein genießt gutes Essen, gute Gesellschaft und ein bequemes Leben. Schweine sind aufrichtig und vertrauensvoll und arbeiten hart für die Menschen, die sie lieben. Sie können naiv und genusssüchtig sein oder zu bereitwillig an das Gute in jedem glauben."
+      }
+    ],
+    "headings": {
+      "love": "{a} und {b} in der Liebe",
+      "work": "{a} und {b} im Beruf und als Freunde",
+      "tips": "So klappt es mit {a} und {b}",
+      "loveSame": "Zwei Mal {a} in der Liebe",
+      "workSame": "Zwei Mal {a} im Beruf und als Freunde",
+      "tipsSame": "So klappt es mit zwei Mal {a}"
+    },
+    "connector": "und"
   }
 }

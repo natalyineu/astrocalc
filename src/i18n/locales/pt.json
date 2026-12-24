@@ -1035,5 +1035,167 @@
     "best": "Pela pontuação geral, {sign} combina melhor com {list}.",
     "hardest": "As combinações mais exigentes para {sign} são {list}. Uma pontuação mais baixa não significa uma relação ruim, apenas que é preciso mais ajuste.",
     "item": "{name} ({score}%)"
+  },
+  "cnPair": {
+    "slug": "compatibilidade-zodiaco-chines",
+    "hub": {
+      "slug": "tabela-compatibilidade-zodiaco-chines",
+      "title": "Tabela de compatibilidade do zodíaco chinês: os 78 pares de animais",
+      "description": "Tabela completa de compatibilidade do zodíaco chinês para os 12 animais, com uma pontuação para cada par e links para guias detalhados sobre amor, trabalho e amizade.",
+      "h1": "Tabela de compatibilidade do zodíaco chinês",
+      "lead": "Escolha dois animais para ver como se dão. Cada célula mostra a pontuação de compatibilidade, calculada a partir das relações clássicas entre os doze animais.",
+      "matrixNote": "Leia a linha para um animal ou a coluna para outro. As pontuações são iguais nos dois sentidos.",
+      "crumb": "Compatibilidade do zodíaco chinês",
+      "linkTitle": "Compatibilidade de {a} com todos os animais",
+      "sections": [
+        {
+          "h": "Como funciona a compatibilidade do zodíaco chinês",
+          "p": "A astrologia chinesa associa cada ano de nascimento a um de doze animais, em um ciclo que se repete: Rato, Boi, Tigre, Coelho, Dragão, Serpente, Cavalo, Cabra, Macaco, Galo, Cão e Porco. A compatibilidade é avaliada sobretudo pela posição dos dois animais nesse ciclo. Animais separados por quatro posições formam um trígono, animais ligados pelas seis harmonias são chamados de amigos secretos, animais a seis posições de distância se chocam, e alguns pares são considerados prejudiciais um ao outro. Todo o resto é neutro. A tabela acima transforma essas relações em uma pontuação para cada par."
+        },
+        {
+          "h": "Os quatro grupos de três",
+          "p": "O vínculo tradicional mais forte é o trígono, em que os doze animais se dividem em quatro grupos de três. Rato, Dragão e Macaco formam o grupo ambicioso e inventivo. Boi, Serpente e Galo formam o grupo firme e metódico. Tigre, Cavalo e Cão formam o grupo idealista e enérgico. Coelho, Cabra e Porco formam o grupo gentil e artístico. Dois animais do mesmo grupo costumam entender os objetivos e o ritmo um do outro, e por isso pontuam alto no trabalho e nas parcerias de longa duração."
+        },
+        {
+          "h": "Amigos secretos, choques e prejuízos",
+          "p": "As seis harmonias unem Rato e Boi, Tigre e Porco, Coelho e Cão, Dragão e Galo, Serpente e Macaco, Cavalo e Cabra. Esses amigos secretos são, pela tradição, as combinações mais fáceis e afetuosas. Os seis choques opõem animais situados frente a frente no ciclo: Rato e Cavalo, Boi e Cabra, Tigre e Macaco, Coelho e Galo, Dragão e Cão, Serpente e Porco. Seus instintos puxam em direções contrárias. Outros seis pares, como Rato e Cabra ou Boi e Cavalo, são considerados prejudiciais um ao outro de maneira mais silenciosa."
+        },
+        {
+          "h": "Os cinco elementos",
+          "p": "Cada animal também tem um elemento fixo: Rato e Porco são Água, Tigre e Coelho são Madeira, Serpente e Cavalo são Fogo, Boi, Dragão, Cabra e Cão são Terra, e Macaco e Galo são Metal. No ciclo dos cinco elementos, a Madeira alimenta o Fogo, o Fogo alimenta a Terra, a Terra alimenta o Metal, o Metal alimenta a Água e a Água alimenta a Madeira, enquanto cada elemento também mantém outro sob controle. Nossas pontuações somam um pequeno bônus quando o elemento de um animal alimenta o do outro e subtraem uma pequena penalidade quando o controla."
+        },
+        {
+          "h": "Como usar a tabela",
+          "p": "Encare a pontuação como ponto de partida para uma conversa, não como veredito. Uma pontuação baixa não significa que a relação vai fracassar, e uma pontuação alta não protege ninguém da negligência. Abra a página de cada par para ler como os dois animais se comportam no amor, no trabalho e na amizade, o que significa o tipo de relação e quais anos de nascimento pertencem a cada animal. Lembre-se de que o ano chinês começa no Ano Novo Lunar, por isso quem nasceu em janeiro ou no início de fevereiro deve conferir qual animal vale para o seu caso."
+        }
+      ]
+    },
+    "title": "Compatibilidade de {a} e {b} no zodíaco chinês: amor, trabalho e amizade",
+    "description": "Compatibilidade de {a} e {b} no zodíaco chinês: {relation}, com pontuação de {score}%. O que cada animal traz, como se saem no amor, no trabalho e na amizade, e os anos de nascimento.",
+    "h1": "{a} e {b}: compatibilidade no zodíaco chinês",
+    "h1Same": "{a} com {a}: compatibilidade no zodíaco chinês",
+    "lead": "{a} e {b} formam, segundo a tradição chinesa, {relation}. Compatibilidade geral: {score}% ({rating}).",
+    "leadSame": "{a} com {a} é uma combinação do mesmo animal, que a tradição trata como {relation}. Compatibilidade geral: {score}% ({rating}).",
+    "statsHeading": "Pontuações de compatibilidade",
+    "stats": {
+      "love": "Amor",
+      "work": "Trabalho e amizade",
+      "trust": "Confiança"
+    },
+    "profileHeading": "Conheça {a}",
+    "yearsLine": "Os anos de {a} incluem {years}. O animal muda no Ano Novo Lunar, por isso quem nasceu em janeiro ou no início de fevereiro pode pertencer ao animal do ano anterior.",
+    "elementLine": "{a} é do elemento {ea} e {b} é do elemento {eb}. {elementText}",
+    "elements": {
+      "same": "Partilhar o mesmo elemento dá ao par uma compreensão mútua fácil, mas também os mesmos pontos cegos.",
+      "produces": "No ciclo dos cinco elementos, um elemento alimenta o outro, o que é um sinal de apoio: cada um tende a fortalecer o que o outro faz.",
+      "controls": "No ciclo dos cinco elementos, um elemento mantém o outro sob controle, o que sugere que um dos parceiros pode ditar o ritmo e o outro precisa se adaptar.",
+      "none": "Os dois elementos nem se alimentam nem se opõem, de modo que a relação depende mais do temperamento do que do elemento."
+    },
+    "relationHeading": "Tipo de relação: {relation}",
+    "relations": {
+      "sixHarmony": {
+        "name": "uma dupla de amigos secretos (seis harmonias)",
+        "text": "Na tradição chinesa, as seis harmonias unem animais chamados de amigos secretos. Eles se complementam: o que falta a um, o outro supre em silêncio. Diz-se que esses pares se sentem à vontade juntos muito rápido, apoiam as ambições um do outro e perdoam as falhas um do outro. O risco é a dependência, pois o vínculo é tão confortável que nenhum dos dois estimula o outro a crescer."
+      },
+      "trine": {
+        "name": "uma dupla de trígono (três harmonias)",
+        "text": "Os doze animais se dividem em quatro grupos de três que compartilham uma visão básica da vida: Rato, Dragão e Macaco; Boi, Serpente e Galo; Tigre, Cavalo e Cão; Coelho, Cabra e Porco. Animais do mesmo grupo entendem os objetivos e o estilo um do outro com pouca explicação. Formam parceiros e equipes fortes. O cuidado necessário é que hábitos em comum também podem significar fraquezas em comum."
+      },
+      "same": {
+        "name": "uma dupla do mesmo animal",
+        "text": "Duas pessoas do mesmo animal conhecem os pontos fortes e os humores uma da outra quase de imediato. Isso traz empatia, mas também atrito, porque cada uma vê os próprios defeitos na outra. Casais do mesmo animal são considerados, pela tradição, viáveis e não ideais: funcionam melhor quando cada um mantém seus interesses individuais e não entra em competição."
+      },
+      "neutral": {
+        "name": "uma dupla neutra",
+        "text": "Não existe harmonia nem conflito clássico entre esses dois animais, de modo que a compatibilidade depende de cada pessoa e dos elementos dos seus anos de nascimento. As duplas neutras costumam ser as mais flexíveis: nada é prometido e nada é proibido, e a relação é construída por quem está nela."
+      },
+      "harm": {
+        "name": "uma dupla de prejuízo mútuo",
+        "text": "A astrologia chinesa tradicional lista seis pares de animais cujas naturezas se prejudicam de maneiras sutis. O prejuízo raramente é dramático. Aparece como mal-entendidos, ressentimentos não ditos e a sensação de estar um pouco fora de compasso. Casais e sócios dessa categoria costumam precisar de paciência extra e de conversas honestas, e podem se dar muito bem quando aprendem os sinais um do outro."
+      },
+      "clash": {
+        "name": "uma dupla de choque",
+        "text": "Animais separados por seis posições na roda do zodíaco são considerados em choque. Seus instintos apontam em direções opostas: um empurra onde o outro puxa. Essas duplas podem ser apaixonadas e instáveis, e a tradição alerta que testam a paciência na família, nos negócios e no casamento. Ainda assim, existem grandes amizades e casamentos felizes entre elas, mas exigem esforço consciente."
+      }
+    },
+    "breakdownHeading": "Como a pontuação é calculada",
+    "breakdown": "A pontuação parte do tipo de relação, {relation}, que dá uma base de {base}. Os elementos dos dois animais a ajustam em {elementDelta}, e o total fica limitado a uma faixa de 20 a 98. Isso resulta em {score}%. Os valores de amor, trabalho e confiança usam os mesmos dados com pequenos ajustes, e não há aleatoriedade: os mesmos dois animais sempre dão o mesmo resultado.",
+    "faqHeading": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "{a} e {b} são compatíveis?",
+        "a": "Tradicionalmente formam {relation}, com pontuação geral de {score}% ({rating}). A compatibilidade descreve tendências, não destino, e o mapa individual pesa mais do que os animais sozinhos."
+      },
+      {
+        "q": "{a} e {b} podem ter um bom casamento?",
+        "a": "Sim. A pontuação mostra o quanto a combinação tende a ser fácil, não se ela pode dar certo. Com {love}% em amor, a chave para {a} e {b} é entender o ritmo um do outro e conversar com franqueza."
+      },
+      {
+        "q": "Como {a} e {b} trabalham juntos?",
+        "a": "A pontuação de trabalho e amizade é {work}%. Seja qual for o número, as parcerias funcionam melhor quando cada pessoa tem um papel claro e o mérito é dividido abertamente."
+      }
+    ],
+    "partnersLine": "As três melhores combinações para {a} são {list}.",
+    "item": "{name} ({score}%)",
+    "seeAllLine": "Veja a tabela completa de compatibilidade do zodíaco chinês",
+    "animals": [
+      {
+        "slug": "rato",
+        "profile": "Perspicaz, engenhoso e sociável, o Rato percebe oportunidades antes dos outros. Os Ratos são charmosos em grupo e cuidadosos com dinheiro, e se preocupam em silêncio com a segurança. Leais às poucas pessoas em quem confiam, podem ser ácidos quando estão sob estresse."
+      },
+      {
+        "slug": "boi",
+        "profile": "Firme, paciente e confiável, o Boi constrói as coisas devagar e as mantém. Os Bois valorizam rotina, honestidade e trabalho duro, e falam com clareza. Sua fraqueza é a teimosia: depois que o Boi decide, mudar de ideia exige tempo e provas."
+      },
+      {
+        "slug": "tigre",
+        "profile": "Ousado, competitivo e generoso, o Tigre lidera da frente e detesta receber ordens. Os Tigres são magnéticos e protegem os amigos, e correm atrás de desafios. Podem ser impulsivos e de pavio curto, e precisam de espaço para a independência."
+      },
+      {
+        "slug": "coelho",
+        "profile": "Gentil, diplomático e artístico, o Coelho evita conflitos e se preocupa com conforto e beleza. Os Coelhos são bons ouvintes e amigos leais, que preferem um lar tranquilo. Sua fraqueza é a esquiva: podem esconder a infelicidade em vez de arriscar uma discussão."
+      },
+      {
+        "slug": "dragao",
+        "profile": "Confiante, enérgico e ambicioso, o Dragão gosta de ser notado e tem o carisma para isso. Os Dragões são generosos e honestos, e estabelecem padrões altos para si e para os outros. Podem ser orgulhosos, impacientes e relutantes em pedir ajuda."
+      },
+      {
+        "slug": "serpente",
+        "profile": "Calma, perspicaz e reservada, a Serpente pensa antes de agir e confia na intuição. As Serpentes são elegantes, curiosas e boas em estratégia. Guardam os sentimentos para si, e essa reserva pode virar ciúme ou desconfiança quando se sentem inseguras."
+      },
+      {
+        "slug": "cavalo",
+        "profile": "De espírito livre, alegre e enérgico, o Cavalo ama movimento, companhia e lugares novos. Os Cavalos são rápidos, independentes e sinceros sobre o que sentem. Podem ser inquietos e impacientes, e não gostam de ficar presos à rotina ou a perguntas constantes."
+      },
+      {
+        "slug": "cabra",
+        "profile": "Gentil, criativa e delicada, a Cabra é sensível ao clima emocional e valoriza harmonia e conforto. As Cabras são generosas e têm talento para a arte, a natureza e os animais. Podem ser indecisas e ansiosas com dinheiro ou mudanças, e se saem melhor com um parceiro que as apoie."
+      },
+      {
+        "slug": "macaco",
+        "profile": "Esperto, curioso e brincalhão, o Macaco resolve problemas com humor e inventividade. Os Macacos aprendem rápido, adoram variedade e conversam com qualquer pessoa. Podem ser inquietos, competitivos ou descuidados com promessas, e precisam de estímulo real para manter o compromisso."
+      },
+      {
+        "slug": "galo",
+        "profile": "Observador, trabalhador e orgulhoso, o Galo gosta de ordem, pontualidade e de uma casa bem cuidada. Os Galos são honestos a ponto de serem diretos demais e gostam de ver o esforço reconhecido. Podem ser críticos e exigentes, e não gostam de ser contrariados em público."
+      },
+      {
+        "slug": "cao",
+        "profile": "Leal, honesto e protetor, o Cão defende os amigos e o que é certo. Os Cães são justos e confiáveis, embora se preocupem e possam ser pessimistas. Precisam se sentir seguros e têm dificuldade com parceiros reservados demais ou pouco confiáveis."
+      },
+      {
+        "slug": "porco",
+        "profile": "Caloroso, generoso e tranquilo, o Porco aprecia boa comida, boa companhia e uma vida confortável. Os Porcos são sinceros e confiantes, e trabalham duro pelas pessoas que amam. Podem ser ingênuos, indulgentes ou dispostos demais a acreditar no melhor de todos."
+      }
+    ],
+    "headings": {
+      "love": "{a} e {b} no amor",
+      "work": "{a} e {b} no trabalho e na amizade",
+      "tips": "Como fazer {a} e {b} darem certo",
+      "loveSame": "{a} com {a} no amor",
+      "workSame": "{a} com {a} no trabalho e na amizade",
+      "tipsSame": "Como fazer {a} com {a} darem certo"
+    },
+    "connector": "e"
   }
 }
